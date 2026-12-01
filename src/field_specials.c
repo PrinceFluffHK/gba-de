@@ -64,6 +64,7 @@
 #include "constants/event_object_movement.h"
 #include "constants/field_effects.h"
 #include "constants/field_specials.h"
+#include "constants/form_change_types.h"
 #include "constants/items.h"
 #include "constants/heal_locations.h"
 #include "constants/mystery_gift.h"
@@ -1641,6 +1642,40 @@ u8 GetLeadMonIndex(void)
 enum Species ScriptGetPartyMonSpecies(void)
 {
     return GetMonData(&gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004], MON_DATA_SPECIES_OR_EGG, NULL);
+}
+
+u16 ScriptGetFirstRotomPartyIndex(void)
+{
+    u8 partyCount = CalculatePlayerPartyCount();
+
+    for (u8 i = 0; i < partyCount; i++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+        if (!GetMonData(mon, MON_DATA_IS_EGG)
+         && GET_BASE_SPECIES_ID(GetMonData(mon, MON_DATA_SPECIES)) == SPECIES_ROTOM)
+            return i;
+    }
+
+    return PARTY_SIZE;
+}
+
+bool8 ScriptChangeRotomForm(void)
+{
+    u8 partyIndex = gSpecialVar_0x8004;
+    enum Item previousItem = gSpecialVar_ItemId;
+
+    if (partyIndex >= CalculatePlayerPartyCount())
+        return FALSE;
+
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][partyIndex];
+    if (GetMonData(mon, MON_DATA_IS_EGG)
+     || GET_BASE_SPECIES_ID(GetMonData(mon, MON_DATA_SPECIES)) != SPECIES_ROTOM)
+        return FALSE;
+
+    gSpecialVar_ItemId = ITEM_ROTOM_CATALOG;
+    bool8 changed = TryFormChange(mon, FORM_CHANGE_ITEM_USE_MULTICHOICE, B_TRAINER_PLAYER);
+    gSpecialVar_ItemId = previousItem;
+    return changed;
 }
 
 // Removed for Emerald

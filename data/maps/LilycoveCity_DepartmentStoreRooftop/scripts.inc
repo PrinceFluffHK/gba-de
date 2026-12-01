@@ -186,7 +186,7 @@ LilycoveCity_DepartmentStoreRooftop_EventScript_ExitVendingMachine::
 
 LilycoveCity_DepartmentStoreRooftop_EventScript_RotomBox::
 	lockall
-	goto_if_set FLAG_CAUGHT_ROTOM, LilycoveCity_DepartmentStoreRooftop_EventScript_ItsEmpty
+	goto_if_set FLAG_CAUGHT_ROTOM, LilycoveCity_DepartmentStoreRooftop_EventScript_ItsFullOfDevices
 	waitse
 	playmoncry SPECIES_ROTOM, CRY_MODE_ENCOUNTER
 	delay 40
@@ -201,8 +201,35 @@ LilycoveCity_DepartmentStoreRooftop_EventScript_RotomBox::
 	releaseall
 	end
 	
-LilycoveCity_DepartmentStoreRooftop_EventScript_ItsEmpty::
-	msgbox LilycoveCity_DepartmentStoreRooftop_Text_BoxIsEmpty, MSGBOX_DEFAULT
+LilycoveCity_DepartmentStoreRooftop_EventScript_ItsFullOfDevices::
+	specialvar VAR_RESULT, ScriptGetFirstRotomPartyIndex
+	goto_if_eq VAR_RESULT, PARTY_SIZE, LilycoveCity_DepartmentStoreRooftop_EventScript_ShowDevices
+	copyvar VAR_0x8004, VAR_RESULT
+	bufferpartymonnick STR_VAR_1, VAR_0x8004
+	goto LilycoveCity_DepartmentStoreRooftop_EventScript_LetRotomIntoDevice
+
+LilycoveCity_DepartmentStoreRooftop_EventScript_ShowDevices::
+	msgbox LilycoveCity_DepartmentStoreRooftop_Text_ItsFullOfDevices, MSGBOX_DEFAULT
+	releaseall
+	end
+
+LilycoveCity_DepartmentStoreRooftop_EventScript_LetRotomIntoDevice::
+	msgbox LilycoveCity_DepartmentStoreRooftop_Text_ChangeRotomForm, MSGBOX_DEFAULT
+	yesnobox 20, 8
+	goto_if_eq VAR_RESULT, NO, LilycoveCity_DepartmentStoreRooftop_EventScript_EndRotomFormChange
+LilycoveCity_DepartmentStoreRooftop_EventScript_ChangeRotomForm::
+	multichoice 0, 0, MULTI_ROTOM_APPLIANCE, FALSE
+	goto_if_eq VAR_RESULT, MULTI_B_PRESSED, LilycoveCity_DepartmentStoreRooftop_EventScript_EndRotomFormChange
+	goto_if_eq VAR_RESULT, 6, LilycoveCity_DepartmentStoreRooftop_EventScript_EndRotomFormChange
+	specialvar VAR_RESULT, ScriptChangeRotomForm
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_DepartmentStoreRooftop_EventScript_RotomFormUnchanged
+	msgbox LilycoveCity_DepartmentStoreRooftop_Text_RotomFormChanged, MSGBOX_DEFAULT
+	goto LilycoveCity_DepartmentStoreRooftop_EventScript_EndRotomFormChange
+
+LilycoveCity_DepartmentStoreRooftop_EventScript_RotomFormUnchanged::
+	msgbox LilycoveCity_DepartmentStoreRooftop_Text_RotomFormUnchanged, MSGBOX_DEFAULT
+
+LilycoveCity_DepartmentStoreRooftop_EventScript_EndRotomFormChange::
 	releaseall
 	end
 
@@ -211,8 +238,18 @@ LilycoveCity_DepartmentStoreRooftop_EventScript_RotomReturnedToBox::
 	releaseall
 	end
 
-LilycoveCity_DepartmentStoreRooftop_Text_BoxIsEmpty:
-	.string "It's empty.$"
+LilycoveCity_DepartmentStoreRooftop_Text_ItsFullOfDevices:
+	.string "It's full of electronic devices.$"
+
+LilycoveCity_DepartmentStoreRooftop_Text_ChangeRotomForm:
+	.string "It's full of electronic devices…\p"
+	.string "Let {STR_VAR_1} into a device?$"
+
+LilycoveCity_DepartmentStoreRooftop_Text_RotomFormChanged:
+	.string "{STR_VAR_1} changed form!$"
+
+LilycoveCity_DepartmentStoreRooftop_Text_RotomFormUnchanged:
+	.string "It won't have any effect.$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_RotomBackInBox:
 	.string "Rotom zipped back into the box…$"

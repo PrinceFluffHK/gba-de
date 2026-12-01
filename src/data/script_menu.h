@@ -829,6 +829,16 @@ static const struct MenuAction sMultichoiceList_Eeveelutions[] = {
     {COMPOUND_STRING("Quit looking.")}
 };
 
+static const struct MenuAction sMultichoiceList_RotomAppliance[] = {
+    {COMPOUND_STRING("LIGHT BULB")},
+    {COMPOUND_STRING("MICROWAVE OVEN")},
+    {COMPOUND_STRING("WASHING MACHINE")},
+    {COMPOUND_STRING("LAWN MOWER")},
+    {COMPOUND_STRING("REFRIGERATOR")},
+    {COMPOUND_STRING("ELECTRIC FAN")},
+    {gText_Exit},
+};
+
 static const u8 gText_SeviiIslands[] = _("SEVII ISLANDS");
 static const u8 gText_OneIsland[] = _("ONE ISLAND");
 static const u8 gText_TwoIsland[] = _("TWO ISLAND");
@@ -1252,6 +1262,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_BERRY_PLOT]                 = MULTICHOICE(MultichoiceList_BerryPlot),
     [MULTI_BIKE_SHOP]                  = MULTICHOICE(sMultichoiceList_BikeShop),
     [MULTI_EEVEELUTIONS]               = MULTICHOICE(sMultichoiceList_Eeveelutions),
+    [MULTI_ROTOM_APPLIANCE]            = MULTICHOICE(sMultichoiceList_RotomAppliance),
     [MULTI_ISLAND_23]                  = MULTICHOICE(sMultichoiceList_Island23),
     [MULTI_ISLAND_13]                  = MULTICHOICE(sMultichoiceList_Island13),
     [MULTI_ISLAND_12]                  = MULTICHOICE(sMultichoiceList_Island12),
