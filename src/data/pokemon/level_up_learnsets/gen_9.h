@@ -9823,11 +9823,11 @@ static const struct LevelUpMove sSceptileLevelUpLearnset[] = {
     LEVEL_UP_MOVE(35, MOVE_DUAL_CHOP),
     //Winona Lv35
     // >>> Evo Lv36
-    LEVEL_UP_MOVE(40, MOVE_ENERGY_BALL),
-    LEVEL_UP_MOVE(45, MOVE_DRAGON_PULSE),
+    LEVEL_UP_MOVE(40, MOVE_DRAGON_PULSE),
+    LEVEL_UP_MOVE(45, MOVE_LEAF_STORM),
     //Tate&Liza Lv45
     LEVEL_UP_MOVE(50, MOVE_ENDEAVOR),
-    LEVEL_UP_MOVE(50, MOVE_LEAF_STORM),
+    LEVEL_UP_MOVE(50, MOVE_IRON_TAIL),
     LEVEL_UP_MOVE(50, MOVE_DRAGON_CHEER),
     //Juan Lv50, Sidney Lv54, Drake Lv60, Steven Lv63
     LEVEL_UP_END

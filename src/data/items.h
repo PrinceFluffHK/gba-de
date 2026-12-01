@@ -1052,7 +1052,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Sacred Ash"),
         .pluralName = ITEM_PLURAL_NAME("Sacred Ashes"),
-        .price = (I_PRICE >= GEN_7) ? 50000 : 200,
+        .price = (I_PRICE >= GEN_7) ? 25000 : 200,
         .description = COMPOUND_STRING(
             "Fully revives and\n"
             "restores all\n"
@@ -1983,7 +1983,7 @@ const struct ItemInfo gItemsInfo[] =
         .iconPic = gItemIcon_TeachyTV,
         .iconPalette = gItemIconPalette_TeachyTV,
         .notConsumed = TRUE,
-        .importance = 1,
+        // .importance = 1,
     },
 
     [ITEM_EXP_CANDY_XS] =
@@ -13168,8 +13168,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("TM57"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Attacks with rays\n" 
-            "of light that sparkle\n"
+            "Attacks with solid\n" 
+            "rays that sparkle\n"
             "like diamonds."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
@@ -13180,7 +13180,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_TM_SUPERCELL_SLAM] =
     {
         .name = ITEM_NAME("TM58"),
-        .price = 7500,
+        .price = 5000,
         .description = COMPOUND_STRING(
             "A charged slam.\n"
             "If it misses, the\n"
@@ -13208,11 +13208,11 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_TM_SCALE_SHOT] =
     {
         .name = ITEM_NAME("TM60"),
-        .price = 3000,
+        .price = 5000,
         .description = COMPOUND_STRING(
             "Shoots 2-to-5\n"
-            "times. Ups Spe\n"
-            "lowers Defense."),
+            "times. Ups user's\n"
+            "Speed, drops Def."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13544,7 +13544,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_TM_DRAIN_PUNCH] =
     {
         .name = ITEM_NAME("TM84"),
-        .price = 3000,
+        .price = 5000,
         .description = COMPOUND_STRING(
             "Recovers half the\n"
             "HP of the damage\n"
@@ -15030,7 +15030,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_ABILITY_SHIELD] =
     {
         .name = ITEM_NAME("Ability Shield"),
-        .price = 20000,
+        .price = 2000,
         .holdEffect = HOLD_EFFECT_ABILITY_SHIELD,
         .description = COMPOUND_STRING(
             "Guards the holder\n"
@@ -15048,7 +15048,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_CLEAR_AMULET] =
     {
         .name = ITEM_NAME("Clear Amulet"),
-        .price = 30000,
+        .price = 3000,
         .holdEffect = HOLD_EFFECT_CLEAR_AMULET,
         .description = COMPOUND_STRING(
             "Protects the\n"
@@ -15084,7 +15084,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_COVERT_CLOAK] =
     {
         .name = ITEM_NAME("Covert Cloak"),
-        .price = 20000,
+        .price = 2000,
         .holdEffect = HOLD_EFFECT_COVERT_CLOAK,
         .description = COMPOUND_STRING(
             "Conceals the\n"
@@ -15103,7 +15103,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Loaded Dice"),
         .pluralName = ITEM_PLURAL_NAME("Loaded Dice"),
-        .price = 20000,
+        .price = 2000,
         .holdEffect = HOLD_EFFECT_LOADED_DICE,
         .description = COMPOUND_STRING(
             "The holder's\n"
