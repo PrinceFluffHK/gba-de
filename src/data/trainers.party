@@ -23427,6 +23427,7 @@ Gender: Female
 Music: Magma
 Double Battle: Yes
 AI: Smart Trainer
+Multi Party: Half
 Difficulty: Easy
 
 Cacturne
@@ -23459,6 +23460,7 @@ Gender: Male
 Music: Magma
 Double Battle: Yes
 AI: Smart Trainer
+Multi Party: Half
 Difficulty: Easy
 
 Weezing
@@ -25818,6 +25820,7 @@ Gender: Female
 Music: Magma
 Double Battle: Yes
 AI: Smart Trainer
+Multi Party: Half
 Difficulty: Normal
 
 Cacturne @ Smooth Rock
@@ -25852,6 +25855,7 @@ Gender: Male
 Music: Magma
 Double Battle: Yes
 AI: Smart Trainer
+Multi Party: Half
 Difficulty: Normal
 
 Weezing @ Safety Goggles
@@ -28656,11 +28660,12 @@ EVs: 252 HP / 0 Atk / 128 Def / 64 SpA / 0 SpD / 0 Spe
 === TRAINER_COURTNEY_MOSSDEEP ===
 Name: COURTNEY
 Class: Magma Admin F
-Pic: Magma Admin
+Pic: Magma Admin F
 Gender: Female
 Music: Magma
 Double Battle: Yes
 AI: Smart Trainer
+Multi Party: Half
 Difficulty: Hard
 
 Cacturne @ Smooth Rock
@@ -28698,6 +28703,7 @@ Gender: Male
 Music: Magma
 Double Battle: Yes
 AI: Smart Trainer
+Multi Party: Half
 Difficulty: Hard
 
 Weezing @ Safety Goggles
