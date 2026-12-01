@@ -96,7 +96,14 @@ MossdeepCity_EventScript_TeamMagmaEnterSpaceCenter::
 	delay 30
 	setvar VAR_MOSSDEEP_CITY_STATE, 2
 	setflag FLAG_HIDE_MOSSDEEP_CITY_TEAM_MAGMA
+	call_if_set FLAG_BOSS_RUSH_MODE, MossdeepCity_EventScript_BossRushMode_ClearMagmaGrunts
 	releaseall
+	end
+
+MossdeepCity_EventScript_BossRushMode_ClearMagmaGrunts::
+	setvar VAR_MOSSDEEP_SPACE_CENTER_STATE, 2
+	setvar VAR_MOSSDEEP_SPACE_CENTER_STAIR_GUARD_STATE, 2
+	return
 	end
 
 MossdeepCity_Movement_MaxieGestureToSpaceCenter:
