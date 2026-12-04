@@ -833,10 +833,10 @@ static const struct MenuAction sMultichoiceList_RotomAppliance[] = {
     {COMPOUND_STRING("LIGHT BULB")},
     {COMPOUND_STRING("MICROWAVE OVEN")},
     {COMPOUND_STRING("WASHING MACHINE")},
-    {COMPOUND_STRING("LAWN MOWER")},
     {COMPOUND_STRING("REFRIGERATOR")},
     {COMPOUND_STRING("ELECTRIC FAN")},
-    {gText_Exit},
+    {COMPOUND_STRING("LAWN MOWER")},
+    // {gText_Exit},
 };
 
 static const u8 gText_SeviiIslands[] = _("SEVII ISLANDS");

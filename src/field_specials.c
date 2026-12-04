@@ -1662,9 +1662,28 @@ u16 ScriptGetFirstRotomPartyIndex(void)
 bool8 ScriptChangeRotomForm(void)
 {
     u8 partyIndex = gSpecialVar_0x8004;
+    u16 selectedForm = gSpecialVar_Result;
     enum Item previousItem = gSpecialVar_ItemId;
+    static const enum Move formMoves[] =
+    {
+        MOVE_THUNDER_SHOCK,
+        MOVE_OVERHEAT,
+        MOVE_HYDRO_PUMP,
+        MOVE_BLIZZARD,
+        MOVE_HURRICANE,
+        MOVE_LEAF_STORM,
+    };
+    static const enum Move applianceMoves[] =
+    {
+        MOVE_THUNDER_SHOCK,
+        MOVE_OVERHEAT,
+        MOVE_HYDRO_PUMP,
+        MOVE_BLIZZARD,
+        MOVE_HURRICANE,
+        MOVE_LEAF_STORM,
+    };
 
-    if (partyIndex >= CalculatePlayerPartyCount())
+    if (partyIndex >= CalculatePlayerPartyCount() || selectedForm >= ARRAY_COUNT(formMoves))
         return FALSE;
 
     struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][partyIndex];
@@ -1675,7 +1694,23 @@ bool8 ScriptChangeRotomForm(void)
     gSpecialVar_ItemId = ITEM_ROTOM_CATALOG;
     bool8 changed = TryFormChange(mon, FORM_CHANGE_ITEM_USE_MULTICHOICE, B_TRAINER_PLAYER);
     gSpecialVar_ItemId = previousItem;
-    return changed;
+    if (!changed)
+        return FALSE;
+
+    for (u8 slot = 0; slot < MAX_MON_MOVES; slot++)
+    {
+        enum Move move = GetMonData(mon, MON_DATA_MOVE1 + slot);
+        for (u8 i = 0; i < ARRAY_COUNT(applianceMoves); i++)
+        {
+            if (move == applianceMoves[i])
+            {
+                SetMonMoveSlot(mon, formMoves[selectedForm], slot);
+                break;
+            }
+        }
+    }
+
+    return TRUE;
 }
 
 // Removed for Emerald

@@ -218,7 +218,7 @@ LilycoveCity_DepartmentStoreRooftop_EventScript_LetRotomIntoDevice::
 	yesnobox 20, 8
 	goto_if_eq VAR_RESULT, NO, LilycoveCity_DepartmentStoreRooftop_EventScript_EndRotomFormChange
 LilycoveCity_DepartmentStoreRooftop_EventScript_ChangeRotomForm::
-	multichoice 0, 0, MULTI_ROTOM_APPLIANCE, FALSE
+	multichoice 16, 0, MULTI_ROTOM_APPLIANCE, FALSE
 	goto_if_eq VAR_RESULT, MULTI_B_PRESSED, LilycoveCity_DepartmentStoreRooftop_EventScript_EndRotomFormChange
 	goto_if_eq VAR_RESULT, 6, LilycoveCity_DepartmentStoreRooftop_EventScript_EndRotomFormChange
 	specialvar VAR_RESULT, ScriptChangeRotomForm
