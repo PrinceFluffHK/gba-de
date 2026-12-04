@@ -203,11 +203,11 @@ SootopolisCity_Gym_1F_Text_GymGuidePostVictory:
 	.string "set for the POKéMON LEAGUE challenge!$"
 
 SootopolisCity_Gym_1F_Text_JuanIntro:
-	.string "Let me ask you.\n"
+	.string "JUAN: Let me ask you.\n"
 	.string "Did you know?\l"
 	.string "Ah, I should not be so coy.\p"
-	.string "It was I who taught WALLACE everything\n"
-	.string "there is to know about POKéMON.\p"
+	.string "It was I who taught my partner WALLACE\n"
+	.string "all there is to know about POKéMON.\p"
 	.string "Once, I had given up my position as\n"
 	.string "the GYM LEADER.\p"
 	.string "In my place, I had entrusted WALLACE\n"
@@ -242,7 +242,7 @@ SootopolisCity_Gym_1F_Text_JuanDefeat:
 
 @ thanks wallace
 SootopolisCity_Gym_1F_Text_WallaceDefeat:
-	.string "Huzzah indeed!$"
+	.string "Trans rights!$"
 
 SootopolisCity_Gym_1F_Text_ReceivedRainBadge:
 	.string "{PLAYER} received the RAIN BADGE\n"
