@@ -29176,6 +29176,7 @@ Level: 57
 EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
 - Extreme Speed
 - Ceaseless Edge
+- Close Combat
 - Play Rough
 
 Cacturne @ Focus Sash
@@ -29258,6 +29259,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Energy Ball
 - Moonblast
 - Pollen Puff
+- Quiver Dance
 
 Banette @ Banettite
 Ability: Cursed Body
@@ -29603,13 +29605,13 @@ EVs: 252 HP / 128 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe
 - Flare Blitz
 - Parting Shot
 
-Absol @ Absolite Z
+Absol @ Absolite
 Ability: Sharpness
 Level: 75
 EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
 - Extreme Speed
 - Ceaseless Edge
-- Shadow Claw
+- Close Combat
 - Play Rough
 
 Cacturne @ Focus Sash
