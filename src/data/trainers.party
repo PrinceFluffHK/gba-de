@@ -23630,51 +23630,46 @@ Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
 
-Gardevoir
-Ability: Telepathy
-Level: 49
-- Moonblast
-- Psychic
-- Calm Mind
+Gallade @ Choice Scarf
+Ability: Sharpness
+Level: 50  
+- Sacred Sword
+- Psycho Cut
 
-Roselia @ Eviolite
+Roselia
 Ability: Poison Point
-Level: 49
+Level: 49  
 - Giga Drain
 - Venoshock
 - Toxic Spikes
-- Spikes
 
 Delcatty @ Silk Scarf
 Ability: Normalize
-Level: 49
+Level: 49  
 - Fake Out
 - Iron Tail
 - Charm
-- Sing
 
 Altaria
 Ability: Cloud Nine
-Level: 49
+Level: 49  
 - Acrobatics
-- Dragon Edge
 - Dazzling Gleam
 - Dragon Dance
 
 Magneton
 Ability: Sturdy
-Level: 49
+Level: 49  
 - Thunderbolt
 - Flash Cannon
-- Tri Attack
 - Metal Sound
 
-Gallade @ Galladite
-Ability: Inner Focus
-Level: 50
-- Sacred Sword
-- Psycho Cut
-- Swords Dance
+Gardevoir
+Ability: Telepathy
+Level: 50  
+- Dazzling Gleam
+- Psychic
+- Calm Mind
 
 === TRAINER_SIDNEY ===
 Name: SIDNEY
@@ -26045,25 +26040,24 @@ Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
 
-Gardevoir
+Gallade @ Choice Scarf
 Ability: Sharpness
-Level: 49
-- Moonblast
-- Psychic
-- Shadow Ball
-- Calm Mind
+Level: 50  
+- Sacred Sword
+- Psycho Cut
+- Night Slash
 
 Roselia @ Eviolite
 Ability: Poison Point
-Level: 49
+Level: 49  
 - Giga Drain
 - Venoshock
+- Mortal Spin
 - Toxic Spikes
-- Spikes
 
 Delcatty @ Silk Scarf
 Ability: Normalize
-Level: 49
+Level: 49  
 - Fake Out
 - Iron Tail
 - Charm
@@ -26071,27 +26065,26 @@ Level: 49
 
 Altaria
 Ability: Cloud Nine
-Level: 49
+Level: 49  
 - Acrobatics
 - Dragon Edge
 - Dazzling Gleam
 - Dragon Dance
 
-Magneton @ Leppa Berry
+Magneton
 Ability: Sturdy
-Level: 49
+Level: 49  
 - Thunderbolt
 - Flash Cannon
-- Zap Cannon
 - Tri Attack
+- Metal Sound
 
-Gallade @ Galladite
-Ability: Justified
-Level: 50
-- Shadow Sneak
-- Sacred Sword
-- Psycho Cut
-- Swords Dance
+Gardevoir @ Gardevoirite
+Ability: Telepathy
+Level: 50  
+- Hyper Voice
+- Psychic
+- Calm Mind
 
 === TRAINER_SIDNEY ===
 Name: SIDNEY
@@ -28915,18 +28908,18 @@ Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
 
-Gardevoir
+Gallade @ Choice Scarf
 Ability: Sharpness
-Level: 49
-EVs: 128 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 252 Spe  
-- Moonblast
-- Psychic
-- Shadow Ball
-- Calm Mind
+Level: 50
+EVs: 128 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe  
+- Sacred Sword
+- Psycho Cut
+- Night Slash
+- Leaf Blade
 
-Roselia @ Eviolite
+Roserade @ Eviolite
 Ability: Poison Point
-Level: 49
+Level: 50
 EVs: 252 HP / 0 Atk / 252 Def / 0 SpA / 0 SpD / 0 Spe  
 - Giga Drain
 - Venoshock
@@ -28935,39 +28928,38 @@ EVs: 252 HP / 0 Atk / 252 Def / 0 SpA / 0 SpD / 0 Spe
 
 Delcatty @ Silk Scarf
 Ability: Normalize
-Level: 49
+Level: 50
 EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
 - Fake Out
 - Iron Tail
 - Charm
 - Sing
 
-Altaria
+Altaria @ Focus Sash
 Ability: Cloud Nine
-Level: 49
+Level: 50
 EVs: 128 HP / 128 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
 - Acrobatics
 - Dragon Edge
 - Dazzling Gleam
 - Dragon Dance
 
-Magneton @ Leppa Berry
+Magnezone @ Salac Berry
 Ability: Sturdy
-Level: 49
+Level: 50
 EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe  
 - Thunderbolt
 - Flash Cannon
-- Zap Cannon
 - Tri Attack
 
-Gallade @ Galladite
-Ability: Justified
+Gardevoir @ Gardevoirite
+Ability: Telepathy
 Level: 50
-EVs: 128 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe  
-- Shadow Sneak
-- Sacred Sword
-- Psycho Cut
-- Swords Dance
+EVs: 128 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 252 Spe  
+- Hyper Voice
+- Psychic
+- Shadow Ball
+- Calm Mind
 
 === TRAINER_HOPE ===
 Name: OSCAR
@@ -29497,7 +29489,7 @@ Level: 75
 - Throat Chop
 - Flare Blitz
 
-Absol - Mega Z @ Absolite Z
+Absol @ Absolite Z
 Ability: Sharpness
 Level: 75  
 - Extreme Speed
@@ -29551,7 +29543,7 @@ Level: 75
 - Flare Blitz
 - Parting Shot
 
-Absol - Mega Z @ Absolite Z
+Absol @ Absolite Z
 Ability: Sharpness
 Level: 75  
 - Extreme Speed
@@ -29611,7 +29603,7 @@ EVs: 252 HP / 128 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe
 - Flare Blitz
 - Parting Shot
 
-Absol - Mega Z @ Absolite Z
+Absol @ Absolite Z
 Ability: Sharpness
 Level: 75
 EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
@@ -30203,7 +30195,7 @@ Level: 100
 - Throat Chop
 - Flare Blitz
 
-Absol - Mega Z @ Absolite Z
+Absol @ Absolite Z
 Ability: Sharpness
 Level: 100  
 - Extreme Speed
@@ -30257,7 +30249,7 @@ Level: 100
 - Flare Blitz
 - Parting Shot
 
-Absol - Mega Z @ Absolite Z
+Absol @ Absolite Z
 Ability: Sharpness
 Level: 100  
 - Extreme Speed
@@ -30317,7 +30309,7 @@ EVs: 252 HP / 128 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe
 - Flare Blitz
 - Parting Shot
 
-Absol - Mega Z @ Absolite Z
+Absol @ Absolite Z
 Ability: Sharpness
 Level: 100
 EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
