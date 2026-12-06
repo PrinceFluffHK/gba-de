@@ -2582,14 +2582,18 @@ static void CreateInfoWindow(u32 battler)
     u8 trainerBPartySize = 0;
     u8 i;
 
-    if (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS && trainerAPartySize > PARTY_SIZE / 2)
+    if (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS
+        && (B_MULTI_HALF_TEAMS || GetTrainerStructFromId(TRAINER_BATTLE_PARAM.opponentA)->multiTeamSize == MULTI_TEAM_SIZE_HALF)
+        && trainerAPartySize > PARTY_SIZE / 2)
         trainerAPartySize = PARTY_SIZE / 2;
 
     if (TRAINER_BATTLE_PARAM.opponentB != TRAINER_NONE
         && TRAINER_BATTLE_PARAM.opponentB != 0xFFFF)
     {
         trainerBPartySize = GetTrainerPartySizeFromId(TRAINER_BATTLE_PARAM.opponentB);
-        if (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS && trainerBPartySize > PARTY_SIZE / 2)
+        if (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS
+            && (B_MULTI_HALF_TEAMS || GetTrainerStructFromId(TRAINER_BATTLE_PARAM.opponentB)->multiTeamSize == MULTI_TEAM_SIZE_HALF)
+            && trainerBPartySize > PARTY_SIZE / 2)
             trainerBPartySize = PARTY_SIZE / 2;
     }
 
