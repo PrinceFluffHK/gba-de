@@ -25530,8 +25530,8 @@ gBattleAnimMove_IronTail::
 	setalpha 12, 8
 	createsprite gHorizontalLungeSpriteTemplate, ANIM_ATTACKER, 2, 4, 4
 	delay 6
-	create_basic_hitsplat_sprite ANIM_TARGET, 2, x=0, y=0, relative_to=ANIM_TARGET, animation=2
-	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 3, 0, 6, 1
+	createspriteontargets gBasicHitSplatSpriteTemplate, ANIM_TARGET, 2, 2, 0, 0, ANIM_TARGET, 2
+	createvisualtaskontargets AnimTask_ShakeMon, 2, 0, ANIM_TARGET, 3, 0, 6, 1
 	playsewithpan SE_M_VITAL_THROW2, SOUND_PAN_TARGET
 	waitforvisualfinish
 	set_original_pal battler=ANIM_ATTACKER
@@ -25548,14 +25548,14 @@ gBattleAnimMove_PoisonTail::
 	setalpha 12, 8
 	createsprite gHorizontalLungeSpriteTemplate, ANIM_ATTACKER, 2, 4, 4
 	delay 6
-	create_basic_hitsplat_sprite ANIM_TARGET, 2, x=0, y=0, relative_to=ANIM_TARGET, animation=2
-	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 3, 0, 6, 1
+	createspriteontargets gBasicHitSplatSpriteTemplate, ANIM_TARGET, 2, 2, 0, 0, ANIM_TARGET, 2
+	createvisualtaskontargets AnimTask_ShakeMon, 2, 0, ANIM_TARGET, 3, 0, 6, 1
 	playsewithpan SE_M_VITAL_THROW2, SOUND_PAN_TARGET
 	waitforvisualfinish
 	set_original_pal battler=ANIM_ATTACKER
 	clearmonbg ANIM_TARGET
 	blendoff
-	call PoisonBubblesEffect
+	call PoisonBubblesEffectOnTargets
 	waitforvisualfinish
 	end
 
@@ -28217,6 +28217,27 @@ PoisonBubblesEffect:
 	delay 6
 	createsprite gPoisonBubbleSpriteTemplate, ANIM_TARGET, 2, 16, -8, 0
 	playsewithpan SE_M_TOXIC, SOUND_PAN_TARGET
+	return
+
+PoisonBubblesEffectOnTargets:
+	createspriteontargets gPoisonBubbleSpriteTemplate, ANIM_TARGET, 2, 2, 10, 10, ANIM_TARGET
+	playsewithpan SE_M_TOXIC, SOUND_PAN_TARGET
+	delay 6
+	createspriteontargets gPoisonBubbleSpriteTemplate, ANIM_TARGET, 2, 2, 20, -20, ANIM_TARGET
+	playsewithpan SE_M_TOXIC, SOUND_PAN_TARGET
+	delay 6
+	createspriteontargets gPoisonBubbleSpriteTemplate, ANIM_TARGET, 2, 2, -20, 15, ANIM_TARGET
+	playsewithpan SE_M_TOXIC, SOUND_PAN_TARGET
+	delay 6
+	createspriteontargets gPoisonBubbleSpriteTemplate, ANIM_TARGET, 2, 2, 0, 0, ANIM_TARGET
+	playsewithpan SE_M_TOXIC, SOUND_PAN_TARGET
+	delay 6
+	createspriteontargets gPoisonBubbleSpriteTemplate, ANIM_TARGET, 2, 2, -20, -20, ANIM_TARGET
+	playsewithpan SE_M_TOXIC, SOUND_PAN_TARGET
+	delay 6
+	createspriteontargets gPoisonBubbleSpriteTemplate, ANIM_TARGET, 2, 2, 16, -8, ANIM_TARGET
+	playsewithpan SE_M_TOXIC, SOUND_PAN_TARGET
+	delay 6
 	return
 
 WaterBubblesEffectShort:

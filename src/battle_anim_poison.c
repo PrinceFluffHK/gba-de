@@ -637,7 +637,7 @@ void AnimBubbleEffect(struct Sprite *sprite)
     {
         InitSpritePosToAnimTarget(sprite, TRUE);
     }
-    else
+    else if (gBattleAnimArgs[2] == 1)
     {
         SetAverageBattlerPositions(gBattleAnimTarget, TRUE, &sprite->x, &sprite->y);
 
@@ -646,6 +646,10 @@ void AnimBubbleEffect(struct Sprite *sprite)
 
         sprite->x += gBattleAnimArgs[0];
         sprite->y += gBattleAnimArgs[1];
+    }
+    else if (!InitSpritePosToAnimBattler((enum AnimBattler)gBattleAnimArgs[2], sprite, TRUE))
+    {
+        return;
     }
 
     sprite->callback = AnimBubbleEffect_Step;
