@@ -276,6 +276,7 @@ EventScript_ResetAllMapFlags::
 	setflag FLAG_SYS_B_DASH
 	setflag FLAG_HIDE_LITTLEROOT_SHROOMISH
 	setflag FLAG_PERFECT_IVS
+	setflag FLAG_PAUSE_TIME
 	call EventScript_ResetAllBerries
 	end
 
