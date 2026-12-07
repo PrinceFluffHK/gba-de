@@ -4092,14 +4092,6 @@ static bool32 ShouldCureStatusInternal(enum BattlerId battlerAtk, enum BattlerId
 
         if (aiData->abilities[battlerDef] == ABILITY_POISON_HEAL)
             isHarmless = TRUE;
-
-        if (aiData->abilities[battlerDef] == ABILITY_TOXIC_BOOST && !isHarmless)
-        {
-            if (HasMoveWithCategory(battlerDef, DAMAGE_CATEGORY_PHYSICAL))
-                isHarmless = TRUE;
-            else if (!(targetingSelf || targetingAlly) && !HasMoveWithCategory(battlerDef, DAMAGE_CATEGORY_SPECIAL))
-                isHarmless = TRUE;
-        }
     }
 
     if (status & STATUS1_BURN)

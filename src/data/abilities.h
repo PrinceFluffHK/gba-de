@@ -1081,7 +1081,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_TOXIC_BOOST] =
     {
         .name = _("Toxic Boost"),
-        .description = COMPOUND_STRING("Boosts Atk; no poison damage."),
+        .description = COMPOUND_STRING("Boosts physical moves when poisoned."),
         .aiRating = 6,
     },
 
