@@ -1,153 +1,57 @@
-SlateportCity_PokemonFanClub_EventScript_SwaggerTutor::
+SlateportCity_PokemonFanClub_EventScript_FakeOutTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_SWAGGER, MoveTutor_Text_SwaggerTeach, MoveTutor_Text_SwaggerWhichMon, MoveTutor_EventScript_SwaggerDeclined, MoveTutor_EventScript_SwaggerTaught, FLAG_MOVE_TUTOR_TAUGHT_SWAGGER
+	move_tutor MOVE_FAKE_OUT, MoveTutor_Text_FakeOutTeach, MoveTutor_Text_FakeOutWhichMon, MoveTutor_EventScript_FakeOutDeclined, MoveTutor_EventScript_FakeOutTaught, FLAG_MOVE_TUTOR_TAUGHT_FakeOut
 	release
 	end
 
-MoveTutor_EventScript_SwaggerDeclined::
-	msgbox MoveTutor_Text_SwaggerDeclined, MSGBOX_DEFAULT
+MoveTutor_EventScript_FakeOutDeclined::
+	msgbox MoveTutor_Text_FakeOutDeclined, MSGBOX_DEFAULT
 	release
 	end
 
-MoveTutor_EventScript_SwaggerTaught::
-	msgbox MoveTutor_Text_SwaggerTaught, MSGBOX_DEFAULT
+MoveTutor_EventScript_FakeOutTaught::
+	msgbox MoveTutor_Text_FakeOutTaught, MSGBOX_DEFAULT
 	release
 	end
 
-MauvilleCity_EventScript_RolloutTutor::
+MauvilleCity_EventScript_VoltSwitchTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_ROLLOUT, MoveTutor_Text_RolloutTeach, MoveTutor_Text_RolloutWhichMon, MoveTutor_EventScript_RolloutDeclined, MoveTutor_EventScript_RolloutTaught, FLAG_MOVE_TUTOR_TAUGHT_ROLLOUT
+	move_tutor MOVE_VOLT_SWITCH, MoveTutor_Text_VoltSwitchTeach, MoveTutor_Text_VoltSwitchWhichMon, MoveTutor_EventScript_VoltSwitchDeclined, MoveTutor_EventScript_VoltSwitchTaught, FLAG_MOVE_TUTOR_TAUGHT_ROLL
 	release
 	end
 
-MoveTutor_EventScript_RolloutDeclined::
-	msgbox MoveTutor_Text_RolloutDeclined, MSGBOX_DEFAULT
+MoveTutor_EventScript_VoltSwitchDeclined::
+	msgbox MoveTutor_Text_VoltSwitchDeclined, MSGBOX_DEFAULT
 	release
 	end
 
-MoveTutor_EventScript_RolloutTaught::
-	msgbox MoveTutor_Text_RolloutTaught, MSGBOX_DEFAULT
+MoveTutor_EventScript_VoltSwitchTaught::
+	msgbox MoveTutor_Text_VoltSwitchTaught, MSGBOX_DEFAULT
 	release
 	end
 
-VerdanturfTown_PokemonCenter_1F_EventScript_FuryCutterTutor::
+VerdanturfTown_PokemonCenter_1F_EventScript_BodyPressTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_FURY_CUTTER, MoveTutor_Text_FuryCutterTeach, MoveTutor_Text_FuryCutterWhichMon, MoveTutor_EventScript_FuryCutterDeclined, MoveTutor_EventScript_FuryCutterTaught, FLAG_MOVE_TUTOR_TAUGHT_FURY_CUTTER
+	move_tutor MOVE_BODY_PRESS, MoveTutor_Text_BodyPressTeach, MoveTutor_Text_BodyPressWhichMon, MoveTutor_EventScript_BodyPressDeclined, MoveTutor_EventScript_BodyPressTaught, FLAG_MOVE_TUTOR_TAUGHT_BODY_PRESS
 	end
 
-MoveTutor_EventScript_FuryCutterDeclined::
-	msgbox MoveTutor_Text_FuryCutterDeclined, MSGBOX_DEFAULT
+MoveTutor_EventScript_BodyPressDeclined::
+	msgbox MoveTutor_Text_BodyPressDeclined, MSGBOX_DEFAULT
 	release
 	end
 
-MoveTutor_EventScript_FuryCutterTaught::
-	msgbox MoveTutor_Text_FuryCutterTaught, MSGBOX_DEFAULT
+MoveTutor_EventScript_BodyPressTaught::
+	msgbox MoveTutor_Text_BodyPressTaught, MSGBOX_DEFAULT
 	release
 	end
 
-LavaridgeTown_House_EventScript_MimicTutor::
+LavaridgeTown_House_EventScript_ExplosionTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_MIMIC, MoveTutor_MimicTeach, MoveTutor_Text_MimicWhichMon, MoveTutor_EventScript_MimicDeclined, MoveTutor_EventScript_MimicTaught, FLAG_MOVE_TUTOR_TAUGHT_MIMIC
-	end
-
-MoveTutor_EventScript_MimicDeclined::
-	msgbox MoveTutor_MimicDeclined, MSGBOX_DEFAULT
-	release
-	end
-
-MoveTutor_EventScript_MimicTaught::
-	msgbox MoveTutor_Text_MimicTaught, MSGBOX_DEFAULT
-	release
-	end
-
-FallarborTown_Mart_EventScript_MetronomeTutor::
-	lock
-	faceplayer
-	move_tutor MOVE_METRONOME, MoveTutor_Text_MetronomeTeach, MoveTutor_Text_MetronomeWhichMon, MoveTutor_EventScript_MetronomeDeclined, MoveTutor_EventScript_MetronomeTaught, FLAG_MOVE_TUTOR_TAUGHT_METRONOME
-	end
-
-MoveTutor_EventScript_MetronomeDeclined::
-	msgbox MoveTutor_Text_MetronomeDeclined, MSGBOX_DEFAULT
-	release
-	end
-
-MoveTutor_EventScript_MetronomeTaught::
-	msgbox MoveTutor_Text_MetronomeTaught, MSGBOX_DEFAULT
-	release
-	end
-
-FortreeCity_House2_EventScript_SleepTalkTutor::
-	lock
-	faceplayer
-	move_tutor MOVE_SLEEP_TALK, MoveTutor_Text_SleepTalkTeach, MoveTutor_Text_SleepTalkWhichMon, MoveTutor_EventScript_SleepTalkDeclined, MoveTutor_EventScript_SleepTalkTaught, FLAG_MOVE_TUTOR_TAUGHT_SLEEP_TALK
-	end
-
-MoveTutor_EventScript_SleepTalkDeclined::
-	msgbox MoveTutor_Text_SleepTalkDeclined, MSGBOX_DEFAULT
-	release
-	end
-
-MoveTutor_EventScript_SleepTalkTaught::
-	msgbox MoveTutor_Text_SleepTalkTaught, MSGBOX_DEFAULT
-	release
-	end
-
-LilycoveCity_DepartmentStoreRooftop_EventScript_SubstituteTutor::
-	lock
-	faceplayer
-	move_tutor MOVE_SUBSTITUTE, MoveTutor_Text_SubstituteTeach, MoveTutor_Text_SubstituteWhichMon, MoveTutor_EventScript_SubstituteDeclined, MoveTutor_EventScript_SubstituteTaught, FLAG_MOVE_TUTOR_TAUGHT_SUBSTITUTE
-	end
-
-MoveTutor_EventScript_SubstituteDeclined::
-	msgbox MoveTutor_Text_SubstituteDeclined, MSGBOX_DEFAULT
-	release
-	end
-
-MoveTutor_EventScript_SubstituteTaught::
-	msgbox MoveTutor_Text_SubstituteTaught, MSGBOX_DEFAULT
-	release
-	end
-
-MossdeepCity_EventScript_DynamicPunchTutor::
-	lock
-	faceplayer
-	move_tutor MOVE_DYNAMIC_PUNCH, MoveTutor_Text_DynamicPunchTeach, MoveTutor_Text_DynamicPunchWhichMon, MoveTutor_EventScript_DynamicPunchDeclined, MoveTutor_EventScript_DynamicPunchTaught, FLAG_MOVE_TUTOR_TAUGHT_DYNAMICPUNCH
-	end
-
-MoveTutor_EventScript_DynamicPunchDeclined::
-	msgbox MoveTutor_Text_DynamicPunchDeclined, MSGBOX_DEFAULT
-	release
-	end
-
-MoveTutor_EventScript_DynamicPunchTaught::
-	msgbox MoveTutor_Text_DynamicPunchTaught, MSGBOX_DEFAULT
-	release
-	end
-
-SootopolisCity_PokemonCenter_1F_EventScript_DoubleEdgeTutor::
-	lock
-	faceplayer
-	move_tutor MOVE_DOUBLE_EDGE, MoveTutor_Text_DoubleEdgeTeach, MoveTutor_Text_DoubleEdgeWhichMon, MoveTutor_EventScript_DoubleEdgeDeclined, MoveTutor_EventScript_DoubleEdgeTaught, FLAG_MOVE_TUTOR_TAUGHT_DOUBLE_EDGE
-	end
-
-MoveTutor_EventScript_DoubleEdgeDeclined::
-	msgbox MoveTutor_Text_DoubleEdgeDeclined, MSGBOX_DEFAULT
-	release
-	end
-
-MoveTutor_EventScript_DoubleEdgeTaught::
-	msgbox MoveTutor_Text_DoubleEdgeTaught, MSGBOX_DEFAULT
-	release
-	end
-
-PacifidlogTown_PokemonCenter_1F_EventScript_ExplosionTutor::
-	lock
-	faceplayer
-	move_tutor MOVE_EXPLOSION, MoveTutor_Text_ExplosionTeach, MoveTutor_Text_ExplosionWhichMon, MoveTutor_EventScript_ExplosionDeclined, MoveTutor_EventScript_ExplosionTaught, FLAG_MOVE_TUTOR_TAUGHT_EXPLOSION
+	move_tutor MOVE_EXPLOSION, MoveTutor_Text_ExplosionTeach, MoveTutor_Text_ExplosionWhichMon, MoveTutor_EventScript_ExplosionDeclined, MoveTutor_EventScript_ExplosionTaught, FLAG_MOVE_TUTOR_TAUGHT_DRACO_METEOR
 	end
 
 MoveTutor_EventScript_ExplosionDeclined::
@@ -157,6 +61,102 @@ MoveTutor_EventScript_ExplosionDeclined::
 
 MoveTutor_EventScript_ExplosionTaught::
 	msgbox MoveTutor_Text_ExplosionTaught, MSGBOX_DEFAULT
+	release
+	end
+
+FallarborTown_Mart_EventScript_WeatherBallTutor::
+	lock
+	faceplayer
+	move_tutor MOVE_WEATHER_BALL, MoveTutor_Text_WeatherBallTeach, MoveTutor_Text_WeatherBallWhichMon, MoveTutor_EventScript_WeatherBallDeclined, MoveTutor_EventScript_WeatherBallTaught, FLAG_MOVE_TUTOR_TAUGHT_WEATHER_BALL
+	end
+
+MoveTutor_EventScript_WeatherBallDeclined::
+	msgbox MoveTutor_Text_WeatherBallDeclined, MSGBOX_DEFAULT
+	release
+	end
+
+MoveTutor_EventScript_WeatherBallTaught::
+	msgbox MoveTutor_Text_WeatherBallTaught, MSGBOX_DEFAULT
+	release
+	end
+
+FortreeCity_House2_EventScript_UTurnTutor::
+	lock
+	faceplayer
+	move_tutor MOVE_U_TURN, MoveTutor_Text_UTurnTeach, MoveTutor_Text_UTurnWhichMon, MoveTutor_EventScript_UTurnDeclined, MoveTutor_EventScript_UTurnTaught, FLAG_MOVE_TUTOR_TAUGHT_U_TURN
+	end
+
+MoveTutor_EventScript_UTurnDeclined::
+	msgbox MoveTutor_Text_UTurnDeclined, MSGBOX_DEFAULT
+	release
+	end
+
+MoveTutor_EventScript_UTurnTaught::
+	msgbox MoveTutor_Text_UTurnTaught, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_DepartmentStoreRooftop_EventScript_FlipTurnTutor::
+	lock
+	faceplayer
+	move_tutor MOVE_FLIP_TURN, MoveTutor_Text_FlipTurnTeach, MoveTutor_Text_FlipTurnWhichMon, MoveTutor_EventScript_FlipTurnDeclined, MoveTutor_EventScript_FlipTurnTaught, FLAG_MOVE_TUTOR_TAUGHT_FLIP_TURN
+	end
+
+MoveTutor_EventScript_FlipTurnDeclined::
+	msgbox MoveTutor_Text_FlipTurnDeclined, MSGBOX_DEFAULT
+	release
+	end
+
+MoveTutor_EventScript_FlipTurnTaught::
+	msgbox MoveTutor_Text_FlipTurnTaught, MSGBOX_DEFAULT
+	release
+	end
+
+MossdeepCity_EventScript_CloseCombatTutor::
+	lock
+	faceplayer
+	move_tutor MOVE_CLOSE_COMBAT, MoveTutor_Text_CloseCombatTeach, MoveTutor_Text_CloseCombatWhichMon, MoveTutor_EventScript_CloseCombatDeclined, MoveTutor_EventScript_CloseCombatTaught, FLAG_MOVE_TUTOR_TAUGHT_CLOSE_COMBAT
+	end
+
+MoveTutor_EventScript_CloseCombatDeclined::
+	msgbox MoveTutor_Text_CloseCombatDeclined, MSGBOX_DEFAULT
+	release
+	end
+
+MoveTutor_EventScript_CloseCombatTaught::
+	msgbox MoveTutor_Text_CloseCombatTaught, MSGBOX_DEFAULT
+	release
+	end
+
+SootopolisCity_PokemonCenter_1F_EventScript_MeteorBeamTutor::
+	lock
+	faceplayer
+	move_tutor MOVE_METEOR_BEAM, MoveTutor_Text_MeteorBeamTeach, MoveTutor_Text_MeteorBeamWhichMon, MoveTutor_EventScript_MeteorBeamDeclined, MoveTutor_EventScript_MeteorBeamTaught, FLAG_MOVE_TUTOR_TAUGHT_METEOR_BEAM
+	end
+
+MoveTutor_EventScript_MeteorBeamDeclined::
+	msgbox MoveTutor_Text_MeteorBeamDeclined, MSGBOX_DEFAULT
+	release
+	end
+
+MoveTutor_EventScript_MeteorBeamTaught::
+	msgbox MoveTutor_Text_MeteorBeamTaught, MSGBOX_DEFAULT
+	release
+	end
+
+PacifidlogTown_PokemonCenter_1F_EventScript_DracoMeteorTutor::
+	lock
+	faceplayer
+	move_tutor MOVE_DRACO_METEOR, MoveTutor_Text_DracoMeteorTeach, MoveTutor_Text_DracoMeteorWhichMon, MoveTutor_EventScript_DracoMeteorDeclined, MoveTutor_EventScript_DracoMeteorTaught, FLAG_MOVE_TUTOR_TAUGHT_DracoMeteor
+	end
+
+MoveTutor_EventScript_DracoMeteorDeclined::
+	msgbox MoveTutor_Text_DracoMeteorDeclined, MSGBOX_DEFAULT
+	release
+	end
+
+MoveTutor_EventScript_DracoMeteorTaught::
+	msgbox MoveTutor_Text_DracoMeteorTaught, MSGBOX_DEFAULT
 	release
 	end
 
