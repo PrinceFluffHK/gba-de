@@ -1064,6 +1064,7 @@ enum __attribute__((packed)) Item
 
     // Custom Items
     ITEM_LEVEL_MACHINE = 882,
+    ITEM_DIGI_LURE = 883,
 
     ITEMS_COUNT,
     ITEM_FIELD_ARROW = ITEMS_COUNT,

@@ -839,6 +839,13 @@ static const struct MenuAction sMultichoiceList_RotomAppliance[] = {
     // {gText_Exit},
 };
 
+static const struct MenuAction sMultichoiceList_DigiLure[] = {
+    {COMPOUND_STRING("Hoenn")},
+    {COMPOUND_STRING("Advance")},
+    {COMPOUND_STRING("Champions")},
+    {COMPOUND_STRING("Prince Fluff")},
+};
+
 static const u8 gText_SeviiIslands[] = _("SEVII ISLANDS");
 static const u8 gText_OneIsland[] = _("ONE ISLAND");
 static const u8 gText_TwoIsland[] = _("TWO ISLAND");
@@ -1263,6 +1270,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_BIKE_SHOP]                  = MULTICHOICE(sMultichoiceList_BikeShop),
     [MULTI_EEVEELUTIONS]               = MULTICHOICE(sMultichoiceList_Eeveelutions),
     [MULTI_ROTOM_APPLIANCE]            = MULTICHOICE(sMultichoiceList_RotomAppliance),
+    [MULTI_DIGI_LURE]                  = MULTICHOICE(sMultichoiceList_DigiLure),
     [MULTI_ISLAND_23]                  = MULTICHOICE(sMultichoiceList_Island23),
     [MULTI_ISLAND_13]                  = MULTICHOICE(sMultichoiceList_Island13),
     [MULTI_ISLAND_12]                  = MULTICHOICE(sMultichoiceList_Island12),

@@ -16405,6 +16405,19 @@ const struct ItemInfo gItemsInfo[] =
         .iconPic = gItemIcon_QuestionMark,
         .iconPalette = gItemIconPalette_QuestionMark,
     },
+
+    [ITEM_DIGI_LURE] =
+    {
+        .name = ITEM_NAME("Digi-Lure"),
+        .price = 0,
+        .importance = 1,
+        .description = COMPOUND_STRING("A device"),
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_FIELD,
+        .fieldUseFunc = ItemUseOutOfBattle_DigiLure,
+        .iconPic = gItemIcon_DNASplicers,
+        .iconPalette = gItemIconPalette_DNASplicers,
+    },
 };
 
 #undef ITEM_NAME

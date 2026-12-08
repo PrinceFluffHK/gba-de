@@ -37,6 +37,7 @@
 #include "pokeblock.h"
 #include "pokemon.h"
 #include "script.h"
+#include "script_menu.h"
 #include "sound.h"
 #include "strings.h"
 #include "string_util.h"
@@ -47,6 +48,7 @@
 #include "constants/event_objects.h"
 #include "constants/item_effects.h"
 #include "constants/items.h"
+#include "constants/rtc.h"
 #include "constants/songs.h"
 #include "region_map.h"
 #include "field_move.h"
@@ -92,6 +94,8 @@ static void ItemUseOnFieldCB_RockSmash(u8 taskId);
 static void ItemUseOnFieldCB_Waterfall(u8 taskId);
 static void ItemUseOnFieldCB_Dive(u8 taskId);
 static void ItemUseOnFieldCB_DiveUnderwater(u8 taskId);
+static void Task_StartDigiLureMenu(u8 taskId);
+static void Task_WaitForDigiLureChoice(u8 taskId);
 
 static const u8 sText_CantDismountBike[] = _("You can't dismount your BIKE here.{PAUSE_UNTIL_PRESS}");
 static const u8 sText_ItemFinderNearby[] = _("Huh?\nThe ITEMFINDER's responding!\pThere's an item buried around here!{PAUSE_UNTIL_PRESS}");
@@ -107,6 +111,7 @@ static const u8 sText_UsedVar2WildRepelled[] = _("{PLAYER} used the\n{STR_VAR_2}
 static const u8 sText_PlayedPokeFluteCatchy[] = _("Played the POKé FLUTE.\pNow, that's a catchy tune!{PAUSE_UNTIL_PRESS}");
 static const u8 sText_PlayedPokeFlute[] = _("Played the POKé FLUTE.");
 static const u8 sText_PokeFluteAwakenedMon[] = _("The POKé FLUTE awakened sleeping\nPOKéMON.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_DigiLurePrompt[] = _("Select encounter mode:");
 
 // EWRAM variables
 EWRAM_DATA static TaskFunc sItemUseOnFieldCB = NULL;
@@ -1444,6 +1449,48 @@ void ItemUseOutOfBattle_Fusion(u8 taskId)
 {
     gItemUseCB = ItemUseCB_Fusion;
     SetUpItemUseCallback(taskId);
+}
+
+void ItemUseOutOfBattle_DigiLure(u8 taskId)
+{
+    if (gTasks[taskId].tUsingRegisteredKeyItem)
+        DisplayItemMessageOnField(taskId, sText_DigiLurePrompt, Task_StartDigiLureMenu);
+    else
+        DisplayItemMessage(taskId, FONT_NORMAL, sText_DigiLurePrompt, Task_StartDigiLureMenu);
+}
+
+static void Task_StartDigiLureMenu(u8 taskId)
+{
+    if (!ScriptMenu_Multichoice(0, 0, MULTI_DIGI_LURE, FALSE))
+        return;
+
+    ScriptContext_Stop();
+    gTasks[taskId].func = Task_WaitForDigiLureChoice;
+}
+
+static void Task_WaitForDigiLureChoice(u8 taskId)
+{
+    static const u8 timeOfDayStartHours[] =
+    {
+        MORNING_HOUR_BEGIN,
+        DAY_HOUR_BEGIN,
+        EVENING_HOUR_BEGIN,
+        NIGHT_HOUR_BEGIN,
+    };
+
+    if (gSpecialVar_Result == 0xFF)
+        return;
+
+    if (gSpecialVar_Result < ARRAY_COUNT(timeOfDayStartHours))
+    {
+        SetTimeOfDay(timeOfDayStartHours[gSpecialVar_Result]);
+        UpdateTimeOfDay(TRUE);
+    }
+
+    if (gTasks[taskId].tUsingRegisteredKeyItem)
+        Task_CloseCantUseKeyItemMessage(taskId);
+    else
+        CloseItemMessage(taskId);
 }
 
 void Task_UseHoneyOnField(u8 taskId)
