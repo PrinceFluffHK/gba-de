@@ -16411,7 +16411,10 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("Digi-Lure"),
         .price = 0,
         .importance = 1,
-        .description = COMPOUND_STRING("A device"),
+        .description = COMPOUND_STRING(
+            "A device that changes\n"
+            "which wild Pokémon\n"
+            "appear."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
         .fieldUseFunc = ItemUseOutOfBattle_DigiLure,
