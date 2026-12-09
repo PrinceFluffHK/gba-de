@@ -1,7 +1,7 @@
 SlateportCity_PokemonFanClub_EventScript_FakeOutTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_FAKE_OUT, MoveTutor_Text_FakeOutTeach, MoveTutor_Text_FakeOutWhichMon, MoveTutor_EventScript_FakeOutDeclined, MoveTutor_EventScript_FakeOutTaught, FLAG_MOVE_TUTOR_TAUGHT_FakeOut
+	move_tutor MOVE_FAKE_OUT, MoveTutor_Text_FakeOutTeach, MoveTutor_Text_FakeOutWhichMon, MoveTutor_EventScript_FakeOutDeclined, MoveTutor_EventScript_FakeOutTaught, FLAG_MOVE_TUTOR_TAUGHT_FAKE_OUT
 	release
 	end
 
@@ -18,7 +18,7 @@ MoveTutor_EventScript_FakeOutTaught::
 MauvilleCity_EventScript_VoltSwitchTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_VOLT_SWITCH, MoveTutor_Text_VoltSwitchTeach, MoveTutor_Text_VoltSwitchWhichMon, MoveTutor_EventScript_VoltSwitchDeclined, MoveTutor_EventScript_VoltSwitchTaught, FLAG_MOVE_TUTOR_TAUGHT_ROLL
+	move_tutor MOVE_VOLT_SWITCH, MoveTutor_Text_VoltSwitchTeach, MoveTutor_Text_VoltSwitchWhichMon, MoveTutor_EventScript_VoltSwitchDeclined, MoveTutor_EventScript_VoltSwitchTaught, FLAG_MOVE_TUTOR_TAUGHT_VOLT_SWITCH
 	release
 	end
 
@@ -51,7 +51,7 @@ MoveTutor_EventScript_BodyPressTaught::
 LavaridgeTown_House_EventScript_ExplosionTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_EXPLOSION, MoveTutor_Text_ExplosionTeach, MoveTutor_Text_ExplosionWhichMon, MoveTutor_EventScript_ExplosionDeclined, MoveTutor_EventScript_ExplosionTaught, FLAG_MOVE_TUTOR_TAUGHT_DRACO_METEOR
+	move_tutor MOVE_EXPLOSION, MoveTutor_Text_ExplosionTeach, MoveTutor_Text_ExplosionWhichMon, MoveTutor_EventScript_ExplosionDeclined, MoveTutor_EventScript_ExplosionTaught, FLAG_MOVE_TUTOR_TAUGHT_EXPLOSION
 	end
 
 MoveTutor_EventScript_ExplosionDeclined::
@@ -147,7 +147,7 @@ MoveTutor_EventScript_MeteorBeamTaught::
 PacifidlogTown_PokemonCenter_1F_EventScript_DracoMeteorTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_DRACO_METEOR, MoveTutor_Text_DracoMeteorTeach, MoveTutor_Text_DracoMeteorWhichMon, MoveTutor_EventScript_DracoMeteorDeclined, MoveTutor_EventScript_DracoMeteorTaught, FLAG_MOVE_TUTOR_TAUGHT_DracoMeteor
+	move_tutor MOVE_DRACO_METEOR, MoveTutor_Text_DracoMeteorTeach, MoveTutor_Text_DracoMeteorWhichMon, MoveTutor_EventScript_DracoMeteorDeclined, MoveTutor_EventScript_DracoMeteorTaught, FLAG_MOVE_TUTOR_TAUGHT_DRACO_METEOR
 	end
 
 MoveTutor_EventScript_DracoMeteorDeclined::

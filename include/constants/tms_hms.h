@@ -56,13 +56,13 @@
     F(PSYCHIC_TERRAIN) \
     F(CHARGE_BEAM) \
     F(BREAKING_SWIPE) \
-    F(METEOR_BEAM) \
+    F(SUBSTITUTE) \
     F(SCORCHING_SANDS) \
     F(POWER_GEM) \
     F(SUPERCELL_SLAM) \
     F(BUG_BUZZ) \
     F(SCALE_SHOT) \
-    F(FLIP_TURN) \
+    F(FLASH_CANNON) \
     F(POLTERGEIST) \
     F(MYSTICAL_FIRE) \
     F(GRASSY_TERRAIN) \
@@ -71,8 +71,8 @@
     F(TRICK_ROOM) \
     F(SCALD) \
     F(FOCUS_BLAST) \
-    F(BODY_PRESS) \
-    F(FLASH_CANNON) \
+    F(NASTY_PLOT) \
+    F(DUAL_WINGBEAT) \
     F(WILL_O_WISP) \
     F(THUNDER_WAVE) \
     F(MISTY_TERRAIN) \
@@ -86,15 +86,15 @@
     F(TRAILBLAZE) \
     F(PSYCHIC_NOISE) \
     F(DRAIN_PUNCH) \
-    F(U_TURN) \
+    F(PLAY_ROUGH) \
     F(STRUGGLE_BUG) \
-    F(VOLT_SWITCH) \
+    F(EERIE_IMPULSE) \
     F(KNOCK_OFF) \
     F(CHILLING_WATER) \
     F(IMPRISON) \
     F(IRON_HEAD) \
     F(ELECTRIC_TERRAIN) \
-    F(WEATHER_BALL) \
+    F(HYPER_VOICE) \
     F(EARTH_POWER) \
     F(SNARL) \
     F(STONE_EDGE) \
