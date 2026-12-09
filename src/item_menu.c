@@ -161,7 +161,7 @@ static void DoItemSwap(u8);
 static void CancelItemSwap(u8);
 static void PrintTMHMMoveData(enum Item itemId);
 static void PrintContextMenuItems(u8);
-static void PrintContextMenuItemGrid(u8, u8, u8);
+static void PrintContextMenuItemGrid(u8, u8, u8, u8);
 static void Task_ItemContext_SingleRow(u8);
 static void Task_ItemContext_MultipleRows(u8);
 static bool8 IsValidContextMenuPos(s8);
@@ -1752,9 +1752,10 @@ static void OpenContextMenu(u8 taskId)
     else if (gBagMenu->contextMenuNumItems == 2)
         PrintContextMenuItems(BagMenu_AddWindow(ITEMWIN_1x2));
     else if (gBagMenu->contextMenuNumItems == 4)
-        PrintContextMenuItemGrid(BagMenu_AddWindow(ITEMWIN_2x2), 2, 2);
+        PrintContextMenuItemGrid(BagMenu_AddWindow(ITEMWIN_2x2), 2, 2, 0);
     else
-        PrintContextMenuItemGrid(BagMenu_AddWindow(ITEMWIN_2x3), 2, 3);
+        PrintContextMenuItemGrid(BagMenu_AddWindow(ITEMWIN_2x3), 2, 3,
+            gBagMenu->contextMenuItemsPtr == sContextMenuItems_BerriesPocket ? 3 : 0);
 }
 
 static void PrintContextMenuItems(u8 windowId)
@@ -1763,10 +1764,10 @@ static void PrintContextMenuItems(u8 windowId)
     InitMenuInUpperLeftCornerNormal(windowId, gBagMenu->contextMenuNumItems, 0);
 }
 
-static void PrintContextMenuItemGrid(u8 windowId, u8 columns, u8 rows)
+static void PrintContextMenuItemGrid(u8 windowId, u8 columns, u8 rows, u8 initialCursorPos)
 {
     PrintMenuActionGrid(windowId, FONT_NARROW, 8, 1, 56, columns, rows, sItemMenuActions, gBagMenu->contextMenuItemsPtr);
-    InitMenuActionGrid(windowId, 56, columns, rows, 0);
+    InitMenuActionGrid(windowId, 56, columns, rows, initialCursorPos);
 }
 
 static void Task_ItemContext_Normal(u8 taskId)
@@ -2812,9 +2813,9 @@ static void AddBagSortSubMenu(void)
     if (gBagMenu->contextMenuNumItems == 2)
         PrintContextMenuItems(BagMenu_AddWindow(ITEMWIN_1x2));
     else if (gBagMenu->contextMenuNumItems == 4)
-        PrintContextMenuItemGrid(BagMenu_AddWindow(ITEMWIN_2x2), 2, 2);
+        PrintContextMenuItemGrid(BagMenu_AddWindow(ITEMWIN_2x2), 2, 2, 0);
     else
-        PrintContextMenuItemGrid(BagMenu_AddWindow(ITEMWIN_2x3), 2, 3);
+        PrintContextMenuItemGrid(BagMenu_AddWindow(ITEMWIN_2x3), 2, 3, 0);
 }
 
 static void Task_LoadBagSortOptions(u8 taskId)
