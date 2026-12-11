@@ -1306,6 +1306,21 @@ enum NationalDexOrder
     F(JIRACHI) \
     F(DEOXYS)
 
+#define FOREACH_SPECIES_IN_ADVANCE_DEX_ORDER(F) \
+    F(PICHU) \
+    F(PIKACHU) \
+    F(RAICHU)
+
+#define FOREACH_SPECIES_IN_CHAMPIONS_DEX_ORDER(F) \
+    F(PICHU) \
+    F(PIKACHU) \
+    F(RAICHU)
+
+#define FOREACH_SPECIES_IN_PRINCE_FLUFF_DEX_ORDER(F) \
+    F(PICHU) \
+    F(PIKACHU) \
+    F(RAICHU)
+
 // Hoenn Pokédex order
 enum HoennDexOrder
 {

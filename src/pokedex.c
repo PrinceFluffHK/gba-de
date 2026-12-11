@@ -124,6 +124,11 @@ static void Task_DisplayCaughtMonDexPage(u8);
 static void Task_ExitCaughtMonPage(u8);
 static void SpriteCB_SlideCaughtMonToCenter(struct Sprite *sprite);
 static void PrintMonInfo(u32 num, u32, u32 owned, u32 newEntry);
+static const enum NationalDexOrder *GetTimeOfDayRegionalDexOrder(u16 *count);
+static u16 GetRegionalDexLength(void);
+static enum NationalDexOrder GetRegionalDexSpecies(u16 order);
+static u16 GetRegionalDexOrder(enum NationalDexOrder species);
+static u16 GetTimeOfDayRegionalDexCount(u8 caseID);
 static u32 GetMeasurementTextPositions(u32 textElement);
 static void PrintUnknownMonMeasurements(void);
 static u8* GetUnknownMonHeightString(void);
@@ -163,6 +168,109 @@ static void ClearSearchParameterBoxText(void);
 
 // const rom data
 #include "data/pokemon/pokedex_orders.h"
+
+#define TIME_OF_DAY_DEX_TO_NATIONAL(name) NATIONAL_DEX_ ##name,
+static const enum NationalDexOrder sAdvanceDexOrder[] =
+{
+    FOREACH_SPECIES_IN_ADVANCE_DEX_ORDER(TIME_OF_DAY_DEX_TO_NATIONAL)
+};
+
+static const enum NationalDexOrder sChampionsDexOrder[] =
+{
+    FOREACH_SPECIES_IN_CHAMPIONS_DEX_ORDER(TIME_OF_DAY_DEX_TO_NATIONAL)
+};
+
+static const enum NationalDexOrder sPrinceFluffDexOrder[] =
+{
+    FOREACH_SPECIES_IN_PRINCE_FLUFF_DEX_ORDER(TIME_OF_DAY_DEX_TO_NATIONAL)
+};
+#undef TIME_OF_DAY_DEX_TO_NATIONAL
+
+static const enum NationalDexOrder *GetTimeOfDayRegionalDexOrder(u16 *count)
+{
+    if (IS_FRLG || IsNationalPokedexEnabled())
+        return NULL;
+
+    switch (GetTimeOfDayForDex())
+    {
+    case TIME_DAY:
+        *count = ARRAY_COUNT(sAdvanceDexOrder);
+        return sAdvanceDexOrder;
+    case TIME_EVENING:
+        *count = ARRAY_COUNT(sChampionsDexOrder);
+        return sChampionsDexOrder;
+    case TIME_NIGHT:
+        *count = ARRAY_COUNT(sPrinceFluffDexOrder);
+        return sPrinceFluffDexOrder;
+    case TIME_MORNING:
+    default:
+        return NULL;
+    }
+}
+
+static u16 GetRegionalDexLength(void)
+{
+    u16 count = 0;
+    if (GetTimeOfDayRegionalDexOrder(&count) != NULL)
+        return count;
+    return REGIONAL_DEX_COUNT;
+}
+
+static enum NationalDexOrder GetRegionalDexSpecies(u16 order)
+{
+    u16 count = 0;
+    const enum NationalDexOrder *dexOrder = GetTimeOfDayRegionalDexOrder(&count);
+
+    if (dexOrder != NULL)
+    {
+        if (order == 0 || order > count)
+            return NATIONAL_DEX_NONE;
+        return dexOrder[order - 1];
+    }
+
+    return RegionalToNationalOrder(order);
+}
+
+static u16 GetRegionalDexOrder(enum NationalDexOrder species)
+{
+    u16 count = 0;
+    const enum NationalDexOrder *dexOrder = GetTimeOfDayRegionalDexOrder(&count);
+    u16 i;
+
+    if (dexOrder != NULL)
+    {
+        for (i = 0; i < count; i++)
+        {
+            if (dexOrder[i] == species)
+                return i + 1;
+        }
+        return 0;
+    }
+
+    return NationalToRegionalOrder(species);
+}
+
+static u16 GetTimeOfDayRegionalDexCount(u8 caseID)
+{
+    u16 dexCount = 0;
+    u16 count = 0;
+    u16 i;
+    const enum NationalDexOrder *dexOrder = GetTimeOfDayRegionalDexOrder(&dexCount);
+
+    if (dexOrder == NULL)
+        return GetRegionalPokedexCount(caseID);
+
+    if (caseID != FLAG_GET_SEEN && caseID != FLAG_GET_CAUGHT)
+        return 0;
+
+    for (i = 0; i < dexCount; i++)
+    {
+        if (GetSetPokedexFlag(dexOrder[i], caseID))
+            count++;
+    }
+
+    return count;
+}
 
 static const struct OamData sOamData_ScrollBar =
 {
@@ -1476,8 +1584,8 @@ void CB2_OpenPokedex(void)
         sPokedexView->selectedScreen = AREA_SCREEN;
         if (!IsNationalPokedexEnabled())
         {
-            sPokedexView->seenCount = GetRegionalPokedexCount(FLAG_GET_SEEN);
-            sPokedexView->ownCount = GetRegionalPokedexCount(FLAG_GET_CAUGHT);
+            sPokedexView->seenCount = GetTimeOfDayRegionalDexCount(FLAG_GET_SEEN);
+            sPokedexView->ownCount = GetTimeOfDayRegionalDexCount(FLAG_GET_CAUGHT);
         }
         else
         {
@@ -2091,7 +2199,7 @@ void CreatePokedexList(u8 dexMode, u8 order)
     {
     default:
     case DEX_MODE_HOENN:
-        temp_dexCount = REGIONAL_DEX_COUNT;
+        temp_dexCount = GetRegionalDexLength();
         temp_isHoennDex = TRUE;
         break;
     case DEX_MODE_NATIONAL:
@@ -2102,7 +2210,7 @@ void CreatePokedexList(u8 dexMode, u8 order)
         }
         else
         {
-            temp_dexCount = REGIONAL_DEX_COUNT;
+            temp_dexCount = GetRegionalDexLength();
             temp_isHoennDex = TRUE;
         }
         break;
@@ -2115,7 +2223,7 @@ void CreatePokedexList(u8 dexMode, u8 order)
         {
             if (temp_isHoennDex)
             {
-                temp_dexNum = RegionalToNationalOrder(i + 1);
+                temp_dexNum = GetRegionalDexSpecies(i + 1);
             }
             else
             {
@@ -2143,7 +2251,7 @@ void CreatePokedexList(u8 dexMode, u8 order)
         {
             temp_dexNum = gPokedexOrder_Alphabetical[i];
 
-            if (temp_dexNum <= NATIONAL_DEX_COUNT && (!temp_isHoennDex || NationalToRegionalOrder(temp_dexNum) != 0) && GetSetPokedexFlag(temp_dexNum, FLAG_GET_SEEN))
+            if (temp_dexNum <= NATIONAL_DEX_COUNT && (!temp_isHoennDex || GetRegionalDexOrder(temp_dexNum) != 0) && GetSetPokedexFlag(temp_dexNum, FLAG_GET_SEEN))
             {
                 sPokedexView->pokedexList[sPokedexView->pokemonListCount].dexNum = temp_dexNum;
                 sPokedexView->pokedexList[sPokedexView->pokemonListCount].seen = TRUE;
@@ -2157,7 +2265,7 @@ void CreatePokedexList(u8 dexMode, u8 order)
         {
             temp_dexNum = gPokedexOrder_Weight[i];
 
-            if (temp_dexNum <= NATIONAL_DEX_COUNT && (!temp_isHoennDex || NationalToRegionalOrder(temp_dexNum) != 0) && GetSetPokedexFlag(temp_dexNum, FLAG_GET_CAUGHT))
+            if (temp_dexNum <= NATIONAL_DEX_COUNT && (!temp_isHoennDex || GetRegionalDexOrder(temp_dexNum) != 0) && GetSetPokedexFlag(temp_dexNum, FLAG_GET_CAUGHT))
             {
                 sPokedexView->pokedexList[sPokedexView->pokemonListCount].dexNum = temp_dexNum;
                 sPokedexView->pokedexList[sPokedexView->pokemonListCount].seen = TRUE;
@@ -2171,7 +2279,7 @@ void CreatePokedexList(u8 dexMode, u8 order)
         {
             temp_dexNum = gPokedexOrder_Weight[i];
 
-            if (temp_dexNum <= NATIONAL_DEX_COUNT && (!temp_isHoennDex || NationalToRegionalOrder(temp_dexNum) != 0) && GetSetPokedexFlag(temp_dexNum, FLAG_GET_CAUGHT))
+            if (temp_dexNum <= NATIONAL_DEX_COUNT && (!temp_isHoennDex || GetRegionalDexOrder(temp_dexNum) != 0) && GetSetPokedexFlag(temp_dexNum, FLAG_GET_CAUGHT))
             {
                 sPokedexView->pokedexList[sPokedexView->pokemonListCount].dexNum = temp_dexNum;
                 sPokedexView->pokedexList[sPokedexView->pokemonListCount].seen = TRUE;
@@ -2185,7 +2293,7 @@ void CreatePokedexList(u8 dexMode, u8 order)
         {
             temp_dexNum = gPokedexOrder_Height[i];
 
-            if (temp_dexNum <= NATIONAL_DEX_COUNT && (!temp_isHoennDex || NationalToRegionalOrder(temp_dexNum) != 0) && GetSetPokedexFlag(temp_dexNum, FLAG_GET_CAUGHT))
+            if (temp_dexNum <= NATIONAL_DEX_COUNT && (!temp_isHoennDex || GetRegionalDexOrder(temp_dexNum) != 0) && GetSetPokedexFlag(temp_dexNum, FLAG_GET_CAUGHT))
             {
                 sPokedexView->pokedexList[sPokedexView->pokemonListCount].dexNum = temp_dexNum;
                 sPokedexView->pokedexList[sPokedexView->pokemonListCount].seen = TRUE;
@@ -2199,7 +2307,7 @@ void CreatePokedexList(u8 dexMode, u8 order)
         {
             temp_dexNum = gPokedexOrder_Height[i];
 
-            if (temp_dexNum <= NATIONAL_DEX_COUNT && (!temp_isHoennDex || NationalToRegionalOrder(temp_dexNum) != 0) && GetSetPokedexFlag(temp_dexNum, FLAG_GET_CAUGHT))
+            if (temp_dexNum <= NATIONAL_DEX_COUNT && (!temp_isHoennDex || GetRegionalDexOrder(temp_dexNum) != 0) && GetSetPokedexFlag(temp_dexNum, FLAG_GET_CAUGHT))
             {
                 sPokedexView->pokedexList[sPokedexView->pokemonListCount].dexNum = temp_dexNum;
                 sPokedexView->pokedexList[sPokedexView->pokemonListCount].seen = TRUE;
@@ -2339,7 +2447,7 @@ void CreateMonDexNum(u16 entryNum, u8 left, u8 top, u16 unused)
 
     dexNum = sPokedexView->pokedexList[entryNum].dexNum;
     if (sPokedexView->dexMode == DEX_MODE_HOENN)
-        dexNum = NationalToRegionalOrder(dexNum);
+        dexNum = GetRegionalDexOrder(dexNum);
     memcpy(text, sText_No0000, ARRAY_COUNT(sText_No0000));
     if (NATIONAL_DEX_COUNT > 999 && sPokedexView->dexMode != DEX_MODE_HOENN)
     {
@@ -2847,7 +2955,7 @@ static void CreateInterfaceSprites(u8 page)
             StartSpriteAnim(&gSprites[spriteId], 1);
 
             // Hoenn seen value - 100s
-            seenOwnedCount = GetRegionalPokedexCount(FLAG_GET_SEEN);
+            seenOwnedCount = GetTimeOfDayRegionalDexCount(FLAG_GET_SEEN);
             drawNextDigit = FALSE;
             spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, counterX100s, 45, 1);
             digitNum = seenOwnedCount / 100;
@@ -2904,7 +3012,7 @@ static void CreateInterfaceSprites(u8 page)
             digitNum = ((sPokedexView->seenCount % 1000) % 100) % 10;
             StartSpriteAnim(&gSprites[spriteId], digitNum);
 
-            seenOwnedCount = GetRegionalPokedexCount(FLAG_GET_CAUGHT);
+            seenOwnedCount = GetTimeOfDayRegionalDexCount(FLAG_GET_CAUGHT);
 
             // Hoenn owned value - 100s
             drawNextDigit = FALSE;
@@ -4168,7 +4276,7 @@ static void PrintMonInfo(u32 num, u32 value, u32 owned, u32 newEntry)
     if (newEntry)
         PrintInfoScreenText(sText_PokedexRegistration, GetStringCenterAlignXOffset(FONT_NORMAL, sText_PokedexRegistration, DISPLAY_WIDTH), 0);
     if (value == 0)
-        value = NationalToRegionalOrder(num);
+        value = GetRegionalDexOrder(num);
     else
         value = num;
 
