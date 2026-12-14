@@ -53,7 +53,7 @@ PewterCity_EventScript_ShroomishEnableChallengeMode::
 	waitfanfare
 	closemessage
 	increasedifficulty
-	setflag FLAG_HIDE_PEWTER_CITY_SHROOMISH
+	setflag FLAG_HIDE_VIRIDIAN_CITY_SHROOMISH
 	clearflag FLAG_HIDE_PALLET_TOWN_SHROOMISH
 	goto PewterCity_EventScript_ShroomishBye
 	end
@@ -66,14 +66,14 @@ PewterCity_EventScript_ShroomishKeepStandardMode::
 PewterCity_EventScript_ShroomishBye::
 	msgbox PewterCity_Text_KnowWhereToFindMe, MSGBOX_DEFAULT
 	delay 5
-	applymovement LOCALID_PEWTER_SHROOMISH, PewterCity_Movement_ShroomishSpin
+	applymovement LOCALID_VIRIDIAN_SHROOMISH, PewterCity_Movement_ShroomishSpin
 	playmoncry SPECIES_SHROOMISH, CRY_MODE_NORMAL
 	waitmovement 0
 	playse SE_M_EXPLOSION
-	applymovement LOCALID_PEWTER_SHROOMISH, PewterCity_Movement_ShroomishJumpAway
+	applymovement LOCALID_VIRIDIAN_SHROOMISH, PewterCity_Movement_ShroomishJumpAway
 	waitmovement 0
-	removeobject LOCALID_PEWTER_SHROOMISH
-	setflag FLAG_HIDE_PEWTER_CITY_SHROOMISH
+	removeobject LOCALID_VIRIDIAN_SHROOMISH
+	setflag FLAG_HIDE_VIRIDIAN_CITY_SHROOMISH
 	clearflag FLAG_HIDE_PALLET_TOWN_SHROOMISH
 	release
 	end
