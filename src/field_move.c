@@ -3,9 +3,11 @@
 #include "field_move.h"
 #include "fldeff.h"
 #include "fldeff_misc.h"
+#include "item.h"
 #include "party_menu.h"
 #include "strings.h"
 #include "constants/field_move.h"
+#include "constants/items.h"
 #include "constants/moves.h"
 #include "constants/party_menu.h"
 
@@ -19,14 +21,82 @@ static bool32 IsAlwaysTrue(void)
     return TRUE;
 }
 
-static bool32 CanUseCut(void) { return FlagGet(IS_FRLG ? FLAG_BADGE02_GET : FLAG_BADGE01_GET); }
-static bool32 CanUseFieldFlash(void) { return FlagGet(IS_FRLG ? FLAG_BADGE01_GET : FLAG_BADGE02_GET); }
-static bool32 CanUseRockSmash(void) { return FlagGet(IS_FRLG ? FLAG_BADGE01_GET : FLAG_BADGE03_GET); }
-static bool32 CanUseStrength(void) { return FlagGet(FLAG_BADGE04_GET); }
-static bool32 CanUseSurf(void) { return FlagGet(FLAG_BADGE05_GET); }
-static bool32 CanUseFieldFly(void) { return FlagGet(IS_FRLG ? FLAG_BADGE03_GET : FLAG_BADGE06_GET); }
-static bool32 CanUseDive(void) { return FlagGet(FLAG_BADGE07_GET); }
-static bool32 CanUseWaterfall(void) { return FlagGet(IS_FRLG ? FLAG_BADGE07_GET : FLAG_BADGE08_GET); }
+static bool32 HasObtainedHM(enum Item item, u16 receivedFlag)
+{
+    if (IS_FRLG)
+        return CheckBagHasItem(item, 1);
+    return FlagGet(receivedFlag);
+}
+
+bool32 FieldMove_HasRequiredHM(enum FieldMove fieldMove)
+{
+    switch (fieldMove)
+    {
+    case FIELD_MOVE_CUT:
+        return HasObtainedHM(ITEM_HM_CUT, FLAG_RECEIVED_HM_CUT);
+    case FIELD_MOVE_FLY:
+        return HasObtainedHM(ITEM_HM_FLY, FLAG_RECEIVED_HM_FLY);
+    case FIELD_MOVE_SURF:
+        return HasObtainedHM(ITEM_HM_SURF, FLAG_RECEIVED_HM_SURF);
+    case FIELD_MOVE_STRENGTH:
+        return HasObtainedHM(ITEM_HM_STRENGTH, FLAG_RECEIVED_HM_STRENGTH);
+    case FIELD_MOVE_FLASH:
+        return HasObtainedHM(ITEM_HM_FLASH, FLAG_RECEIVED_HM_FLASH);
+    case FIELD_MOVE_ROCK_SMASH:
+        return HasObtainedHM(ITEM_HM_ROCK_SMASH, FLAG_RECEIVED_HM_ROCK_SMASH);
+    case FIELD_MOVE_WATERFALL:
+        return HasObtainedHM(ITEM_HM_WATERFALL, FLAG_RECEIVED_HM_WATERFALL);
+    case FIELD_MOVE_DIVE:
+        return HasObtainedHM(ITEM_HM_DIVE, FLAG_RECEIVED_HM_DIVE);
+    default:
+        return TRUE;
+    }
+}
+
+static bool32 CanUseHMFieldMove(enum FieldMove fieldMove, u16 badgeFlag)
+{
+    return FieldMove_HasRequiredHM(fieldMove) && FlagGet(badgeFlag);
+}
+
+static bool32 CanUseCut(void)
+{
+    return CanUseHMFieldMove(FIELD_MOVE_CUT, IS_FRLG ? FLAG_BADGE02_GET : FLAG_BADGE01_GET);
+}
+
+static bool32 CanUseFieldFlash(void)
+{
+    return CanUseHMFieldMove(FIELD_MOVE_FLASH, IS_FRLG ? FLAG_BADGE01_GET : FLAG_BADGE02_GET);
+}
+
+static bool32 CanUseRockSmash(void)
+{
+    return CanUseHMFieldMove(FIELD_MOVE_ROCK_SMASH, IS_FRLG ? FLAG_BADGE06_GET : FLAG_BADGE03_GET);
+}
+
+static bool32 CanUseStrength(void)
+{
+    return CanUseHMFieldMove(FIELD_MOVE_STRENGTH, FLAG_BADGE04_GET);
+}
+
+static bool32 CanUseSurf(void)
+{
+    return CanUseHMFieldMove(FIELD_MOVE_SURF, FLAG_BADGE05_GET);
+}
+
+static bool32 CanUseFieldFly(void)
+{
+    return CanUseHMFieldMove(FIELD_MOVE_FLY, IS_FRLG ? FLAG_BADGE03_GET : FLAG_BADGE06_GET);
+}
+
+static bool32 CanUseDive(void)
+{
+    return CanUseHMFieldMove(FIELD_MOVE_DIVE, FLAG_BADGE07_GET);
+}
+
+static bool32 CanUseWaterfall(void)
+{
+    return CanUseHMFieldMove(FIELD_MOVE_WATERFALL, IS_FRLG ? FLAG_BADGE07_GET : FLAG_BADGE08_GET);
+}
 
 const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
 {
@@ -34,6 +104,7 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
     {
         .fieldMoveFunc = SetUpFieldMove_Cut,
         .isUnlockedFunc = CanUseCut,
+        .canUseFunc = CanUseFieldMove_Cut,
         .moveID = MOVE_CUT,
         .partyMsgID = PARTY_MSG_NOTHING_TO_CUT,
     },
@@ -42,6 +113,7 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
     {
         .fieldMoveFunc = SetUpFieldMove_Flash,
         .isUnlockedFunc = CanUseFieldFlash,
+        .canUseFunc = CanUseFieldMove_Flash,
         .moveID = MOVE_FLASH,
         .partyMsgID = PARTY_MSG_CANT_USE_HERE,
     },
@@ -50,6 +122,7 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
     {
         .fieldMoveFunc = SetUpFieldMove_RockSmash,
         .isUnlockedFunc = CanUseRockSmash,
+        .canUseFunc = CanUseFieldMove_RockSmash,
         .moveID = MOVE_ROCK_SMASH,
         .partyMsgID = PARTY_MSG_CANT_USE_HERE,
     },
@@ -58,6 +131,7 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
     {
         .fieldMoveFunc = SetUpFieldMove_Strength,
         .isUnlockedFunc = CanUseStrength,
+        .canUseFunc = CanUseFieldMove_Strength,
         .moveID = MOVE_STRENGTH,
         .partyMsgID = PARTY_MSG_CANT_USE_HERE,
     },
@@ -66,6 +140,7 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
     {
         .fieldMoveFunc = SetUpFieldMove_Surf,
         .isUnlockedFunc = CanUseSurf,
+        .canUseFunc = CanUseFieldMove_Surf,
         .moveID = MOVE_SURF,
         .partyMsgID = PARTY_MSG_CANT_SURF_HERE,
     },
@@ -74,6 +149,7 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
     {
         .fieldMoveFunc = SetUpFieldMove_Fly,
         .isUnlockedFunc = CanUseFieldFly,
+        .canUseFunc = CanUseFieldMove_Fly,
         .moveID = MOVE_FLY,
         .partyMsgID = PARTY_MSG_CANT_USE_HERE,
     },
@@ -82,6 +158,7 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
     {
         .fieldMoveFunc = SetUpFieldMove_Dive,
         .isUnlockedFunc = CanUseDive,
+        .canUseFunc = CanUseFieldMove_Dive,
         .moveID = MOVE_DIVE,
         .partyMsgID = PARTY_MSG_CANT_USE_HERE,
     },
@@ -90,6 +167,7 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
     {
         .fieldMoveFunc = SetUpFieldMove_Waterfall,
         .isUnlockedFunc = CanUseWaterfall,
+        .canUseFunc = CanUseFieldMove_Waterfall,
         .moveID = MOVE_WATERFALL,
         .partyMsgID = PARTY_MSG_CANT_USE_HERE,
     },

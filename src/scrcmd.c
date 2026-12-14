@@ -2300,16 +2300,35 @@ bool8 ScrCmd_checkfieldmove(struct ScriptContext *ctx)
     Script_RequestEffects(SCREFF_V1);
 
     gSpecialVar_Result = PARTY_SIZE;
+    if (!FieldMove_HasRequiredHM(fieldMove))
+        return FALSE;
     if (doUnlockedCheck && !IsFieldMoveUnlocked(fieldMove))
         return FALSE;
 
     move = FieldMove_GetMoveId(fieldMove);
+    if (IsMoveHM(move))
+    {
+        u8 partyMon = GetPartyMonThatCanLearnHM(move);
+
+        if (partyMon != PARTY_SIZE)
+        {
+            gSpecialVar_Result = partyMon;
+            gSpecialVar_0x8004 = GetMonData(&gParties[B_TRAINER_PLAYER][partyMon], MON_DATA_SPECIES);
+        }
+        return FALSE;
+    }
+
     for (u32 i = 0; i < PARTY_SIZE; i++)
     {
         enum Species species = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES);
+
         if (!species)
             break;
-        if (!GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_IS_EGG) && MonKnowsMove(&gParties[B_TRAINER_PLAYER][i], move) == TRUE)
+
+        if (GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_IS_EGG))
+            continue;
+
+        if (MonKnowsMove(&gParties[B_TRAINER_PLAYER][i], move))
         {
             gSpecialVar_Result = i;
             gSpecialVar_0x8004 = species;
@@ -2532,6 +2551,7 @@ void NativeFunc_PokemartStandard(struct ScriptContext *ctx)
 
     CreatePokemartMenu(itemLists[badgeCount]);
     ScriptContext_Stop();
+    ctx->waitAfterCallNative = TRUE;
 }
 
 bool8 ScrCmd_pokemartdecoration(struct ScriptContext *ctx)
@@ -3296,6 +3316,7 @@ static bool32 EventEvolution(u32 partyIndex)
 
 static void TriggerMultipleEvolutions_Repeatable(void)
 {
+    u32 triedEvolvingCopy = gTriedEvolving;
     if (gSpecialVar_Result == EVO_EVENT_SUCCESSFUL)
         gSpecialVar_0x8006++;
 
@@ -3310,9 +3331,11 @@ static void TriggerMultipleEvolutions_Repeatable(void)
         }
     }
 
-    gTriedEvolving = 0;
     gSpecialVar_Result = gSpecialVar_0x8006;
-    SetMainCallback2(CB2_ReturnToFieldContinueScript);
+    if (triedEvolvingCopy != 0)
+        SetMainCallback2(CB2_ReturnToFieldContinueScript);
+
+    gTriedEvolving = 0;
 }
 
 void Script_TriggerMultipleEvolutions(struct ScriptContext *ctx)

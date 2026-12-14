@@ -89,6 +89,8 @@ void CB2_ShowPartyMenuForItemUse(void);
 void ItemUseCB_BattleScript(u8 taskId, TaskFunc task);
 void ItemUseCB_BattleChooseMove(u8 taskId, TaskFunc task);
 void ItemUseCB_Medicine(u8 taskId, TaskFunc task);
+void ItemUseCB_FlameOrb(u8 taskId, TaskFunc task);
+void ItemUseCB_ToxicOrb(u8 taskId, TaskFunc task);
 void ItemUseCB_AbilityCapsule(u8 taskId, TaskFunc task);
 void ItemUseCB_AbilityPatch(u8 taskId, TaskFunc task);
 void ItemUseCB_Mint(u8 taskId, TaskFunc task);
@@ -141,6 +143,10 @@ void BufferMoveDeleterNicknameAndMove(void);
 void GetNumMovesSelectedMonHas(void);
 void MoveDeleterChooseMoveToForget(void);
 
+bool32 CanUseFieldMove_Surf(void);
+bool32 CanUseFieldMove_Fly(void);
+bool32 CanUseFieldMove_Waterfall(void);
+bool32 CanUseFieldMove_Dive(void);
 bool32 SetUpFieldMove_Surf(void);
 bool32 SetUpFieldMove_Fly(void);
 bool32 SetUpFieldMove_Waterfall(void);
@@ -149,6 +155,7 @@ bool32 SetUpFieldMove_RockClimb(void);
 
 #if TESTING
 s8 Test_UpdatePartySelectionSingleLayout(s8 slotId, s8 movementDir, bool8 chooseHalf, u8 lastSelectedSlot);
+u8 Test_GetPartyLayoutFromBattleType(void);
 #endif
 
 #endif // GUARD_PARTY_MENU_H

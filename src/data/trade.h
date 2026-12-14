@@ -968,53 +968,53 @@ static const union AffineAnimCmd *const sAffineAnims_CrossingMonPics[] =
 
 static const struct InGameTrade sIngameTrades[] =
 {
-    [INGAME_TRADE_SEEDOT] =
+    [INGAME_TRADE_NACLI] =
     {
-        .nickname = _("DOTS"),
-        .species = SPECIES_SEEDOT,
+        .nickname = _("Saltine"),
+        .species = SPECIES_NACLI,
         .ivs = {31, 31, 31, 31, 31, 31},
-        .abilityNum = 1,
+        .abilityNum = 0,
         .otId = 38726,
         .conditions = {30, 5, 5, 5, 5},
         .personality = 0x84,
-        .heldItem = ITEM_CHESTO_BERRY,
+        .heldItem = ITEM_NONE,
         .mailNum = -1,
-        .otName = _("KOBE"),
+        .otName = _("Mario"),
         .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_RALTS
+        .requestedSpecies = SPECIES_WHISMUR
     },
-    [INGAME_TRADE_PLUSLE] =
+    [INGAME_TRADE_PAWNIARD] =
     {
-        .nickname = _("PLUSES"),
-        .species = SPECIES_PLUSLE,
+        .nickname = _("Le Sabre"),
+        .species = SPECIES_PAWNIARD,
         .ivs = {31, 31, 31, 31, 31, 31},
         .abilityNum = 0,
         .otId = 73996,
         .conditions = {5, 5, 30, 5, 5},
         .personality = 0x6F,
-        .heldItem = ITEM_WOOD_MAIL,
+        .heldItem = ITEM_NONE,
         .mailNum = 0,
-        .otName = _("ROMAN"),
+        .otName = _("Zoran"),
         .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_VOLBEAT
+        .requestedSpecies = SPECIES_WHISMUR
     },
-    [INGAME_TRADE_HORSEA] =
+    [INGAME_TRADE_SKRELP] =
     {
-        .nickname = _("SEASOR"),
-        .species = SPECIES_HORSEA,
+        .nickname = _("Seabiscuit"),
+        .species = SPECIES_SKRELP,
         .ivs = {31, 31, 31, 31, 31, 31},
-        .abilityNum = 0,
+        .abilityNum = 2,
         .otId = 46285,
         .conditions = {5, 5, 5, 5, 30},
         .personality = 0x7F,
-        .heldItem = ITEM_WAVE_MAIL,
+        .heldItem = ITEM_DRAGALGITE,
         .mailNum = 1,
-        .otName = _("SKYLAR"),
-        .otGender = MALE,
+        .otName = _("Cale"),
+        .otGender = FEMALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_BAGON
+        .requestedSpecies = SPECIES_WHISMUR
     },
     [INGAME_TRADE_MEOWTH] =
     {
@@ -1030,7 +1030,7 @@ static const struct InGameTrade sIngameTrades[] =
         .otName = _("ISIS"),
         .otGender = FEMALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_SKITTY
+        .requestedSpecies = SPECIES_WHISMUR
     },
     [INGAME_TRADE_MR_MIME] = 
     {
@@ -1046,7 +1046,7 @@ static const struct InGameTrade sIngameTrades[] =
         .otName = _("REYLEY"),
         .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_ABRA
+        .requestedSpecies = SPECIES_WHISMUR
     },
     [INGAME_TRADE_JYNX] = 
     {
@@ -1062,7 +1062,7 @@ static const struct InGameTrade sIngameTrades[] =
         .otName = _("DONTAE"),
         .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_POLIWHIRL
+        .requestedSpecies = SPECIES_WHISMUR
     },
     [INGAME_TRADE_NIDORAN] = 
     {
@@ -1079,7 +1079,7 @@ static const struct InGameTrade sIngameTrades[] =
         .otName = _("SAIGE"),
         .otGender = FEMALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_NIDORAN_M
+        .requestedSpecies = SPECIES_WHISMUR
 #else
         .nickname = _("MR. NIDO"),
         .species = SPECIES_NIDORAN_M,
@@ -1093,7 +1093,7 @@ static const struct InGameTrade sIngameTrades[] =
         .otName = _("SAIGE"),
         .otGender = FEMALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_NIDORAN_F
+        .requestedSpecies = SPECIES_WHISMUR
 #endif
     },
     [INGAME_TRADE_FARFETCHD] = 
@@ -1110,7 +1110,7 @@ static const struct InGameTrade sIngameTrades[] =
         .otName = _("ELYSSA"),
         .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_SPEAROW
+        .requestedSpecies = SPECIES_WHISMUR
     },
     [INGAME_TRADE_NIDORINOA] = 
     {
@@ -1127,7 +1127,7 @@ static const struct InGameTrade sIngameTrades[] =
         .otName = _("TURNER"),
         .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_NIDORINO
+        .requestedSpecies = SPECIES_WHISMUR
 #else
         .nickname = _("NINO"),
         .species = SPECIES_NIDORINO,
@@ -1141,7 +1141,7 @@ static const struct InGameTrade sIngameTrades[] =
         .otName = _("TURNER"),
         .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_NIDORINA
+        .requestedSpecies = SPECIES_WHISMUR
 #endif
     },
     [INGAME_TRADE_LICKITUNG] = 
@@ -1159,9 +1159,9 @@ static const struct InGameTrade sIngameTrades[] =
         .otGender = MALE,
         .sheen = 10,
 #if defined(FIRERED)
-        .requestedSpecies = SPECIES_GOLDUCK
+        .requestedSpecies = SPECIES_WHISMUR
 #else
-        .requestedSpecies = SPECIES_SLOWBRO
+        .requestedSpecies = SPECIES_WHISMUR
 #endif
     },
     [INGAME_TRADE_ELECTRODE] = 
@@ -1178,7 +1178,7 @@ static const struct InGameTrade sIngameTrades[] =
         .otName = _("CLIFTON"),
         .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_RAICHU
+        .requestedSpecies = SPECIES_WHISMUR
     },
     [INGAME_TRADE_TANGELA] = 
     {
@@ -1194,7 +1194,7 @@ static const struct InGameTrade sIngameTrades[] =
         .otName = _("NORMA"),
         .otGender = FEMALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_VENONAT
+        .requestedSpecies = SPECIES_WHISMUR
     },
     [INGAME_TRADE_SEEL] = 
     {
@@ -1210,7 +1210,7 @@ static const struct InGameTrade sIngameTrades[] =
         .otName = _("KOEY"),
         .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_PONYTA
+        .requestedSpecies = SPECIES_WHISMUR
     }
 };
 

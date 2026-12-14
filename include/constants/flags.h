@@ -51,54 +51,54 @@
 
 #else
 
-#define FLAG_UNUSED_0x020    0x20 // Unused Flag
-#define FLAG_UNUSED_0x021    0x21 // Unused Flag
-#define FLAG_UNUSED_0x022    0x22 // Unused Flag
-#define FLAG_UNUSED_0x023    0x23 // Unused Flag
-#define FLAG_UNUSED_0x024    0x24 // Unused Flag
-#define FLAG_UNUSED_0x025    0x25 // Unused Flag
-#define FLAG_UNUSED_0x026    0x26 // Unused Flag
-#define FLAG_UNUSED_0x027    0x27 // Unused Flag
-#define FLAG_UNUSED_0x028    0x28 // Unused Flag
-#define FLAG_UNUSED_0x029    0x29 // Unused Flag
-#define FLAG_UNUSED_0x02A    0x2A // Unused Flag
-#define FLAG_UNUSED_0x02B    0x2B // Unused Flag
-#define FLAG_UNUSED_0x02C    0x2C // Unused Flag
-#define FLAG_UNUSED_0x02D    0x2D // Unused Flag
-#define FLAG_UNUSED_0x02E    0x2E // Unused Flag
-#define FLAG_UNUSED_0x02F    0x2F // Unused Flag
-#define FLAG_UNUSED_0x030    0x30 // Unused Flag
-#define FLAG_UNUSED_0x031    0x31 // Unused Flag
-#define FLAG_UNUSED_0x032    0x32 // Unused Flag
-#define FLAG_UNUSED_0x033    0x33 // Unused Flag
-#define FLAG_UNUSED_0x034    0x34 // Unused Flag
-#define FLAG_UNUSED_0x035    0x35 // Unused Flag
-#define FLAG_UNUSED_0x036    0x36 // Unused Flag
-#define FLAG_UNUSED_0x037    0x37 // Unused Flag
-#define FLAG_UNUSED_0x038    0x38 // Unused Flag
-#define FLAG_UNUSED_0x039    0x39 // Unused Flag
-#define FLAG_UNUSED_0x03A    0x3A // Unused Flag
-#define FLAG_UNUSED_0x03B    0x3B // Unused Flag
-#define FLAG_UNUSED_0x03C    0x3C // Unused Flag
-#define FLAG_UNUSED_0x03D    0x3D // Unused Flag
-#define FLAG_UNUSED_0x03E    0x3E // Unused Flag
-#define FLAG_UNUSED_0x03F    0x3F // Unused Flag
-#define FLAG_UNUSED_0x040    0x40 // Unused Flag
-#define FLAG_UNUSED_0x041    0x41 // Unused Flag
-#define FLAG_UNUSED_0x042    0x42 // Unused Flag
-#define FLAG_UNUSED_0x043    0x43 // Unused Flag
-#define FLAG_UNUSED_0x044    0x44 // Unused Flag
-#define FLAG_UNUSED_0x045    0x45 // Unused Flag
-#define FLAG_UNUSED_0x046    0x46 // Unused Flag
-#define FLAG_UNUSED_0x047    0x47 // Unused Flag
-#define FLAG_UNUSED_0x048    0x48 // Unused Flag
-#define FLAG_UNUSED_0x049    0x49 // Unused Flag
-#define FLAG_UNUSED_0x04A    0x4A // Unused Flag
-#define FLAG_UNUSED_0x04B    0x4B // Unused Flag
-#define FLAG_UNUSED_0x04C    0x4C // Unused Flag
-#define FLAG_UNUSED_0x04D    0x4D // Unused Flag
-#define FLAG_UNUSED_0x04E    0x4E // Unused Flag
-#define FLAG_UNUSED_0x04F    0x4F // Unused Flag
+#define FLAG_RELEARN_EGG_MOVES      0x20 // EmDE
+#define FLAG_RELEARN_TUTOR_MOVES    0x21 // EmDE
+#define FLAG_INSTANT_TEXT           0x22 // EmDE
+#define FLAG_PERFECT_IVS            0x23 // EmDE; Sets all IVs of newly obtained Pokémon to max
+#define FLAG_NAV_FLY                0x24 // EmDE
+#define FLAG_UNUSED_0x025           0x25 // Unused Flag
+#define FLAG_UNUSED_0x026           0x26 // Unused Flag
+#define FLAG_UNUSED_0x027           0x27 // Unused Flag
+#define FLAG_UNUSED_0x028           0x28 // Unused Flag
+#define FLAG_UNUSED_0x029           0x29 // Unused Flag
+#define FLAG_UNUSED_0x02A           0x2A // Unused Flag
+#define FLAG_UNUSED_0x02B           0x2B // Unused Flag
+#define FLAG_UNUSED_0x02C           0x2C // Unused Flag
+#define FLAG_UNUSED_0x02D           0x2D // Unused Flag
+#define FLAG_UNUSED_0x02E           0x2E // Unused Flag
+#define FLAG_UNUSED_0x02F           0x2F // Unused Flag
+#define FLAG_UNUSED_0x030           0x30 // Unused Flag
+#define FLAG_UNUSED_0x031           0x31 // Unused Flag
+#define FLAG_UNUSED_0x032           0x32 // Unused Flag
+#define FLAG_UNUSED_0x033           0x33 // Unused Flag
+#define FLAG_UNUSED_0x034           0x34 // Unused Flag
+#define FLAG_UNUSED_0x035           0x35 // Unused Flag
+#define FLAG_UNUSED_0x036           0x36 // Unused Flag
+#define FLAG_UNUSED_0x037           0x37 // Unused Flag
+#define FLAG_UNUSED_0x038           0x38 // Unused Flag
+#define FLAG_UNUSED_0x039           0x39 // Unused Flag
+#define FLAG_UNUSED_0x03A           0x3A // Unused Flag
+#define FLAG_UNUSED_0x03B           0x3B // Unused Flag
+#define FLAG_UNUSED_0x03C           0x3C // Unused Flag
+#define FLAG_UNUSED_0x03D           0x3D // Unused Flag
+#define FLAG_UNUSED_0x03E           0x3E // Unused Flag
+#define FLAG_UNUSED_0x03F           0x3F // Unused Flag
+#define FLAG_UNUSED_0x040           0x40 // Unused Flag
+#define FLAG_UNUSED_0x041           0x41 // Unused Flag
+#define FLAG_UNUSED_0x042           0x42 // Unused Flag
+#define FLAG_UNUSED_0x043           0x43 // Unused Flag
+#define FLAG_UNUSED_0x044           0x44 // Unused Flag
+#define FLAG_UNUSED_0x045           0x45 // Unused Flag
+#define FLAG_UNUSED_0x046           0x46 // Unused Flag
+#define FLAG_UNUSED_0x047           0x47 // Unused Flag
+#define FLAG_UNUSED_0x048           0x48 // Unused Flag
+#define FLAG_UNUSED_0x049           0x49 // Unused Flag
+#define FLAG_UNUSED_0x04A           0x4A // Unused Flag
+#define FLAG_UNUSED_0x04B           0x4B // Unused Flag
+#define FLAG_UNUSED_0x04C           0x4C // Unused Flag
+#define FLAG_UNUSED_0x04D           0x4D // Unused Flag
+#define FLAG_UNUSED_0x04E           0x4E // Unused Flag
+#define FLAG_UNUSED_0x04F           0x4F // Unused Flag
 
 // Scripts
 #define FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA_STILL  0x50
@@ -476,16 +476,16 @@
 #define FLAG_SHOWN_EON_TICKET                0x1AE
 #define FLAG_SHOWN_AURORA_TICKET             0x1AF
 #define FLAG_SHOWN_OLD_SEA_MAP               0x1B0
-#define FLAG_MOVE_TUTOR_TAUGHT_SWAGGER       0x1B1
-#define FLAG_MOVE_TUTOR_TAUGHT_ROLLOUT       0x1B2
-#define FLAG_MOVE_TUTOR_TAUGHT_FURY_CUTTER   0x1B3
-#define FLAG_MOVE_TUTOR_TAUGHT_MIMIC         0x1B4
-#define FLAG_MOVE_TUTOR_TAUGHT_METRONOME     0x1B5
-#define FLAG_MOVE_TUTOR_TAUGHT_SLEEP_TALK    0x1B6
-#define FLAG_MOVE_TUTOR_TAUGHT_SUBSTITUTE    0x1B7
-#define FLAG_MOVE_TUTOR_TAUGHT_DYNAMICPUNCH  0x1B8
-#define FLAG_MOVE_TUTOR_TAUGHT_DOUBLE_EDGE   0x1B9
-#define FLAG_MOVE_TUTOR_TAUGHT_EXPLOSION     0x1BA
+#define FLAG_MOVE_TUTOR_TAUGHT_FAKE_OUT      0x1B1
+#define FLAG_MOVE_TUTOR_TAUGHT_VOLT_SWITCH   0x1B2
+#define FLAG_MOVE_TUTOR_TAUGHT_BODY_PRESS    0x1B3
+#define FLAG_MOVE_TUTOR_TAUGHT_EXPLOSION     0x1B4
+#define FLAG_MOVE_TUTOR_TAUGHT_WEATHER_BALL  0x1B5
+#define FLAG_MOVE_TUTOR_TAUGHT_U_TURN        0x1B6
+#define FLAG_MOVE_TUTOR_TAUGHT_FLIP_TURN     0x1B7
+#define FLAG_MOVE_TUTOR_TAUGHT_CLOSE_COMBAT  0x1B8
+#define FLAG_MOVE_TUTOR_TAUGHT_METEOR_BEAM   0x1B9
+#define FLAG_MOVE_TUTOR_TAUGHT_DRACO_METEOR  0x1BA
 #define FLAG_DEFEATED_REGIROCK               0x1BB
 #define FLAG_DEFEATED_REGICE                 0x1BC
 #define FLAG_DEFEATED_REGISTEEL              0x1BD
@@ -1222,10 +1222,10 @@
 #define FLAG_ITEM_SAFARI_ZONE_NORTH_EAST_NUGGET                     0x491
 #define FLAG_ITEM_SAFARI_ZONE_SOUTH_EAST_BIG_PEARL                  0x492
 
-#define FLAG_UNUSED_0x493                                           0x493 // Unused Flag
-#define FLAG_UNUSED_0x494                                           0x494 // Unused Flag
-#define FLAG_UNUSED_0x495                                           0x495 // Unused Flag
-#define FLAG_UNUSED_0x496                                           0x496 // Unused Flag
+#define FLAG_DEFEATED_ELITE_4_SIDNEY_2                              0x493 // EmDE
+#define FLAG_DEFEATED_ELITE_4_PHOEBE_2                              0x494 // EmDE
+#define FLAG_DEFEATED_ELITE_4_GLACIA_2                              0x495 // EmDE
+#define FLAG_DEFEATED_ELITE_4_DRAKE_2                               0x496 // EmDE
 #define FLAG_UNUSED_0x497                                           0x497 // Unused Flag
 #define FLAG_UNUSED_0x498                                           0x498 // Unused Flag
 #define FLAG_UNUSED_0x499                                           0x499 // Unused Flag
@@ -1387,7 +1387,7 @@
 #define FLAG_IS_CHAMPION                            (SYSTEM_FLAGS + 0x1F) // Seems to be related to linking.
 #define FLAG_NURSE_UNION_ROOM_REMINDER              (SYSTEM_FLAGS + 0x20)
 
-#define FLAG_UNUSED_0x881                           (SYSTEM_FLAGS + 0x21) // Unused Flag
+#define FLAG_IS_DOUBLE_CHAMPION                     (SYSTEM_FLAGS + 0x21) // Unused Flag
 #define FLAG_UNUSED_0x882                           (SYSTEM_FLAGS + 0x22) // Unused Flag
 #define FLAG_UNUSED_0x883                           (SYSTEM_FLAGS + 0x23) // Unused Flag
 #define FLAG_UNUSED_0x884                           (SYSTEM_FLAGS + 0x24) // Unused Flag

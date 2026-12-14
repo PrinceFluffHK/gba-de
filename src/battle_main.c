@@ -69,6 +69,7 @@
 #include "constants/battle_move_effects.h"
 #include "constants/battle_string_ids.h"
 #include "constants/battle_partner.h"
+#include "constants/flags.h"
 #include "constants/items.h"
 #include "constants/moves.h"
 #include "constants/party_menu.h"
@@ -347,6 +348,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_SAILOR] = { _("SAILOR"), 8 },
     [TRAINER_CLASS_COOLTRAINER_2] = { _("COOLTRAINER"), 5, BALL_ULTRA },
     [TRAINER_CLASS_MAGMA_ADMIN] = { _("MAGMA ADMIN"), 10 },
+    [TRAINER_CLASS_MAGMA_ADMIN_F] = { _("MAGMA ADMIN"), 10 },
     [TRAINER_CLASS_RIVAL] = { _("{PKMN} TRAINER"), 15 },
     [TRAINER_CLASS_BUG_CATCHER] = { _("BUG CATCHER"), 4 },
     [TRAINER_CLASS_PKMN_RANGER] = { _("{PKMN} RANGER"), 12 },
@@ -471,7 +473,7 @@ const u8 *const gStatusConditionStringsTable[][2] =
 
 void CB2_InitBattle(void)
 {
-    if (!gTestRunnerEnabled)
+    if (!(gBattleTypeFlags & BATTLE_TYPE_RECORDED))
         MoveSaveBlocks_ResetHeap();
     AllocateBattleResources();
     AllocateBattleSpritesData();
@@ -2504,7 +2506,8 @@ void SpriteCB_HideAsMoveTarget(struct Sprite *sprite)
 
 bool32 ShouldHideBattler(enum BattlerId battler)
 {
-    if (!IsBattlerAlive(battler))
+    if (!IsBattlerAlive(battler)
+     || !gBattleSpritesDataPtr->healthBoxesData[battler].healthboxIsBouncing)
         return FALSE;
 
     SpriteCallback callback = gSprites[gBattlerSpriteIds[battler]].callback;
@@ -3545,6 +3548,7 @@ static void TryDoEventsBeforeFirstTurn(void)
         AssignUsableGimmicks();
         SetShellSideArmCategory();
         SetAiLogicDataForTurn(gAiLogicData); // get assumed abilities, hold effects, etc of all battlers
+        FlagSet(FLAG_IS_TURN_START);
         gBattleMainFunc = HandleTurnActionSelectionState;
         ResetSentPokesToOpponentValue();
 
@@ -3608,6 +3612,8 @@ bool32 EndTurnEvents(void) // Called from Battle Script
 
     if (DoEndTurnEffects())
         return TRUE;
+
+    FlagSet(FLAG_IS_TURN_START);
 
     gBattleStruct->eventState.faintedAction = 0;
 
@@ -5096,6 +5102,7 @@ static void HandleEndTurn_BattleWon(void)
         case TRAINER_CLASS_AQUA_ADMIN:
         case TRAINER_CLASS_AQUA_LEADER:
         case TRAINER_CLASS_MAGMA_ADMIN:
+        case TRAINER_CLASS_MAGMA_ADMIN_F:
         case TRAINER_CLASS_MAGMA_LEADER:
             PlayBGM(MUS_VICTORY_AQUA_MAGMA);
             break;
@@ -5287,6 +5294,9 @@ static void HandleEndTurn_FinishBattle(void)
 
         for (u32 i = 0; i < PARTY_SIZE; i++)
         {
+            if (B_RESTORE_PP_AFTER_BATTLE == TRUE)
+                MonRestorePP(&gParties[B_TRAINER_PLAYER][i]);
+
             bool32 changedForm = TryRevertPartyMonFormChange(i);
 
             // Recalculate the stats of every party member before the end

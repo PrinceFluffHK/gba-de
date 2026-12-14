@@ -25530,8 +25530,8 @@ gBattleAnimMove_IronTail::
 	setalpha 12, 8
 	createsprite gHorizontalLungeSpriteTemplate, ANIM_ATTACKER, 2, 4, 4
 	delay 6
-	create_basic_hitsplat_sprite ANIM_TARGET, 2, x=0, y=0, relative_to=ANIM_TARGET, animation=2
-	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 3, 0, 6, 1
+	createspriteontargets gBasicHitSplatSpriteTemplate, ANIM_TARGET, 2, 2, 0, 0, ANIM_TARGET, 2
+	createvisualtaskontargets AnimTask_ShakeMon, 2, 0, ANIM_TARGET, 3, 0, 6, 1
 	playsewithpan SE_M_VITAL_THROW2, SOUND_PAN_TARGET
 	waitforvisualfinish
 	set_original_pal battler=ANIM_ATTACKER
@@ -25548,14 +25548,14 @@ gBattleAnimMove_PoisonTail::
 	setalpha 12, 8
 	createsprite gHorizontalLungeSpriteTemplate, ANIM_ATTACKER, 2, 4, 4
 	delay 6
-	create_basic_hitsplat_sprite ANIM_TARGET, 2, x=0, y=0, relative_to=ANIM_TARGET, animation=2
-	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 3, 0, 6, 1
+	createspriteontargets gBasicHitSplatSpriteTemplate, ANIM_TARGET, 2, 2, 0, 0, ANIM_TARGET, 2
+	createvisualtaskontargets AnimTask_ShakeMon, 2, 0, ANIM_TARGET, 3, 0, 6, 1
 	playsewithpan SE_M_VITAL_THROW2, SOUND_PAN_TARGET
 	waitforvisualfinish
 	set_original_pal battler=ANIM_ATTACKER
 	clearmonbg ANIM_TARGET
 	blendoff
-	call PoisonBubblesEffect
+	call PoisonBubblesEffectOnTargets
 	waitforvisualfinish
 	end
 
@@ -28219,6 +28219,27 @@ PoisonBubblesEffect:
 	playsewithpan SE_M_TOXIC, SOUND_PAN_TARGET
 	return
 
+PoisonBubblesEffectOnTargets:
+	createspriteontargets gPoisonBubbleSpriteTemplate, ANIM_TARGET, 2, 2, 10, 10, ANIM_TARGET
+	playsewithpan SE_M_TOXIC, SOUND_PAN_TARGET
+	delay 6
+	createspriteontargets gPoisonBubbleSpriteTemplate, ANIM_TARGET, 2, 2, 20, -20, ANIM_TARGET
+	playsewithpan SE_M_TOXIC, SOUND_PAN_TARGET
+	delay 6
+	createspriteontargets gPoisonBubbleSpriteTemplate, ANIM_TARGET, 2, 2, -20, 15, ANIM_TARGET
+	playsewithpan SE_M_TOXIC, SOUND_PAN_TARGET
+	delay 6
+	createspriteontargets gPoisonBubbleSpriteTemplate, ANIM_TARGET, 2, 2, 0, 0, ANIM_TARGET
+	playsewithpan SE_M_TOXIC, SOUND_PAN_TARGET
+	delay 6
+	createspriteontargets gPoisonBubbleSpriteTemplate, ANIM_TARGET, 2, 2, -20, -20, ANIM_TARGET
+	playsewithpan SE_M_TOXIC, SOUND_PAN_TARGET
+	delay 6
+	createspriteontargets gPoisonBubbleSpriteTemplate, ANIM_TARGET, 2, 2, 16, -8, ANIM_TARGET
+	playsewithpan SE_M_TOXIC, SOUND_PAN_TARGET
+	delay 6
+	return
+
 WaterBubblesEffectShort:
 	createsprite gWaterBubbleSpriteTemplate, ANIM_ATTACKER, 2, 10, 10, 0
 	playsewithpan SE_M_BUBBLE3, SOUND_PAN_TARGET
@@ -28608,18 +28629,18 @@ Status_Infestation:
 
 gBattleAnimGeneral_HeldItemEffect::
 	delay 0
-	playsewithpan SE_M_TAKE_DOWN, SOUND_PAN_ATTACKER
-	createvisualtask AnimTask_RotateMonToSideAndRestore, 2, 16, 128, ANIM_ATTACKER, 2
-	waitforvisualfinish
-	playsewithpan SE_M_TAKE_DOWN, SOUND_PAN_ATTACKER
-	createvisualtask AnimTask_RotateMonToSideAndRestore, 2, 16, 128, ANIM_ATTACKER, 2
-	waitforvisualfinish
-	playsewithpan SE_M_TAKE_DOWN, SOUND_PAN_ATTACKER
-	createvisualtask AnimTask_RotateMonToSideAndRestore, 2, 16, 128, ANIM_ATTACKER, 2
-	waitforvisualfinish
-	playsewithpan SE_M_MORNING_SUN, SOUND_PAN_ATTACKER
-	call GrantingStarsEffect
-	waitforvisualfinish
+@	playsewithpan SE_M_TAKE_DOWN, SOUND_PAN_ATTACKER
+@	createvisualtask AnimTask_RotateMonToSideAndRestore, 2, 16, 128, ANIM_ATTACKER, 2
+@	waitforvisualfinish
+@	playsewithpan SE_M_TAKE_DOWN, SOUND_PAN_ATTACKER
+@	createvisualtask AnimTask_RotateMonToSideAndRestore, 2, 16, 128, ANIM_ATTACKER, 2
+@	waitforvisualfinish
+@	playsewithpan SE_M_TAKE_DOWN, SOUND_PAN_ATTACKER
+@	createvisualtask AnimTask_RotateMonToSideAndRestore, 2, 16, 128, ANIM_ATTACKER, 2
+@	waitforvisualfinish
+@	playsewithpan SE_M_MORNING_SUN, SOUND_PAN_ATTACKER
+@	call GrantingStarsEffect
+@	waitforvisualfinish
 	playsewithpan SE_SHINY, SOUND_PAN_ATTACKER
 	simple_palette_blend selector=F_PAL_ATTACKER, delay=3, initial_blend_y=7, target_blend_y=0, color=RGB(17, 31, 25)
 	createsprite gThinRingExpandingSpriteTemplate, ANIM_ATTACKER, 3, 0, 0, 0, 0

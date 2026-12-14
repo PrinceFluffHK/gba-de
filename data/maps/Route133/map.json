@@ -3,7 +3,6 @@
   "name": "Route133",
   "layout": "LAYOUT_ROUTE133",
   "music": "MUS_ROUTE119",
-  "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_ROUTE_133",
   "requires_flash": false,
   "weather": "WEATHER_SUNNY",
@@ -144,7 +143,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL_TM",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 48,
       "y": 28,
       "elevation": 3,
@@ -152,12 +151,13 @@
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_TM_FLASH_CANNON",
+      "trainer_sight_or_berry_tree_id": "ITEM_TM_DUAL_WINGBEAT",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_ROUTE_133_MAX_REVIVE"
     }
   ],
   "warp_events": [],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [],
+  "region": "REGION_HOENN"
 }

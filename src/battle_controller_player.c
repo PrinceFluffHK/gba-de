@@ -433,12 +433,8 @@ static void HandleInputChooseAction(enum BattlerId battler)
         switch(gBattleStruct->movePreviewDisplayed)
         {
             case 0:
-                // if(gSaveBlock2Ptr->optionsPreviewStyle == OPTIONS_PREVIEW_LIMITED
-                //   || gSaveBlock2Ptr->optionsPreviewStyle == OPTIONS_PREVIEW_FULL)
-                // {
                     CreateSpeedTiersWindow(battler);
                     gBattleStruct->movePreviewDisplayed=1;
-                // }
                 break;
             case 1:
                 if (gSaveBlock2Ptr->optionsPreviewStyle == OPTIONS_PREVIEW_FULL)
@@ -872,7 +868,7 @@ static void HideAllTargets(void)
     {
         if (ShouldHideBattler(i))
         {
-            SpriteCB_HideAsMoveTarget(&gSprites[gBattlerSpriteIds[i]]);
+            gSprites[gBattlerSpriteIds[i]].callback = SpriteCB_HideAsMoveTarget;
             EndBounceEffect(i, BOUNCE_HEALTHBOX);
         }
     }
@@ -994,7 +990,7 @@ static const u8 *GetBattleWeatherName(void)
     case BATTLE_WEATHER_SUN_PRIMAL:
         return COMPOUND_STRING("Sun");
     case BATTLE_WEATHER_SANDSTORM:
-        return COMPOUND_STRING("Sandstorm");
+        return COMPOUND_STRING("Sand");
     case BATTLE_WEATHER_HAIL:
         return COMPOUND_STRING("Hail");
     case BATTLE_WEATHER_SNOW:
@@ -1002,7 +998,7 @@ static const u8 *GetBattleWeatherName(void)
     case BATTLE_WEATHER_FOG:
         return COMPOUND_STRING("Fog");
     case BATTLE_WEATHER_STRONG_WINDS:
-        return COMPOUND_STRING("Strong Winds");
+        return COMPOUND_STRING("Wind");
     case BATTLE_WEATHER_NONE:
     case BATTLE_WEATHER_COUNT:
         return COMPOUND_STRING("None");
@@ -1244,6 +1240,12 @@ void HandleInputChooseMove(enum BattlerId battler)
     }
     else if ((JOY_NEW(B_BUTTON) || gPlayerDpadHoldFrames > 59)  && !gBattleStruct->descriptionSubmenu)
     {
+        if (gBattleStruct->viewingOpponentMoves)
+        {
+            HandleViewOpposingMoves(battler, gBattleStruct->viewingRightOpponent, moveInfo);
+            return;
+        }
+
         PlaySE(SE_SELECT);
         gBattleStruct->gimmick.playerSelect = FALSE;
         if (gBattleStruct->zmove.viewing)
@@ -2517,7 +2519,14 @@ static void PlayerHandleChooseAction(enum BattlerId battler)
     BattleStringExpandPlaceholdersToDisplayedString(gText_WhatWillPkmnDo);
 
     enum BattlerId partner = GetBattlerAtPosition(B_POSITION_PLAYER_RIGHT);
-    if (B_SHOW_PARTNER_TARGET && gBattleTypeFlags & BATTLE_TYPE_INGAME_PARTNER && IsBattlerAlive(partner))
+    if (FlagGet(FLAG_IS_TURN_START) == TRUE)
+    {
+        HideAllTargets();
+        gBattleStruct->movePreviewDisplayed = 0;
+        CreateInfoWindow(battler);
+        FlagClear(FLAG_IS_TURN_START);
+    }
+    else if (B_SHOW_PARTNER_TARGET && gBattleTypeFlags & BATTLE_TYPE_INGAME_PARTNER && IsBattlerAlive(partner))
     {
         StringCopy(gStringVar1, COMPOUND_STRING("Partner will use:\n"));
         enum Move move = GetBattlerChosenMove(partner);
@@ -2554,14 +2563,10 @@ static void PlayerHandleChooseAction(enum BattlerId battler)
     }
     else
     {
-        // BattlePutTextOnWindow(gDisplayedStringBattle, B_WIN_ACTION_PROMPT);
-
         HideAllTargets();
 
-        if (FlagGet(FLAG_IS_TURN_START) == TRUE 
-            || gSaveBlock2Ptr->optionsPreviewStyle == OPTIONS_PREVIEW_NONE)
+        if (gSaveBlock2Ptr->optionsPreviewStyle == OPTIONS_PREVIEW_NONE)
         {
-            FlagClear(FLAG_IS_TURN_START);
             gBattleStruct->movePreviewDisplayed = 0;
             CreateInfoWindow(battler);
         }
@@ -2582,14 +2587,18 @@ static void CreateInfoWindow(u32 battler)
     u8 trainerBPartySize = 0;
     u8 i;
 
-    if (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS && trainerAPartySize > PARTY_SIZE / 2)
+    if (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS
+        && (B_MULTI_HALF_TEAMS || GetTrainerStructFromId(TRAINER_BATTLE_PARAM.opponentA)->multiTeamSize == MULTI_TEAM_SIZE_HALF)
+        && trainerAPartySize > PARTY_SIZE / 2)
         trainerAPartySize = PARTY_SIZE / 2;
 
     if (TRAINER_BATTLE_PARAM.opponentB != TRAINER_NONE
         && TRAINER_BATTLE_PARAM.opponentB != 0xFFFF)
     {
         trainerBPartySize = GetTrainerPartySizeFromId(TRAINER_BATTLE_PARAM.opponentB);
-        if (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS && trainerBPartySize > PARTY_SIZE / 2)
+        if (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS
+            && (B_MULTI_HALF_TEAMS || GetTrainerStructFromId(TRAINER_BATTLE_PARAM.opponentB)->multiTeamSize == MULTI_TEAM_SIZE_HALF)
+            && trainerBPartySize > PARTY_SIZE / 2)
             trainerBPartySize = PARTY_SIZE / 2;
     }
 

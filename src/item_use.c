@@ -862,6 +862,18 @@ void ItemUseOutOfBattle_Medicine(u8 taskId)
     SetUpItemUseCallback(taskId);
 }
 
+void ItemUseOutOfBattle_FlameOrb(u8 taskId)
+{
+    gItemUseCB = ItemUseCB_FlameOrb;
+    SetUpItemUseCallback(taskId);
+}
+
+void ItemUseOutOfBattle_ToxicOrb(u8 taskId)
+{
+    gItemUseCB = ItemUseCB_ToxicOrb;
+    SetUpItemUseCallback(taskId);
+}
+
 void ItemUseOutOfBattle_AbilityCapsule(u8 taskId)
 {
     gItemUseCB = ItemUseCB_AbilityCapsule;
@@ -1601,7 +1613,8 @@ static void ItemUseOnFieldCB_Cut(u8 taskId)
 
 void ItemUseOutOfBattle_Cut(u8 taskId)
 {
-    if (CheckObjectGraphicsInFrontOfPlayer(OBJ_EVENT_GFX_CUTTABLE_TREE))
+    if (FieldMove_HasRequiredHM(FIELD_MOVE_CUT)
+     && CheckObjectGraphicsInFrontOfPlayer(OBJ_EVENT_GFX_CUTTABLE_TREE))
     {
         sItemUseOnFieldCB = ItemUseOnFieldCB_Cut;
         SetUpItemUseOnFieldCallback(taskId);
@@ -1700,8 +1713,7 @@ static void ItemUseOnFieldCB_Strength(u8 taskId)
 
 void ItemUseOutOfBattle_Flash(u8 taskId)
 {
-    // We only check for the badge here. The script will handle
-    // checking if the cave is actually dark.
+    // The script handles checking if the cave is actually dark.
     if (IsFieldMoveUnlocked(FIELD_MOVE_FLASH) == TRUE)
     {
         sItemUseOnFieldCB = ItemUseOnFieldCB_Flash;
@@ -1721,7 +1733,8 @@ static void ItemUseOnFieldCB_Flash(u8 taskId)
 
 void ItemUseOutOfBattle_RockSmash(u8 taskId)
 {
-    if (CheckObjectGraphicsInFrontOfPlayer(OBJ_EVENT_GFX_BREAKABLE_ROCK) == TRUE)
+    if (FieldMove_HasRequiredHM(FIELD_MOVE_ROCK_SMASH)
+     && CheckObjectGraphicsInFrontOfPlayer(OBJ_EVENT_GFX_BREAKABLE_ROCK) == TRUE)
     {
         sItemUseOnFieldCB = ItemUseOnFieldCB_RockSmash;
         SetUpItemUseOnFieldCallback(taskId);

@@ -348,7 +348,7 @@ static u32 ChooseWildMonIndex_Fishing(u8 rod)
         else if (rand >= ENCOUNTER_CHANCE_FISHING_MONS_GOOD_ROD_SLOT_1 && rand < ENCOUNTER_CHANCE_FISHING_MONS_GOOD_ROD_SLOT_2)
             wildMonIndex = 2;
         else
-            wildMonIndex = 3;
+            wildMonIndex = 2;
 
         if (swap)
             wildMonIndex = 4 - wildMonIndex;
@@ -365,7 +365,7 @@ static u32 ChooseWildMonIndex_Fishing(u8 rod)
             wildMonIndex = 7;
         else if (rand >= ENCOUNTER_CHANCE_FISHING_MONS_SUPER_ROD_SLOT_7 && rand < ENCOUNTER_CHANCE_FISHING_MONS_SUPER_ROD_SLOT_8)
             wildMonIndex = 8;
-        else if (rand >= ENCOUNTER_CHANCE_FISHING_MONS_SUPER_ROD_SLOT_8 && rand < ENCOUNTER_CHANCE_FISHING_MONS_SUPER_ROD_SLOT_9)
+        else if (rand < ENCOUNTER_CHANCE_FISHING_MONS_SUPER_ROD_SLOT_9)
             wildMonIndex = 9;
         else
             wildMonIndex = 10;

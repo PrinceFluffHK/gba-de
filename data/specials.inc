@@ -345,6 +345,8 @@ gSpecials::
 	def_special SetRoute123Weather
 	def_special GetContestMultiplayerId
 	def_special ScriptGetPartyMonSpecies
+	def_special ScriptGetFirstRotomPartyIndex
+	def_special ScriptChangeRotomForm
 	def_special IsSelectedMonEgg
 	def_special Special_HasMoveToRelearn
 	def_special TryInitBattleTowerAwardManObjectEvent

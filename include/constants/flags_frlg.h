@@ -2,9 +2,9 @@
 #define GUARD_CONSTANTS_FLAGS_FRLG_H
 
 
-#define FLAG_0x020               0x020
-#define FLAG_0x021               0x021
-#define FLAG_0x022               0x022
+#define FLAG_RELEARN_EGG_MOVES   0x020
+#define FLAG_RELEARN_TUTOR_MOVES 0x021
+#define FLAG_INSTANT_TEXT        0x022
 #define FLAG_0x023               0x023
 #define FLAG_0x024               0x024
 #define FLAG_0x025               0x025
@@ -1188,7 +1188,7 @@
 #define FLAG_HIDDEN_ITEM_SSANNE_EXTERIOR_LAVA_COOKIE                       (FLAG_HIDDEN_ITEMS_START + 190)
 
 // Unused hidden item flags
-#define FLAG_UNUSED_0x4A7               0x4A7 // Unused Flag
+#define FLAG_PERFECT_IVS                0x4A7 // Sets all IVs of newly obtained Pokémon to max
 #define FLAG_UNUSED_0x4A8               0x4A8 // Unused Flag
 #define FLAG_UNUSED_0x4A9               0x4A9 // Unused Flag
 #define FLAG_UNUSED_0x4AA               0x4AA // Unused Flag
@@ -1847,16 +1847,23 @@
 #define FLAG_BATTLED_DEOXYS                  0
 #define FLAG_SHOWN_EON_TICKET                0
 #define FLAG_SHOWN_OLD_SEA_MAP               0
-#define FLAG_MOVE_TUTOR_TAUGHT_SWAGGER       0
-#define FLAG_MOVE_TUTOR_TAUGHT_ROLLOUT       0
-#define FLAG_MOVE_TUTOR_TAUGHT_FURY_CUTTER   0
-#define FLAG_MOVE_TUTOR_TAUGHT_MIMIC         0
-#define FLAG_MOVE_TUTOR_TAUGHT_METRONOME     0
-#define FLAG_MOVE_TUTOR_TAUGHT_SLEEP_TALK    0
-#define FLAG_MOVE_TUTOR_TAUGHT_SUBSTITUTE    0
-#define FLAG_MOVE_TUTOR_TAUGHT_DYNAMICPUNCH  0
-#define FLAG_MOVE_TUTOR_TAUGHT_DOUBLE_EDGE   0
+#define FLAG_NAV_FLY                         0
+#define FLAG_IS_DOUBLE_CHAMPION              0
+#define FLAG_CAUGHT_ROTOM                    0
+#define FLAG_DEFEATED_ELITE_4_SIDNEY_2       0
+#define FLAG_DEFEATED_ELITE_4_PHOEBE_2       0
+#define FLAG_DEFEATED_ELITE_4_GLACIA_2       0
+#define FLAG_DEFEATED_ELITE_4_DRAKE_2        0
+#define FLAG_MOVE_TUTOR_TAUGHT_FAKE_OUT      0
+#define FLAG_MOVE_TUTOR_TAUGHT_VOLT_SWITCH   0
+#define FLAG_MOVE_TUTOR_TAUGHT_BODY_PRESS    0
 #define FLAG_MOVE_TUTOR_TAUGHT_EXPLOSION     0
+#define FLAG_MOVE_TUTOR_TAUGHT_WEATHER_BALL  0
+#define FLAG_MOVE_TUTOR_TAUGHT_U_TURN        0
+#define FLAG_MOVE_TUTOR_TAUGHT_FLIP_TURN     0
+#define FLAG_MOVE_TUTOR_TAUGHT_CLOSE_COMBAT  0
+#define FLAG_MOVE_TUTOR_TAUGHT_METEOR_BEAM   0
+#define FLAG_MOVE_TUTOR_TAUGHT_DRACO_METEOR  0
 #define FLAG_DEFEATED_REGIROCK               0
 #define FLAG_DEFEATED_REGICE                 0
 #define FLAG_DEFEATED_REGISTEEL              0

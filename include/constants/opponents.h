@@ -275,14 +275,14 @@
 #define TRAINER_FLANNERY_1                  268
 #define TRAINER_NORMAN_1                    269
 #define TRAINER_WINONA_1                    270
-#define TRAINER_TATE_AND_LIZA_1             271
+#define TRAINER_TATE_1             271
 #define TRAINER_JUAN_1                      272
 #define TRAINER_JERRY_1                     273
 #define TRAINER_TED                         274
 #define TRAINER_PAUL                        275
-#define TRAINER_JERRY_2                     276
-#define TRAINER_JERRY_3                     277
-#define TRAINER_JERRY_4                     278
+#define TRAINER_WALLACE_1                     276
+#define TRAINER_WALLACE_2                     277
+#define TRAINER_WALLACE_3                     278
 #define TRAINER_JERRY_5                     279
 #define TRAINER_KAREN_1                     280
 #define TRAINER_GEORGIA                     281
@@ -798,17 +798,17 @@
 #define TRAINER_WINONA_3                    791
 #define TRAINER_WINONA_4                    792
 #define TRAINER_WINONA_5                    793
-#define TRAINER_TATE_AND_LIZA_2             794
-#define TRAINER_TATE_AND_LIZA_3             795
-#define TRAINER_TATE_AND_LIZA_4             796
-#define TRAINER_TATE_AND_LIZA_5             797
+#define TRAINER_LIZA_1             794
+#define TRAINER_TATE_2             795
+#define TRAINER_LIZA_2             796
+#define TRAINER_TATE_3             797
 #define TRAINER_JUAN_2                      798
 #define TRAINER_JUAN_3                      799
 #define TRAINER_JUAN_4                      800
-#define TRAINER_JUAN_5                      801
+#define TRAINER_LIZA_3                      801
 #define TRAINER_ANGELO                      802
 #define TRAINER_DARIUS                      803
-#define TRAINER_STEVEN                      804
+#define TRAINER_STEVEN_CHAMPION_2           804
 #define TRAINER_ANABEL                      805
 #define TRAINER_TUCKER                      806
 #define TRAINER_SPENSER                     807
@@ -859,12 +859,21 @@
 #define TRAINER_LEAF                        852
 #define TRAINER_BRENDAN_PLACEHOLDER         853
 #define TRAINER_MAY_PLACEHOLDER             854
+#define TRAINER_SIDNEY_2                    855
+#define TRAINER_PHOEBE_2                    856
+#define TRAINER_GLACIA_2                    857
+#define TRAINER_DRAKE_2                     858
+#define TRAINER_SIDNEY_3                    859
+#define TRAINER_PHOEBE_3                    860
+#define TRAINER_GLACIA_3                    861
+#define TRAINER_DRAKE_3                     862
+#define TRAINER_STEVEN_CHAMPION_3           863
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 9 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     855
+#define TRAINERS_COUNT_EMERALD     864
 #define MAX_TRAINERS_COUNT_EMERALD 864
 
 #if IS_FRLG

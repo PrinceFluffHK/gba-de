@@ -58,6 +58,7 @@
 #include "reshow_battle_screen.h"
 #include "scanline_effect.h"
 #include "script.h"
+#include "script_menu.h"
 #include "sound.h"
 #include "sprite.h"
 #include "start_menu.h"
@@ -222,6 +223,11 @@ static EWRAM_DATA enum Item sPartyMenuItemId = 0;
 EWRAM_DATA u8 gBattlePartyCurrentOrder[PARTY_SIZE / 2] = {0}; // bits 0-3 are the current pos of Slot 1, 4-7 are Slot 2, and so on
 static EWRAM_DATA u8 sInitialLevel = 0;
 static EWRAM_DATA u8 sFinalLevel = 0;
+static s16 sInfiniteCandyLevelCount;
+static u16 sInfiniteCandyMaxLevelCount;
+static bool8 sInfiniteCandyLevelSelected;
+static TaskFunc sInfiniteCandyReturnTask;
+static u8 sInfiniteCandyLevelWindowId;
 
 // IWRAM common
 COMMON_DATA void (*gItemUseCB)(u8, TaskFunc) = NULL;
@@ -383,6 +389,7 @@ static u8 GetPartyLayoutFromBattleType(void);
 static void Task_SetSacredAshCB(u8);
 static void CB2_ReturnToBagMenu(void);
 static void Task_DisplayHPRestoredMessage(u8);
+static void Task_StatusOrbUse(u8);
 static u16 ItemEffectToMonEv(struct Pokemon *, enum ItemEffectType);
 static void ItemEffectToStatString(enum ItemEffectType, u8 *);
 static void ReturnToUseOnWhichMon(u8);
@@ -411,6 +418,8 @@ static void Task_DisplayLevelUpStatsPg1(u8);
 static void DisplayLevelUpStatsPg1(u8);
 static void Task_DisplayLevelUpStatsPg2(u8);
 static void DisplayLevelUpStatsPg2(u8);
+static void Task_HandleInfiniteCandyLevelInput(u8 taskId);
+static void DrawInfiniteCandyLevelInput(void);
 static void Task_TryLearnNewMoves(u8);
 static void PartyMenuTryEvolution(u8);
 static void DisplayMonNeedsToReplaceMove(u8);
@@ -510,6 +519,7 @@ static const u8 sText_doneText[] = _("{STR_VAR_1}'s ability became\n{STR_VAR_2}!
 static const u8 sText_BasePointsResetToZero[] = _("{STR_VAR_1}'s base points\nwere all reset to zero!{PAUSE_UNTIL_PRESS}");
 static const u8 sText_CannotSendMonToBoxHM[] = _("Cannot send that mon to the box,\nbecause it knows a HM move.{PAUSE_UNTIL_PRESS}");
 static const u8 sText_CannotSendMonToBoxPartner[] = _("Cannot send a mon that doesn't\nbelong to you to the box.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_InfiniteCandyLevelPrompt[] = _("Level {STR_VAR_1} (+{STR_VAR_2})");
 
 // static const data
 #include "data/party_menu.h"
@@ -987,6 +997,7 @@ static void LoadPartyMenuBoxes(enum PartyMenuLayout layout)
         sPartyMenuBoxes[i].pokeballSpriteId = SPRITE_NONE;
         sPartyMenuBoxes[i].statusSpriteId = SPRITE_NONE;
     }
+
     // The first party mon goes in the left column
     sPartyMenuBoxes[0].infoRects = &sPartyBoxInfoRects[PARTY_BOX_LEFT_COLUMN];
 
@@ -2006,6 +2017,7 @@ u8 *GetMonNickname(struct Pokemon *mon, u8 *dest)
 }
 
 #define tKeepOpen  data[0]
+#define tWindowId  data[1]
 
 u8 DisplayPartyMenuMessage(const u8 *str, bool8 keepOpen)
 {
@@ -2014,23 +2026,48 @@ u8 DisplayPartyMenuMessage(const u8 *str, bool8 keepOpen)
     PrintMessage(str);
     taskId = CreateTask(Task_PrintAndWaitForText, 1);
     gTasks[taskId].tKeepOpen = keepOpen;
+    gTasks[taskId].tWindowId = WIN_MSG;
     return taskId;
+}
+
+static void DisplayPartyMenuPromptMessage(const u8 *str)
+{
+    u8 *windowPtr = &sPartyMenuInternal->windowId[1];
+    u8 taskId;
+
+    if (*windowPtr != WINDOW_NONE)
+        PartyMenuRemoveWindow(windowPtr);
+
+    *windowPtr = AddWindow(&sDefaultPartyMsgWindowTemplate);
+    DrawStdFrameWithCustomTileAndPalette(*windowPtr, FALSE, 0x4F, 13);
+    AddTextPrinterParameterized(*windowPtr, FONT_NORMAL, str, 0, 1, 0, 0);
+    taskId = CreateTask(Task_PrintAndWaitForText, 1);
+    gTasks[taskId].tKeepOpen = TRUE;
+    gTasks[taskId].tWindowId = *windowPtr;
 }
 
 static void Task_PrintAndWaitForText(u8 taskId)
 {
-    if (RunTextPrintersRetIsActive(WIN_MSG) != TRUE)
+    if (RunTextPrintersRetIsActive(gTasks[taskId].tWindowId) != TRUE)
     {
         if (gTasks[taskId].tKeepOpen == FALSE)
         {
-            ClearStdWindowAndFrameToTransparent(WIN_MSG, FALSE);
-            ClearWindowTilemap(WIN_MSG);
+            if (gTasks[taskId].tWindowId == WIN_MSG)
+            {
+                ClearStdWindowAndFrameToTransparent(WIN_MSG, FALSE);
+                ClearWindowTilemap(WIN_MSG);
+            }
+            else
+            {
+                PartyMenuRemoveWindow(&sPartyMenuInternal->windowId[1]);
+            }
         }
         DestroyTask(taskId);
     }
 }
 
 #undef tKeepOpen
+#undef tWindowId
 
 bool8 IsPartyMenuTextPrinterActive(void)
 {
@@ -2949,22 +2986,35 @@ static void SetPartyMonSelectionActions(struct Pokemon *mons, u8 slotId, u8 acti
 static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
 {
     u8 i, j;
+    enum Species species = GetMonData(&mons[slotId], MON_DATA_SPECIES_OR_EGG);
 
     sPartyMenuInternal->numActions = 0;
     AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, MENU_SUMMARY);
 
     // Add field moves to action list
-    for (i = 0; i < MAX_MON_MOVES; i++)
+    for (j = 0; j != FIELD_MOVES_COUNT; j++)
     {
-        for (j = 0; j != FIELD_MOVES_COUNT; j++)
-        {
-            if (!FieldMove_IsVisible(j))
-                continue;
+        enum Move move;
 
-            if (GetMonData(&mons[slotId], i + MON_DATA_MOVE1) == FieldMove_GetMoveId(j))
-            {
+        if (!FieldMove_IsVisible(j))
+            continue;
+
+        move = FieldMove_GetMoveId(j);
+        if (IsMoveHM(move))
+        {
+            if (IsFieldMoveUnlocked(j) && CanLearnTeachableMove(species, move)
+             && FieldMove_CanUseInCurrentContext(j))
                 AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, j + MENU_FIELD_MOVES);
-                break;
+        }
+        else
+        {
+            for (i = 0; i < MAX_MON_MOVES; i++)
+            {
+                if (GetMonData(&mons[slotId], i + MON_DATA_MOVE1) == move)
+                {
+                    AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, j + MENU_FIELD_MOVES);
+                    break;
+                }
             }
         }
     }
@@ -4281,18 +4331,22 @@ static void FieldCallback_Surf(void)
     FieldEffectStart(FLDEFF_USE_SURF);
 }
 
+bool32 CanUseFieldMove_Surf(void)
+{
+    return CheckFollowerNPCFlag(FOLLOWER_NPC_FLAG_CAN_SURF)
+        && !TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING)
+        && GetPartyMonThatCanLearnHM(MOVE_SURF) != PARTY_SIZE
+        && IsPlayerFacingSurfableFishableWater() == TRUE;
+}
+
 bool32 SetUpFieldMove_Surf(void)
 {
-    if (!CheckFollowerNPCFlag(FOLLOWER_NPC_FLAG_CAN_SURF))
+    if (!CanUseFieldMove_Surf())
         return FALSE;
 
-    if (PartyHasMonWithSurf() == TRUE && IsPlayerFacingSurfableFishableWater() == TRUE)
-    {
-        gFieldCallback2 = FieldCallback_PrepareFadeInFromMenu;
-        gPostMenuFieldCallback = FieldCallback_Surf;
-        return TRUE;
-    }
-    return FALSE;
+    gFieldCallback2 = FieldCallback_PrepareFadeInFromMenu;
+    gPostMenuFieldCallback = FieldCallback_Surf;
+    return TRUE;
 }
 
 static void DisplayCantUseSurfMessage(void)
@@ -4303,15 +4357,15 @@ static void DisplayCantUseSurfMessage(void)
         DisplayPartyMenuStdMessage(PARTY_MSG_CANT_SURF_HERE);
 }
 
+bool32 CanUseFieldMove_Fly(void)
+{
+    return CheckFollowerNPCFlag(FOLLOWER_NPC_FLAG_CAN_LEAVE_ROUTE)
+        && Overworld_MapTypeAllowsTeleportAndFly(gMapHeader.mapType) == TRUE;
+}
+
 bool32 SetUpFieldMove_Fly(void)
 {
-    if (!CheckFollowerNPCFlag(FOLLOWER_NPC_FLAG_CAN_LEAVE_ROUTE))
-        return FALSE;
-
-    if (Overworld_MapTypeAllowsTeleportAndFly(gMapHeader.mapType) == TRUE)
-        return TRUE;
-    else
-        return FALSE;
+    return CanUseFieldMove_Fly();
 }
 
 void CB2_ReturnToPartyMenuFromFlyMap(void)
@@ -4325,7 +4379,7 @@ static void FieldCallback_Waterfall(void)
     FieldEffectStart(FLDEFF_USE_WATERFALL);
 }
 
-bool32 SetUpFieldMove_Waterfall(void)
+bool32 CanUseFieldMove_Waterfall(void)
 {
     s16 x, y;
 
@@ -4333,13 +4387,18 @@ bool32 SetUpFieldMove_Waterfall(void)
         return FALSE;
 
     GetXYCoordsOneStepInFrontOfPlayer(&x, &y);
-    if (MetatileBehavior_IsWaterfall(MapGridGetMetatileBehaviorAt(x, y)) == TRUE && IsPlayerSurfingNorth() == TRUE)
-    {
-        gFieldCallback2 = FieldCallback_PrepareFadeInFromMenu;
-        gPostMenuFieldCallback = FieldCallback_Waterfall;
-        return TRUE;
-    }
-    return FALSE;
+    return MetatileBehavior_IsWaterfall(MapGridGetMetatileBehaviorAt(x, y)) == TRUE
+        && IsPlayerSurfingNorth() == TRUE;
+}
+
+bool32 SetUpFieldMove_Waterfall(void)
+{
+    if (!CanUseFieldMove_Waterfall())
+        return FALSE;
+
+    gFieldCallback2 = FieldCallback_PrepareFadeInFromMenu;
+    gPostMenuFieldCallback = FieldCallback_Waterfall;
+    return TRUE;
 }
 
 bool32 SetUpFieldMove_RockClimb(void)
@@ -4363,19 +4422,35 @@ static void FieldCallback_Dive(void)
     FieldEffectStart(FLDEFF_USE_DIVE);
 }
 
+bool32 CanUseFieldMove_Dive(void)
+{
+    s16 x, y;
+    u8 metatileBehavior;
+
+    if (!CheckFollowerNPCFlag(FOLLOWER_NPC_FLAG_CAN_DIVE))
+        return FALSE;
+
+    PlayerGetDestCoords(&x, &y);
+    metatileBehavior = MapGridGetMetatileBehaviorAt(x, y);
+    if (gMapHeader.mapType == MAP_TYPE_UNDERWATER && !MetatileBehavior_IsUnableToEmerge(metatileBehavior))
+        return CanSetDiveWarp(CONNECTION_EMERGE);
+    else if (MetatileBehavior_IsDiveable(metatileBehavior))
+        return CanSetDiveWarp(CONNECTION_DIVE);
+    return FALSE;
+}
+
 bool32 SetUpFieldMove_Dive(void)
 {
     if (!CheckFollowerNPCFlag(FOLLOWER_NPC_FLAG_CAN_DIVE))
         return FALSE;
 
     gFieldEffectArguments[1] = TrySetDiveWarp();
-    if (gFieldEffectArguments[1] != 0)
-    {
-        gFieldCallback2 = FieldCallback_PrepareFadeInFromMenu;
-        gPostMenuFieldCallback = FieldCallback_Dive;
-        return TRUE;
-    }
-    return FALSE;
+    if (gFieldEffectArguments[1] == 0)
+        return FALSE;
+
+    gFieldCallback2 = FieldCallback_PrepareFadeInFromMenu;
+    gPostMenuFieldCallback = FieldCallback_Dive;
+    return TRUE;
 }
 
 static void CreatePartyMonIconSprite(struct Pokemon *mon, struct PartyMenuBox *menuBox)
@@ -4696,7 +4771,7 @@ void CB2_ShowPartyMenuForItemUse(void)
     else
     {
         menuType = PARTY_MENU_TYPE_FIELD;
-        partyLayout = PARTY_LAYOUT_SINGLE;
+        partyLayout = PARTY_LAYOUT_DOUBLE;
     }
 
     if (GetItemEffectType(gSpecialVar_ItemId) == ITEM_EFFECT_SACRED_ASH)
@@ -5034,7 +5109,10 @@ void ItemUseCB_AbilityCapsule(u8 taskId, TaskFunc task)
     tState = 0;
     tMonId = gPartyMenu.slotId;
     tSpecies = GetMonData(&gParties[B_TRAINER_PLAYER][tMonId], MON_DATA_SPECIES);
-    tAbilityNum = GetMonData(&gParties[B_TRAINER_PLAYER][tMonId], MON_DATA_ABILITY_NUM) ^ 1;
+    tAbilityNum = GetMonData(&gParties[B_TRAINER_PLAYER][tMonId], MON_DATA_ABILITY_NUM);
+    if (tAbilityNum >= NUM_NORMAL_ABILITY_SLOTS)
+        tAbilityNum = NUM_NORMAL_ABILITY_SLOTS - 1;
+    tAbilityNum ^= 1;
     SetWordTaskArg(taskId, tOldFunc, (uintptr_t)(gTasks[taskId].func));
     gTasks[taskId].func = Task_AbilityCapsule;
 }
@@ -5139,9 +5217,47 @@ void ItemUseCB_AbilityPatch(u8 taskId, TaskFunc task)
 #define tNewNature  data[3]
 #define tOldFunc    4
 
+static const u8 *GetNatureStatAbbreviation(enum Stat stat)
+{
+    switch (stat)
+    {
+    case STAT_ATK:
+        return COMPOUND_STRING("Atk");
+    case STAT_DEF:
+        return COMPOUND_STRING("Def");
+    case STAT_SPEED:
+        return COMPOUND_STRING("Spe");
+    case STAT_SPATK:
+        return COMPOUND_STRING("SpA");
+    case STAT_SPDEF:
+        return COMPOUND_STRING("SpD");
+    default:
+        return COMPOUND_STRING("");
+    }
+}
+
+static void CopyNatureWithStatChanges(u8 *dest, u8 nature)
+{
+    const struct NatureInfo *natureInfo = &gNaturesInfo[nature];
+
+    StringCopy(dest, natureInfo->name);
+    if (natureInfo->statUp == natureInfo->statDown)
+    {
+        StringAppend(dest, COMPOUND_STRING(" (=All)"));
+    }
+    else
+    {
+        StringAppend(dest, COMPOUND_STRING(" (+"));
+        StringAppend(dest, GetNatureStatAbbreviation(natureInfo->statUp));
+        StringAppend(dest, COMPOUND_STRING(" -"));
+        StringAppend(dest, GetNatureStatAbbreviation(natureInfo->statDown));
+        StringAppend(dest, COMPOUND_STRING(")"));
+    }
+}
+
 void Task_Mint(u8 taskId)
 {
-    static const u8 sText_askText[] = _("It might affect {STR_VAR_1}'s stats.\nAre you sure you want to use it?");
+    static const u8 sText_askText[] = _("{STR_VAR_1}'s stats are {STR_VAR_2}\nMake them {STR_VAR_3}?");
     static const u8 sText_doneText[] = _("{STR_VAR_1}'s stats may have changed due\nto the effects of the {STR_VAR_2}!{PAUSE_UNTIL_PRESS}");
     s16 *data = gTasks[taskId].data;
 
@@ -5160,7 +5276,8 @@ void Task_Mint(u8 taskId)
         }
         gPartyMenuUseExitCallback = TRUE;
         GetMonNickname(&gParties[B_TRAINER_PLAYER][tMonId], gStringVar1);
-        CopyItemName(gSpecialVar_ItemId, gStringVar2);
+        CopyNatureWithStatChanges(gStringVar2, tOldNature);
+        CopyNatureWithStatChanges(gStringVar3, tNewNature);
         StringExpandPlaceholders(gStringVar4, sText_askText);
         PlaySE(SE_SELECT);
         DisplayPartyMenuMessage(gStringVar4, 1);
@@ -5195,6 +5312,7 @@ void Task_Mint(u8 taskId)
         break;
     case 3:
         PlaySE(SE_USE_ITEM);
+        CopyItemName(gSpecialVar_ItemId, gStringVar2);
         StringExpandPlaceholders(gStringVar4, sText_doneText);
         DisplayPartyMenuMessage(gStringVar4, 1);
         ScheduleBgCopyTilemapToVram(2);
@@ -5256,6 +5374,86 @@ static void Task_ClosePartyMenuAfterText(u8 taskId)
             sPartyMenuInternal->exitCallback = NULL;
         Task_ClosePartyMenu(taskId);
     }
+}
+
+static void Task_StatusOrbUse(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+
+    switch (data[0])
+    {
+    case 0:
+        if (!IsPartyMenuTextPrinterActive())
+        {
+            PartyMenuDisplayYesNoMenu();
+            data[0]++;
+        }
+        break;
+    case 1:
+        switch (Menu_ProcessInputNoWrapClearOnChoose())
+        {
+        case 0:
+        {
+            struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][data[1]];
+            u32 status = data[2];
+
+            PlayFanfareByFanfareNum(FANFARE_TOO_BAD);
+            SetMonData(mon, MON_DATA_STATUS, &status);
+            SetPartyMonAilmentGfx(mon, &sPartyMenuBoxes[data[1]]);
+            data[0]++;
+            break;
+        }
+        case 1:
+        case MENU_B_PRESSED:
+            Task_ClosePartyMenu(taskId);
+            break;
+        }
+        break;
+    case 2:
+        if (IsFanfareTaskInactive())
+            Task_ClosePartyMenu(taskId);
+        break;
+    }
+}
+
+static void ItemUseCB_StatusOrb(u8 taskId, TaskFunc task, u32 status, const u8 *prompt)
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][gPartyMenu.slotId];
+    s16 *data = gTasks[taskId].data;
+
+    (void)task;
+    if (GetAilmentFromStatus(GetMonData(mon, MON_DATA_STATUS)) != AILMENT_NONE)
+    {
+        gPartyMenuUseExitCallback = FALSE;
+        PlaySE(SE_FAILURE);
+        gTasks[taskId].func = Task_HandleChooseMonInput;
+        return;
+    }
+
+    gPartyMenuUseExitCallback = TRUE;
+    GetMonNickname(mon, gStringVar1);
+    StringExpandPlaceholders(gStringVar4, prompt);
+    PlaySE(SE_SELECT);
+    DisplayPartyMenuPromptMessage(gStringVar4);
+    ScheduleBgCopyTilemapToVram(2);
+    data[0] = 0;
+    data[1] = gPartyMenu.slotId;
+    data[2] = status;
+    gTasks[taskId].func = Task_StatusOrbUse;
+}
+
+void ItemUseCB_FlameOrb(u8 taskId, TaskFunc task)
+{
+    static const u8 sText_BurnMon[] = _("Burn {STR_VAR_1}?");
+
+    ItemUseCB_StatusOrb(taskId, task, STATUS1_BURN, sText_BurnMon);
+}
+
+void ItemUseCB_ToxicOrb(u8 taskId, TaskFunc task)
+{
+    static const u8 sText_BadlyPoisonMon[] = _("Badly poison {STR_VAR_1}?");
+
+    ItemUseCB_StatusOrb(taskId, task, STATUS1_TOXIC_POISON, sText_BadlyPoisonMon);
 }
 
 void ItemUseCB_ResetEVs(u8 taskId, TaskFunc task)
@@ -5815,20 +6013,114 @@ static void UNUSED DisplayExpPoints(u8 taskId, TaskFunc task, u8 holdEffectParam
     gTasks[taskId].func = task;
 }
 
+static void DrawInfiniteCandyLevelInput(void)
+{
+    struct WindowTemplate window =
+    {
+        .bg = 2,
+        .tilemapLeft = 1,
+        .tilemapTop = 17,
+        .width = 1,
+        .height = 2,
+        .paletteNum = 15,
+        .baseBlock = 0x2E9,
+    };
+
+    ConvertIntToDecimalStringN(gStringVar1, sInitialLevel + sInfiniteCandyLevelCount, STR_CONV_MODE_LEFT_ALIGN, 3);
+    ConvertIntToDecimalStringN(gStringVar2, sInfiniteCandyLevelCount, STR_CONV_MODE_LEFT_ALIGN, 3);
+    StringExpandPlaceholders(gStringVar4, sText_InfiniteCandyLevelPrompt);
+    PartyMenuRemoveWindow(&sInfiniteCandyLevelWindowId);
+    window.width = ConvertPixelWidthToTileWidth(GetStringWidth(FONT_NORMAL, gStringVar4, 0) + 16);
+    sInfiniteCandyLevelWindowId = AddWindow(&window);
+    DrawStdFrameWithCustomTileAndPalette(sInfiniteCandyLevelWindowId, FALSE, 0x4F, 13);
+    AddTextPrinterParameterized(sInfiniteCandyLevelWindowId, FONT_NORMAL, gStringVar4, 8, 1, TEXT_SKIP_DRAW, NULL);
+    CopyWindowToVram(sInfiniteCandyLevelWindowId, COPYWIN_GFX);
+    ScheduleBgCopyTilemapToVram(2);
+}
+
+static void Task_HandleInfiniteCandyLevelInput(u8 taskId)
+{
+    if (AdjustQuantityAccordingToDPadInput(&sInfiniteCandyLevelCount, sInfiniteCandyMaxLevelCount))
+    {
+        DrawInfiniteCandyLevelInput();
+    }
+    else if (JOY_NEW(A_BUTTON))
+    {
+        sInfiniteCandyLevelSelected = TRUE;
+        PartyMenuRemoveWindow(&sInfiniteCandyLevelWindowId);
+        ItemUseCB_RareCandy(taskId, sInfiniteCandyReturnTask);
+    }
+    else if (JOY_NEW(B_BUTTON))
+    {
+        PlaySE(SE_SELECT);
+        sInfiniteCandyLevelCount = 0;
+        sInfiniteCandyMaxLevelCount = 0;
+        sInfiniteCandyLevelSelected = FALSE;
+        PartyMenuRemoveWindow(&sInfiniteCandyLevelWindowId);
+        Task_ReturnToChooseMonAfterText(taskId);
+    }
+}
+
 void ItemUseCB_RareCandy(u8 taskId, TaskFunc task)
 {
     struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][gPartyMenu.slotId];
     struct PartyMenuInternal *ptr = sPartyMenuInternal;
     s16 *arrayPtr = ptr->data;
     u16 *itemPtr = &gSpecialVar_ItemId;
+    u16 levelsToApply = 1;
+    u16 i;
+    bool8 applySelectedLevels = FALSE;
     bool8 cannotUseEffect;
     u8 holdEffectParam = GetItemHoldEffectParam(*itemPtr);
 
     sInitialLevel = GetMonData(mon, MON_DATA_LEVEL);
+    if (*itemPtr == ITEM_RARE_CANDY || *itemPtr == ITEM_LEVEL_MACHINE)
+    {
+        if (sInfiniteCandyLevelSelected)
+        {
+            levelsToApply = sInfiniteCandyLevelCount;
+            sInfiniteCandyLevelCount = 0;
+            sInfiniteCandyMaxLevelCount = 0;
+            sInfiniteCandyLevelSelected = FALSE;
+            applySelectedLevels = TRUE;
+        }
+        else
+        {
+            u8 maxLevel = MAX_LEVEL;
+
+            if (B_RARE_CANDY_CAP && GetCurrentLevelCap() < maxLevel)
+                maxLevel = GetCurrentLevelCap();
+
+            if (sInitialLevel < maxLevel)
+            {
+                sInfiniteCandyLevelCount = 1;
+                sInfiniteCandyMaxLevelCount = maxLevel - sInitialLevel;
+                sInfiniteCandyReturnTask = task;
+                sInfiniteCandyLevelWindowId = WINDOW_NONE;
+                DrawInfiniteCandyLevelInput();
+                gTasks[taskId].func = Task_HandleInfiniteCandyLevelInput;
+                return;
+            }
+        }
+    }
+
     if (!(B_RARE_CANDY_CAP && sInitialLevel >= GetCurrentLevelCap()))
     {
         BufferMonStatsToTaskData(mon, arrayPtr);
-        cannotUseEffect = ExecuteTableBasedItemEffect(mon, *itemPtr, gPartyMenu.slotId, 0);
+        if (applySelectedLevels)
+        {
+            cannotUseEffect = TRUE;
+            for (i = 0; i < levelsToApply; i++)
+            {
+                if (ExecuteTableBasedItemEffect(mon, *itemPtr, gPartyMenu.slotId, 0))
+                    break;
+                cannotUseEffect = FALSE;
+            }
+        }
+        else
+        {
+            cannotUseEffect = ExecuteTableBasedItemEffect(mon, *itemPtr, gPartyMenu.slotId, 0);
+        }
         BufferMonStatsToTaskData(mon, &ptr->data[NUM_STATS]);
     }
     else
@@ -6140,8 +6432,7 @@ void Task_DynamaxCandy(u8 taskId)
     case 3:
         tDynamaxLevel++;
         SetMonData(&gParties[B_TRAINER_PLAYER][tMonId], MON_DATA_DYNAMAX_LEVEL, &tDynamaxLevel);
-        if (GetItemConsumability(gSpecialVar_ItemId))
-            RemoveBagItem(gSpecialVar_ItemId, 1);
+        RemoveBagItem(gSpecialVar_ItemId, 1);
         gTasks[taskId].func = Task_ClosePartyMenu;
         break;
     }
@@ -7079,7 +7370,7 @@ static void TryTutorSelectedMon(u8 taskId)
 
 void CB2_PartyMenuFromStartMenu(void)
 {
-    InitPartyMenu(PARTY_MENU_TYPE_FIELD, PARTY_LAYOUT_SINGLE, PARTY_ACTION_CHOOSE_MON, FALSE, PARTY_MSG_CHOOSE_MON, Task_HandleChooseMonInput, CB2_ReturnToFieldWithOpenMenu);
+    InitPartyMenu(PARTY_MENU_TYPE_FIELD, PARTY_LAYOUT_DOUBLE, PARTY_ACTION_CHOOSE_MON, FALSE, PARTY_MSG_CHOOSE_MON, Task_HandleChooseMonInput, CB2_ReturnToFieldWithOpenMenu);
 }
 
 // Giving an item by selecting Give from the bag menu
@@ -7468,21 +7759,25 @@ static const u8 *GetFacilityCancelString(void)
 
 void ChooseMonForTradingBoard(enum PartyMenuType menuType, MainCallback callback)
 {
-    InitPartyMenu(menuType, PARTY_LAYOUT_SINGLE, PARTY_ACTION_CHOOSE_MON, FALSE, PARTY_MSG_CHOOSE_MON, Task_HandleChooseMonInput, callback);
+    InitPartyMenu(menuType, PARTY_LAYOUT_DOUBLE, PARTY_ACTION_CHOOSE_MON, FALSE, PARTY_MSG_CHOOSE_MON, Task_HandleChooseMonInput, callback);
 }
 
 void ChooseMonForMoveTutor(void)
 {
-    InitPartyMenu(PARTY_MENU_TYPE_FIELD, PARTY_LAYOUT_SINGLE, PARTY_ACTION_MOVE_TUTOR, FALSE, PARTY_MSG_TEACH_WHICH_MON, Task_HandleChooseMonInput, CB2_ReturnToFieldContinueScriptPlayMapMusic);
+    InitPartyMenu(PARTY_MENU_TYPE_FIELD, PARTY_LAYOUT_DOUBLE, PARTY_ACTION_MOVE_TUTOR, FALSE, PARTY_MSG_TEACH_WHICH_MON, Task_HandleChooseMonInput, CB2_ReturnToFieldContinueScriptPlayMapMusic);
 }
 
 void ChooseMonForWirelessMinigame(void)
 {
-    InitPartyMenu(PARTY_MENU_TYPE_MINIGAME, PARTY_LAYOUT_SINGLE, PARTY_ACTION_MINIGAME, FALSE, PARTY_MSG_CHOOSE_MON_OR_CANCEL, Task_HandleChooseMonInput, CB2_ReturnToFieldContinueScriptPlayMapMusic);
+    InitPartyMenu(PARTY_MENU_TYPE_MINIGAME, PARTY_LAYOUT_DOUBLE, PARTY_ACTION_MINIGAME, FALSE, PARTY_MSG_CHOOSE_MON_OR_CANCEL, Task_HandleChooseMonInput, CB2_ReturnToFieldContinueScriptPlayMapMusic);
 }
 
 static u8 GetPartyLayoutFromBattleType(void)
 {
+    if (IsMultiBattle() == TRUE
+     && (gBattleTypeFlags & BATTLE_TYPE_INGAME_PARTNER)
+     && (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS))
+        return PARTY_LAYOUT_MULTI;
     if (IsMultiBattle() == TRUE && !AreMultiPartiesFullTeams())
         return PARTY_LAYOUT_MULTI;
     if (IsMultiBattle() == TRUE && AreMultiPartiesFullTeams())
@@ -8042,13 +8337,13 @@ static void SlideMultiPartyMenuBoxSpritesOneStep(u8 taskId)
 
 void ChooseMonForDaycare(void)
 {
-    InitPartyMenu(PARTY_MENU_TYPE_DAYCARE, PARTY_LAYOUT_SINGLE, PARTY_ACTION_CHOOSE_MON, FALSE, PARTY_MSG_CHOOSE_MON_2, Task_HandleChooseMonInput, BufferMonSelection);
+    InitPartyMenu(PARTY_MENU_TYPE_DAYCARE, PARTY_LAYOUT_DOUBLE, PARTY_ACTION_CHOOSE_MON, FALSE, PARTY_MSG_CHOOSE_MON_2, Task_HandleChooseMonInput, BufferMonSelection);
 }
 
 static void UNUSED ChoosePartyMonByMenuType(enum PartyMenuType menuType)
 {
     gFieldCallback2 = CB2_FadeFromPartyMenu;
-    InitPartyMenu(menuType, PARTY_LAYOUT_SINGLE, PARTY_ACTION_CHOOSE_AND_CLOSE, FALSE, PARTY_MSG_CHOOSE_MON, Task_HandleChooseMonInput, CB2_ReturnToField);
+    InitPartyMenu(menuType, PARTY_LAYOUT_DOUBLE, PARTY_ACTION_CHOOSE_AND_CLOSE, FALSE, PARTY_MSG_CHOOSE_MON, Task_HandleChooseMonInput, CB2_ReturnToField);
 }
 
 static void BufferMonSelection(void)
@@ -8624,5 +8919,10 @@ s8 Test_UpdatePartySelectionSingleLayout(s8 slotId, s8 movementDir, bool8 choose
 
     sPartyMenuInternal = savedInternal;
     return slotId;
+}
+
+u8 Test_GetPartyLayoutFromBattleType(void)
+{
+    return GetPartyLayoutFromBattleType();
 }
 #endif

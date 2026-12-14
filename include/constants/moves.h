@@ -93,7 +93,7 @@ enum __attribute__((packed)) Move
     MOVE_SLEEP_POWDER = 79,
     MOVE_PETAL_DANCE = 80,
     MOVE_STRING_SHOT = 81,
-    MOVE_SPITFIRE = 82,
+    MOVE_DRAGON_RAGE = 82,
     MOVE_FIRE_SPIN = 83,
     MOVE_THUNDER_SHOCK = 84,
     MOVE_THUNDERSHOCK = MOVE_THUNDER_SHOCK, // Pre-Gen VI name
@@ -906,8 +906,12 @@ enum __attribute__((packed)) Move
     MOVES_COUNT_GEN9,
 
     // Add any custom moves here, not further down!
+    MOVE_SPITFIRE = MOVES_COUNT_GEN9,
+    MOVE_SILLY_SLAP,
+    MOVE_DRAGON_EDGE,
+    MOVE_ARRHYTHMIA,
 
-    MOVES_COUNT = MOVES_COUNT_GEN9,
+    MOVES_COUNT = MOVE_ARRHYTHMIA + 1,
 
     // Z Moves
     FIRST_Z_MOVE = MOVES_COUNT,

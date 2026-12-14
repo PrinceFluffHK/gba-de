@@ -64,6 +64,7 @@
 #include "constants/event_object_movement.h"
 #include "constants/field_effects.h"
 #include "constants/field_specials.h"
+#include "constants/form_change_types.h"
 #include "constants/items.h"
 #include "constants/heal_locations.h"
 #include "constants/mystery_gift.h"
@@ -1641,6 +1642,75 @@ u8 GetLeadMonIndex(void)
 enum Species ScriptGetPartyMonSpecies(void)
 {
     return GetMonData(&gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004], MON_DATA_SPECIES_OR_EGG, NULL);
+}
+
+u16 ScriptGetFirstRotomPartyIndex(void)
+{
+    u8 partyCount = CalculatePlayerPartyCount();
+
+    for (u8 i = 0; i < partyCount; i++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+        if (!GetMonData(mon, MON_DATA_IS_EGG)
+         && GET_BASE_SPECIES_ID(GetMonData(mon, MON_DATA_SPECIES)) == SPECIES_ROTOM)
+            return i;
+    }
+
+    return PARTY_SIZE;
+}
+
+bool8 ScriptChangeRotomForm(void)
+{
+    u8 partyIndex = gSpecialVar_0x8004;
+    u16 selectedForm = gSpecialVar_Result;
+    enum Item previousItem = gSpecialVar_ItemId;
+    static const enum Move formMoves[] =
+    {
+        MOVE_THUNDER_SHOCK,
+        MOVE_OVERHEAT,
+        MOVE_HYDRO_PUMP,
+        MOVE_BLIZZARD,
+        MOVE_HURRICANE,
+        MOVE_LEAF_STORM,
+    };
+    static const enum Move applianceMoves[] =
+    {
+        MOVE_THUNDER_SHOCK,
+        MOVE_OVERHEAT,
+        MOVE_HYDRO_PUMP,
+        MOVE_BLIZZARD,
+        MOVE_HURRICANE,
+        MOVE_LEAF_STORM,
+    };
+
+    if (partyIndex >= CalculatePlayerPartyCount() || selectedForm >= ARRAY_COUNT(formMoves))
+        return FALSE;
+
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][partyIndex];
+    if (GetMonData(mon, MON_DATA_IS_EGG)
+     || GET_BASE_SPECIES_ID(GetMonData(mon, MON_DATA_SPECIES)) != SPECIES_ROTOM)
+        return FALSE;
+
+    gSpecialVar_ItemId = ITEM_ROTOM_CATALOG;
+    bool8 changed = TryFormChange(mon, FORM_CHANGE_ITEM_USE_MULTICHOICE, B_TRAINER_PLAYER);
+    gSpecialVar_ItemId = previousItem;
+    if (!changed)
+        return FALSE;
+
+    for (u8 slot = 0; slot < MAX_MON_MOVES; slot++)
+    {
+        enum Move move = GetMonData(mon, MON_DATA_MOVE1 + slot);
+        for (u8 i = 0; i < ARRAY_COUNT(applianceMoves); i++)
+        {
+            if (move == applianceMoves[i])
+            {
+                SetMonMoveSlot(mon, formMoves[selectedForm], slot);
+                break;
+            }
+        }
+    }
+
+    return TRUE;
 }
 
 // Removed for Emerald

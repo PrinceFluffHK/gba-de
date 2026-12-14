@@ -822,7 +822,7 @@ AI: Smart Trainer
 Grumpig
 Ability: Magic Bounce
 Level: 33
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Power Gem
 - Bounce
@@ -5693,7 +5693,7 @@ Level: 42
 Grumpig
 Ability: Magic Bounce
 Level: 42
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Power Gem
 - Bounce
@@ -6082,50 +6082,399 @@ Level: 16
 - Solar Beam
 - Sunny Day
 
-=== TRAINER_JERRY_2 ===
-Name: JERRY
-Class: School Kid
-Pic: School Kid M
+=== TRAINER_WALLACE_1 ===
+Name: WALLACE
+Class: Beauty
+Pic: Champion Wallace
 Gender: Male
 Music: Male
 Double Battle: Yes
 AI: Smart Trainer
+Difficulty: Easy
 
-Ralts
-Level: 26
+Wailord
+Ability: Pressure
+Level: 49  
+- Water Spout
+- Hydro Pump
+- Heavy Slam
 
-Meditite
-Level: 26
+Ludicolo
+Ability: Swift Swim
+Level: 48  
+- Fake Out
+- Energy Ball
+- Hydro Pump
+- Rain Dance
 
-=== TRAINER_JERRY_3 ===
-Name: JERRY
-Class: School Kid
-Pic: School Kid M
+Milotic @ Leftovers
+Ability: Competitive
+Level: 50  
+- Scald
+- Alluring Voice
+- Recover
+
+=== TRAINER_WALLACE_1 ===
+Name: WALLACE
+Class: Beauty
+Pic: Champion Wallace
 Gender: Male
 Music: Male
 Double Battle: Yes
 AI: Smart Trainer
+Difficulty: Normal
 
-Kirlia
-Level: 29
+Wailord @ Iapapa Berry
+Ability: Pressure
+Level: 50  
+- Water Spout
+- Hydro Pump
+- Heavy Slam
+- Rain Dance
 
-Meditite
-Level: 29
+Seaking @ Assault Vest
+Ability: Lightning Rod
+Level: 50  
+- Wave Crash
+- Drill Run
+- Megahorn
+- Scale Shot
 
-=== TRAINER_JERRY_4 ===
-Name: JERRY
-Class: School Kid
-Pic: School Kid M
+Ludicolo @ Damp Rock
+Ability: Swift Swim
+Level: 50  
+- Fake Out
+- Energy Ball
+- Hydro Pump
+- Rain Dance
+
+Milotic @ Leftovers
+Ability: Competitive
+Level: 50  
+- Scald
+- Alluring Voice
+- Ice Beam
+- Recover
+
+=== TRAINER_WALLACE_1 ===
+Name: WALLACE
+Class: Beauty
+Pic: Champion Wallace
 Gender: Male
 Music: Male
 Double Battle: Yes
 AI: Smart Trainer
+Difficulty: Hard
 
-Kirlia
-Level: 32
+Wailord @ Iapapa Berry
+Ability: Pressure
+Level: 50
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Water Spout
+- Hydro Pump
+- Heavy Slam
+- Rain Dance
 
-Medicham
-Level: 32
+Seaking @ Assault Vest
+Ability: Lightning Rod
+Level: 50
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Wave Crash
+- Drill Run
+- Megahorn
+- Scale Shot
+
+Ludicolo @ Damp Rock
+Ability: Swift Swim
+Level: 50
+EVs: 192 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 192 Spe  
+- Fake Out
+- Energy Ball
+- Hydro Pump
+- Rain Dance
+
+Milotic @ Leftovers
+Ability: Competitive
+Level: 50
+EVs: 252 HP / 0 Atk / 0 Def / 128 SpA / 128 SpD / 0 Spe  
+- Scald
+- Alluring Voice
+- Ice Beam
+- Recover
+
+=== TRAINER_WALLACE_2 ===
+Name: WALLACE
+Class: Beauty
+Pic: Champion Wallace
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Easy
+
+Quaquaval
+Ability: Moxie
+Level: 72  
+- Aqua Step
+- Close Combat
+- Brave Bird
+
+Seaking
+Ability: Lightning Rod
+Level: 72  
+- Wave Crash
+- Drill Run
+- Megahorn
+
+Ludicolo @ Damp Rock
+Ability: Swift Swim
+Level: 72  
+- Fake Out
+- Energy Ball
+- Hydro Pump
+- Rain Dance
+
+Milotic @ Leftovers
+Ability: Competitive
+Level: 72  
+- Scald
+- Alluring Voice
+- Ice Beam
+- Recover
+
+=== TRAINER_WALLACE_2 ===
+Name: WALLACE
+Class: Beauty
+Pic: Champion Wallace
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal
+
+Quaquaval @ Life Orb
+Ability: Moxie
+Level: 72  
+- Aqua Step
+- Close Combat
+- Triple Axel
+- Brave Bird
+
+Seaking @ Assault Vest
+Ability: Lightning Rod
+Level: 72  
+- Wave Crash
+- Drill Run
+- Megahorn
+- Scale Shot
+
+Ludicolo @ Damp Rock
+Ability: Swift Swim
+Level: 72  
+- Fake Out
+- Energy Ball
+- Hydro Pump
+- Rain Dance
+
+Milotic @ Leftovers
+Ability: Competitive
+Level: 72  
+- Scald
+- Alluring Voice
+- Ice Beam
+- Recover
+
+=== TRAINER_WALLACE_2 ===
+Name: WALLACE
+Class: Beauty
+Pic: Champion Wallace
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard
+
+Quaquaval @ Life Orb
+Ability: Moxie
+Level: 72
+EVs: 252 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
+- Aqua Step
+- Close Combat
+- Triple Axel
+- Brave Bird
+
+Seaking @ Assault Vest
+Ability: Lightning Rod
+Level: 72
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Wave Crash
+- Drill Run
+- Megahorn
+- Scale Shot
+
+Ludicolo @ Damp Rock
+Ability: Swift Swim
+Level: 72
+EVs: 192 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 192 Spe  
+- Fake Out
+- Energy Ball
+- Hydro Pump
+- Rain Dance
+
+Blastoise @ Blastoisinite
+Ability: Rain Dish
+Level: 72
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Water Spout
+- Hydro Pump
+- Flash Cannon
+- Aura Sphere
+
+Milotic @ Leftovers
+Ability: Competitive
+Level: 72
+EVs: 252 HP / 0 Atk / 0 Def / 128 SpA / 128 SpD / 0 Spe  
+- Scald
+- Alluring Voice
+- Ice Beam
+- Recover
+
+=== TRAINER_WALLACE_3 ===
+Name: WALLACE
+Class: Beauty
+Pic: Champion Wallace
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Easy
+
+Quaquaval
+Ability: Moxie
+Level: 100  
+- Aqua Step
+- Close Combat
+- Brave Bird
+
+Seaking
+Ability: Lightning Rod
+Level: 100  
+- Wave Crash
+- Drill Run
+- Megahorn
+
+Ludicolo @ Damp Rock
+Ability: Swift Swim
+Level: 100  
+- Fake Out
+- Energy Ball
+- Hydro Pump
+- Rain Dance
+
+Milotic @ Leftovers
+Ability: Competitive
+Level: 100  
+- Scald
+- Alluring Voice
+- Ice Beam
+- Recover
+
+=== TRAINER_WALLACE_3 ===
+Name: WALLACE
+Class: Beauty
+Pic: Champion Wallace
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal
+
+Quaquaval @ Life Orb
+Ability: Moxie
+Level: 100  
+- Aqua Step
+- Close Combat
+- Triple Axel
+- Brave Bird
+
+Seaking @ Assault Vest
+Ability: Lightning Rod
+Level: 100  
+- Wave Crash
+- Drill Run
+- Megahorn
+- Scale Shot
+
+Ludicolo @ Damp Rock
+Ability: Swift Swim
+Level: 100  
+- Fake Out
+- Energy Ball
+- Hydro Pump
+- Rain Dance
+
+Milotic @ Leftovers
+Ability: Competitive
+Level: 100  
+- Scald
+- Alluring Voice
+- Ice Beam
+- Recover
+
+=== TRAINER_WALLACE_3 ===
+Name: WALLACE
+Class: Beauty
+Pic: Champion Wallace
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard
+
+Quaquaval @ Life Orb
+Ability: Moxie
+Level: 100
+EVs: 252 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
+- Aqua Step
+- Close Combat
+- Triple Axel
+- Brave Bird
+
+Seaking @ Assault Vest
+Ability: Lightning Rod
+Level: 100
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Wave Crash
+- Drill Run
+- Megahorn
+- Scale Shot
+
+Ludicolo @ Damp Rock
+Ability: Swift Swim
+Level: 100
+EVs: 192 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 192 Spe  
+- Fake Out
+- Energy Ball
+- Hydro Pump
+- Rain Dance
+
+Blastoise @ Blastoisinite
+Ability: Rain Dish
+Level: 100
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Water Spout
+- Hydro Pump
+- Flash Cannon
+- Aura Sphere
+
+Milotic @ Leftovers
+Ability: Competitive
+Level: 100
+EVs: 252 HP / 0 Atk / 0 Def / 128 SpA / 128 SpD / 0 Spe  
+- Scald
+- Alluring Voice
+- Ice Beam
+- Recover
 
 === TRAINER_JERRY_5 ===
 Name: JERRY
@@ -9179,7 +9528,7 @@ Level: 49
 Flygon
 Ability: Levitate
 Level: 49
-- Dragon Rush
+- Dragon Edge
 
 === TRAINER_JANI ===
 Name: JANI
@@ -9995,7 +10344,7 @@ Azumarill
 Ability: Huge Power
 Level: 40
 - Hydro Pump
-- Double-Slap
+- Silly Slap
 - Bounce
 
 === TRAINER_TANYA ===
@@ -10057,7 +10406,7 @@ Azumarill
 Ability: Huge Power
 Level: 40
 - Hydro Pump
-- Double-Slap
+- Silly Slap
 - Bounce
 
 Sealeo
@@ -10135,7 +10484,7 @@ Azumarill
 Ability: Huge Power
 Level: 40
 - Hydro Pump
-- Double-Slap
+- Silly Slap
 - Bounce
 
 === TRAINER_KARA ===
@@ -10174,7 +10523,7 @@ Azumarill
 Ability: Huge Power
 Level: 40
 - Hydro Pump
-- Double-Slap
+- Silly Slap
 - Bounce
 
 Sealeo
@@ -12799,7 +13148,7 @@ AI: Smart Trainer
 Grumpig
 Ability: Magic Bounce
 Level: 42
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Power Gem
 - Bounce
@@ -14336,8 +14685,8 @@ Pic: Wally
 Gender: Male
 Music: Male
 Double Battle: Yes
-Difficulty: Easy
 AI: Smart Trainer
+Difficulty: Easy
 
 Ralts (F)
 Ability: Synchronize
@@ -14629,7 +14978,7 @@ Azumarill
 Ability: Huge Power
 Level: 40
 - Hydro Pump
-- Double-Slap
+- Silly Slap
 - Bounce
 
 Wigglytuff
@@ -16911,7 +17260,7 @@ Marill
 Ability: Huge Power
 Level: 27
 - Aqua Tail
-- Double-Slap
+- Silly Slap
 
 Sandshrew
 Ability: Sand Rush
@@ -16959,34 +17308,172 @@ Gender: Female
 Music: Female
 Double Battle: Yes
 AI: Smart Trainer
+Difficulty: Easy
 
-Golem
-Level: 32
-- Protect
-- Rollout
-- Magnitude
-- Explosion
+Glimmora
+Ability: Toxic Debris
+Level: 64  
+- Sludge Wave
+- Power Gem
+- Spiky Shield
 
-Kabuto @ Sitrus Berry
-Level: 35
+Garganacl @ Leftovers
+Ability: Purifying Salt
+Level: 64  
+- Salt Cure
+- Stealth Rock
+- Recover
+
+Cradily @ Power Herb
+Ability: Storm Drain
+Level: 64  
+- Meteor Beam
+- Giga Drain
+- Acid
+
+Armaldo
+Ability: Tough Claws
+Level: 64  
+- Accelerock
+- X-Scissor
 - Swords Dance
-- Ice Beam
-- Surf
-- Rock Slide
 
-Onix
-Level: 35
-- Iron Tail
-- Explosion
-- Roar
-- Rock Slide
+Diancie @ Diancite
+Ability: Clear Body
+Level: 64  
+- Diamond Storm
+- Moonblast
+- Flash Cannon
 
-Nosepass @ Sitrus Berry
-Level: 37
-- Double Team
-- Explosion
+Probopass
+Ability: Levitate
+Level: 64  
+- Power Gem
+- Rock Tomb
+- Flash Cannon
+- Thunderbolt
+
+=== TRAINER_ROXANNE_2 ===
+Name: ROXANNE
+Class: Leader
+Pic: Leader Roxanne
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal
+
+Glimmora @ Focus Sash
+Ability: Toxic Debris
+Level: 64  
+- Sludge Wave
+- Power Gem
+- Mortal Spin
+- Spiky Shield
+
+Garganacl @ Leftovers
+Ability: Purifying Salt
+Level: 64  
+- Salt Cure
+- Stealth Rock
+- Recover
 - Protect
-- Rock Slide
+
+Cradily @ Power Herb
+Ability: Storm Drain
+Level: 64  
+- Meteor Beam
+- Giga Drain
+- Acid
+- Leech Seed
+
+Armaldo @ Sitrus Berry
+Ability: Tough Claws
+Level: 64  
+- Accelerock
+- X-Scissor
+- Liquidation
+- Swords Dance
+
+Diancie @ Diancite
+Ability: Clear Body
+Level: 64  
+- Diamond Storm
+- Moonblast
+- Earth Power
+- Flash Cannon
+
+Probopass @ Chople Berry
+Ability: Levitate
+Level: 64  
+- Power Gem
+- Rock Tomb
+- Flash Cannon
+- Thunderbolt
+
+=== TRAINER_ROXANNE_2 ===
+Name: ROXANNE
+Class: Leader
+Pic: Leader Roxanne
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard
+
+Glimmora @ Focus Sash
+Ability: Toxic Debris
+Level: 64
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Sludge Wave
+- Power Gem
+- Mortal Spin
+- Spiky Shield
+
+Garganacl @ Leftovers
+Ability: Purifying Salt
+Level: 64
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe  
+- Salt Cure
+- Stealth Rock
+- Recover
+- Protect
+
+Cradily @ Power Herb
+Ability: Storm Drain
+Level: 64
+EVs: 252 HP / 0 Atk / 252 Def / 0 SpA / 0 SpD / 0 Spe  
+- Meteor Beam
+- Giga Drain
+- Acid
+- Leech Seed
+
+Armaldo @ Sitrus Berry
+Ability: Tough Claws
+Level: 64
+EVs: 252 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
+- Accelerock
+- X-Scissor
+- Liquidation
+- Swords Dance
+
+Diancie @ Diancite
+Ability: Clear Body
+Level: 64
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Diamond Storm
+- Moonblast
+- Earth Power
+- Flash Cannon
+
+Probopass @ Chople Berry
+Ability: Levitate
+Level: 64
+EVs: 252 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe  
+- Power Gem
+- Rock Tomb
+- Flash Cannon
+- Thunderbolt
 
 === TRAINER_ROXANNE_3 ===
 Name: ROXANNE
@@ -16996,41 +17483,172 @@ Gender: Female
 Music: Female
 Double Battle: Yes
 AI: Smart Trainer
+Difficulty: Easy
 
-Omanyte
-Level: 37
-- Protect
-- Ice Beam
-- Rock Slide
-- Surf
+Glimmora
+Ability: Toxic Debris
+Level: 100  
+- Sludge Wave
+- Power Gem
+- Spiky Shield
 
-Golem
-Level: 37
-- Protect
-- Rollout
-- Magnitude
-- Explosion
+Garganacl @ Leftovers
+Ability: Purifying Salt
+Level: 100  
+- Salt Cure
+- Stealth Rock
+- Recover
 
-Kabutops @ Sitrus Berry
-Level: 40
+Cradily @ Power Herb
+Ability: Storm Drain
+Level: 100  
+- Meteor Beam
+- Giga Drain
+- Acid
+
+Armaldo
+Ability: Tough Claws
+Level: 100  
+- Accelerock
+- X-Scissor
 - Swords Dance
-- Ice Beam
-- Surf
-- Rock Slide
 
-Onix
-Level: 40
-- Iron Tail
-- Explosion
-- Roar
-- Rock Slide
+Diancie @ Diancite
+Ability: Clear Body
+Level: 100  
+- Diamond Storm
+- Moonblast
+- Flash Cannon
 
-Nosepass @ Sitrus Berry
-Level: 42
-- Double Team
-- Explosion
+Probopass
+Ability: Levitate
+Level: 100  
+- Power Gem
+- Rock Tomb
+- Flash Cannon
+- Thunderbolt
+
+=== TRAINER_ROXANNE_3 ===
+Name: ROXANNE
+Class: Leader
+Pic: Leader Roxanne
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal
+
+Glimmora @ Focus Sash
+Ability: Toxic Debris
+Level: 100  
+- Sludge Wave
+- Power Gem
+- Mortal Spin
+- Spiky Shield
+
+Garganacl @ Leftovers
+Ability: Purifying Salt
+Level: 100  
+- Salt Cure
+- Stealth Rock
+- Recover
 - Protect
-- Rock Slide
+
+Cradily @ Power Herb
+Ability: Storm Drain
+Level: 100  
+- Meteor Beam
+- Giga Drain
+- Acid
+- Leech Seed
+
+Armaldo @ Sitrus Berry
+Ability: Tough Claws
+Level: 100  
+- Accelerock
+- X-Scissor
+- Liquidation
+- Swords Dance
+
+Diancie @ Diancite
+Ability: Clear Body
+Level: 100  
+- Diamond Storm
+- Moonblast
+- Earth Power
+- Flash Cannon
+
+Probopass @ Chople Berry
+Ability: Levitate
+Level: 100  
+- Power Gem
+- Rock Tomb
+- Flash Cannon
+- Thunderbolt
+
+=== TRAINER_ROXANNE_3 ===
+Name: ROXANNE
+Class: Leader
+Pic: Leader Roxanne
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard
+
+Glimmora @ Focus Sash
+Ability: Toxic Debris
+Level: 100
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Sludge Wave
+- Power Gem
+- Mortal Spin
+- Spiky Shield
+
+Garganacl @ Leftovers
+Ability: Purifying Salt
+Level: 100
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe  
+- Salt Cure
+- Stealth Rock
+- Recover
+- Protect
+
+Cradily @ Power Herb
+Ability: Storm Drain
+Level: 100
+EVs: 252 HP / 0 Atk / 252 Def / 0 SpA / 0 SpD / 0 Spe  
+- Meteor Beam
+- Giga Drain
+- Acid
+- Leech Seed
+
+Armaldo @ Sitrus Berry
+Ability: Tough Claws
+Level: 100
+EVs: 252 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
+- Accelerock
+- X-Scissor
+- Liquidation
+- Swords Dance
+
+Diancie @ Diancite
+Ability: Clear Body
+Level: 100
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Diamond Storm
+- Moonblast
+- Earth Power
+- Flash Cannon
+
+Probopass @ Chople Berry
+Ability: Levitate
+Level: 100
+EVs: 252 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe  
+- Power Gem
+- Rock Tomb
+- Flash Cannon
+- Thunderbolt
 
 === TRAINER_ROXANNE_4 ===
 Name: ROXANNE
@@ -17135,34 +17753,171 @@ Gender: Male
 Music: Male
 Double Battle: Yes
 AI: Smart Trainer
+Difficulty: Easy
 
-Machamp @ Sitrus Berry
-Level: 33
-- Karate Chop
-- Rock Slide
-- Focus Punch
+Medicham
+Ability: Pure Power
+Level: 65  
+- Fake Out
+- Zen Headbutt
+- Close Combat
+
+Lopunny @ Lopunnite
+Ability: Limber
+Level: 65  
+- Fake Out
+- Close Combat
+- Return
+
+Staraptor
+Ability: Reckless
+Level: 65  
+- Double-Edge
+- Brave Bird
+- Close Combat
+
+Lucario @ Focus Sash
+Ability: Inner Focus
+Level: 65  
+- Extreme Speed
+- Flash Cannon
+- Aura Sphere
+
+Iron Hands
+Ability: Thick Fat
+Level: 65  
+- Fake Out
+- Drain Punch
+- Wild Charge
+
+SPECIES_URSHIFU_SINGLE_STRIKE @ Sitrus Berry
+Ability: Iron Fist
+Level: 65  
+- Close Combat
+- Wicked Blow
 - Bulk Up
 
-Meditite
-Level: 33
-- Psychic
-- Light Screen
-- Reflect
-- Focus Punch
+=== TRAINER_BRAWLY_2 ===
+Name: BRAWLY
+Class: Leader
+Pic: Leader Brawly
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal
 
-Hitmontop
-Level: 35
-- Pursuit
-- Counter
-- Protect
-- Triple Kick
-
-Hariyama @ Sitrus Berry
-Level: 37
+Medicham @ Lum Berry
+Ability: Pure Power
+Level: 65  
 - Fake Out
-- Focus Punch
-- Belly Drum
-- Earthquake
+- Zen Headbutt
+- Close Combat
+- Swords Dance
+
+Lopunny @ Lopunnite
+Ability: Limber
+Level: 65  
+- Fake Out
+- Close Combat
+- Return
+- Triple Axel
+
+Staraptor @ Life Orb
+Ability: Reckless
+Level: 65  
+- Double-Edge
+- Brave Bird
+- Close Combat
+- Roost
+
+Lucario @ Focus Sash
+Ability: Inner Focus
+Level: 65  
+- Extreme Speed
+- Flash Cannon
+- Aura Sphere
+- Calm Mind
+
+Iron Hands @ Assault Vest
+Ability: Thick Fat
+Level: 65  
+- Fake Out
+- Drain Punch
+- Wild Charge
+- Heavy Slam
+
+SPECIES_URSHIFU_SINGLE_STRIKE @ Sitrus Berry
+Ability: Iron Fist
+Level: 65  
+- Close Combat
+- Wicked Blow
+- Poison Jab
+- Bulk Up
+
+=== TRAINER_BRAWLY_2 ===
+Name: BRAWLY
+Class: Leader
+Pic: Leader Brawly
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard
+
+Medicham @ Lum Berry
+Ability: Pure Power
+Level: 65
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Fake Out
+- Zen Headbutt
+- Close Combat
+- Swords Dance
+
+Lopunny @ Lopunnite
+Ability: Limber
+Level: 65
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Fake Out
+- Close Combat
+- Return
+- Triple Axel
+
+Staraptor @ Life Orb
+Ability: Reckless
+Level: 65
+EVs: 252 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Double-Edge
+- Brave Bird
+- Close Combat
+- Roost
+
+Lucario @ Focus Sash
+Ability: Inner Focus
+Level: 65
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Extreme Speed
+- Flash Cannon
+- Aura Sphere
+- Calm Mind
+
+Iron Hands @ Assault Vest
+Ability: Thick Fat
+Level: 65
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Fake Out
+- Drain Punch
+- Wild Charge
+- Heavy Slam
+
+SPECIES_URSHIFU_SINGLE_STRIKE @ Sitrus Berry
+Ability: Iron Fist
+Level: 65
+EVs: 252 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Close Combat
+- Wicked Blow
+- Poison Jab
+- Bulk Up
 
 === TRAINER_BRAWLY_3 ===
 Name: BRAWLY
@@ -17172,34 +17927,171 @@ Gender: Male
 Music: Male
 Double Battle: Yes
 AI: Smart Trainer
-
-Machamp @ Sitrus Berry
-Level: 38
-- Karate Chop
-- Rock Slide
-- Focus Punch
-- Bulk Up
+Difficulty: Easy
 
 Medicham
-Level: 38
-- Psychic
-- Light Screen
-- Reflect
-- Focus Punch
-
-Hitmontop
-Level: 40
-- Pursuit
-- Counter
-- Protect
-- Triple Kick
-
-Hariyama @ Sitrus Berry
-Level: 42
+Ability: Pure Power
+Level: 100  
 - Fake Out
-- Focus Punch
-- Belly Drum
-- Earthquake
+- Zen Headbutt
+- Close Combat
+
+Lopunny @ Lopunnite
+Ability: Limber
+Level: 100  
+- Fake Out
+- Close Combat
+- Return
+
+Staraptor
+Ability: Reckless
+Level: 100  
+- Double-Edge
+- Brave Bird
+- Close Combat
+
+Lucario @ Focus Sash
+Ability: Inner Focus
+Level: 100  
+- Extreme Speed
+- Flash Cannon
+- Aura Sphere
+
+Iron Hands
+Ability: Thick Fat
+Level: 100  
+- Fake Out
+- Drain Punch
+- Wild Charge
+
+SPECIES_URSHIFU_SINGLE_STRIKE @ Sitrus Berry
+Ability: Iron Fist
+Level: 100  
+- Close Combat
+- Wicked Blow
+- Bulk Up
+
+=== TRAINER_BRAWLY_3 ===
+Name: BRAWLY
+Class: Leader
+Pic: Leader Brawly
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal
+
+Medicham @ Lum Berry
+Ability: Pure Power
+Level: 100  
+- Fake Out
+- Zen Headbutt
+- Close Combat
+- Swords Dance
+
+Lopunny @ Lopunnite
+Ability: Limber
+Level: 100  
+- Fake Out
+- Close Combat
+- Return
+- Triple Axel
+
+Staraptor @ Life Orb
+Ability: Reckless
+Level: 100  
+- Double-Edge
+- Brave Bird
+- Close Combat
+- Roost
+
+Lucario @ Focus Sash
+Ability: Inner Focus
+Level: 100  
+- Extreme Speed
+- Flash Cannon
+- Aura Sphere
+- Calm Mind
+
+Iron Hands @ Assault Vest
+Ability: Thick Fat
+Level: 100  
+- Fake Out
+- Drain Punch
+- Wild Charge
+- Heavy Slam
+
+SPECIES_URSHIFU_SINGLE_STRIKE @ Sitrus Berry
+Ability: Iron Fist
+Level: 100  
+- Close Combat
+- Wicked Blow
+- Poison Jab
+- Bulk Up
+
+=== TRAINER_BRAWLY_3 ===
+Name: BRAWLY
+Class: Leader
+Pic: Leader Brawly
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard
+
+Medicham @ Lum Berry
+Ability: Pure Power
+Level: 100
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Fake Out
+- Zen Headbutt
+- Close Combat
+- Swords Dance
+
+Lopunny @ Lopunnite
+Ability: Limber
+Level: 100
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Fake Out
+- Close Combat
+- Return
+- Triple Axel
+
+Staraptor @ Life Orb
+Ability: Reckless
+Level: 100
+EVs: 252 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Double-Edge
+- Brave Bird
+- Close Combat
+- Roost
+
+Lucario @ Focus Sash
+Ability: Inner Focus
+Level: 100
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Extreme Speed
+- Flash Cannon
+- Aura Sphere
+- Calm Mind
+
+Iron Hands @ Assault Vest
+Ability: Thick Fat
+Level: 100
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Fake Out
+- Drain Punch
+- Wild Charge
+- Heavy Slam
+
+SPECIES_URSHIFU_SINGLE_STRIKE @ Sitrus Berry
+Ability: Iron Fist
+Level: 100
+EVs: 252 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Close Combat
+- Wicked Blow
+- Poison Jab
+- Bulk Up
 
 === TRAINER_BRAWLY_4 ===
 Name: BRAWLY
@@ -17303,35 +18195,175 @@ Pic: Leader Wattson
 Gender: Male
 Music: Male
 Double Battle: Yes
+Mugshot: Yellow
 AI: Smart Trainer
+Difficulty: Easy
 
-Mareep
-Level: 36
-- Thunder
+Klinklang
+Ability: Electric Surge
+Level: 66  
+- Gear Grind
+- Discharge
+- Shift Gear
+
+Bellibolt @ Sitrus Berry
+Ability: Electromorphosis
+Level: 66  
+- Parabolic Charge
+- Muddy Water
+- Soak
+
+Ampharos
+Ability: Woolly-Charged
+Level: 66  
+- Thunderbolt
+- Dragon Pulse
+- Grass Knot
+
+Manectric @ Manectite
+Ability: Lightning Rod
+Level: 66  
+- Volt Switch
+- Discharge
+- Overheat
+
+Toxtricity
+Ability: Punk Rock
+Level: 66  
+- Overdrive
+- Sludge Bomb
+- Boomburst
+
+Magnezone @ Weakness Policy
+Ability: Sturdy
+Level: 66  
+- Flash Cannon
+- Thunderbolt
+- Magnet Rise
+
+=== TRAINER_WATTSON_2 ===
+Name: WATTSON
+Class: Leader
+Pic: Leader Wattson
+Gender: Male
+Music: Male
+Double Battle: Yes
+Mugshot: Yellow
+AI: Smart Trainer
+Difficulty: Normal
+
+Klinklang @ Air Balloon
+Ability: Electric Surge
+Level: 66  
+- Gear Grind
+- Flash Cannon
+- Discharge
+- Shift Gear
+
+Bellibolt @ Sitrus Berry
+Ability: Electromorphosis
+Level: 66  
+- Parabolic Charge
+- Muddy Water
+- Substitute
+- Soak
+
+Ampharos @ Salac Berry
+Ability: Woolly-Charged
+Level: 66  
+- Thunderbolt
+- Electroweb
+- Dragon Pulse
+- Grass Knot
+
+Manectric @ Manectite
+Ability: Lightning Rod
+Level: 66  
+- Volt Switch
+- Discharge
+- Ice Fang
+- Overheat
+
+Toxtricity @ Throat Spray
+Ability: Punk Rock
+Level: 66  
+- Overdrive
+- Sludge Bomb
+- Boomburst
 - Protect
-- Thunder Wave
-- Light Screen
 
-Electrode
-Level: 36
-- Rollout
-- Thunder
-- Explosion
-- Rain Dance
+Magnezone @ Weakness Policy
+Ability: Sturdy
+Level: 66  
+- Flash Cannon
+- Charge Beam
+- Tri Attack
+- Magnet Rise
 
-Magneton @ Sitrus Berry
-Level: 38
-- Supersonic
+=== TRAINER_WATTSON_2 ===
+Name: WATTSON
+Class: Leader
+Pic: Leader Wattson
+Gender: Male
+Music: Male
+Double Battle: Yes
+Mugshot: Yellow
+AI: Smart Trainer
+Difficulty: Hard
+
+Klinklang @ Air Balloon
+Ability: Electric Surge
+Level: 66
+EVs: 128 HP / 252 Atk / 0 Def / 128 SpA / 0 SpD / 0 Spe  
+- Gear Grind
+- Flash Cannon
+- Discharge
+- Shift Gear
+
+Ampharos @ Salac Berry
+Ability: Woolly-Charged
+Level: 66
+EVs: 128 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 128 Spe  
+- Thunderbolt
+- Electroweb
+- Dragon Pulse
+- Grass Knot
+
+Manectric @ Manectite
+Ability: Lightning Rod
+Level: 66
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Volt Switch
+- Discharge
+- Ice Fang
+- Overheat
+
+Toxtricity @ Throat Spray
+Ability: Punk Rock
+Level: 66
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Overdrive
+- Sludge Bomb
+- Boomburst
 - Protect
-- Thunder
-- Rain Dance
 
-Manectric @ Sitrus Berry
-Level: 40
-- Bite
-- Thunder Wave
-- Thunder
-- Protect
+Magnezone @ Weakness Policy
+Ability: Sturdy
+Level: 66
+EVs: 252 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe  
+- Flash Cannon
+- Charge Beam
+- Tri Attack
+- Magnet Rise
+
+Bellibolt @ Sitrus Berry
+Ability: Electromorphosis
+Level: 66
+EVs: 252 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe  
+- Parabolic Charge
+- Muddy Water
+- Substitute
+- Soak
 
 === TRAINER_WATTSON_3 ===
 Name: WATTSON
@@ -17340,42 +18372,175 @@ Pic: Leader Wattson
 Gender: Male
 Music: Male
 Double Battle: Yes
+Mugshot: Yellow
 AI: Smart Trainer
+Difficulty: Easy
 
-Pikachu
-Level: 39
-- Thunder
-- Slam
-- Rain Dance
-- Shock Wave
+Klinklang
+Ability: Electric Surge
+Level: 100  
+- Gear Grind
+- Discharge
+- Shift Gear
 
-Flaaffy
-Level: 41
-- Thunder
+Bellibolt @ Sitrus Berry
+Ability: Electromorphosis
+Level: 100  
+- Parabolic Charge
+- Muddy Water
+- Soak
+
+Ampharos
+Ability: Woolly-Charged
+Level: 100  
+- Thunderbolt
+- Dragon Pulse
+- Grass Knot
+
+Manectric @ Manectite
+Ability: Lightning Rod
+Level: 100  
+- Volt Switch
+- Discharge
+- Overheat
+
+Toxtricity
+Ability: Punk Rock
+Level: 100  
+- Overdrive
+- Sludge Bomb
+- Boomburst
+
+Magnezone @ Weakness Policy
+Ability: Sturdy
+Level: 100  
+- Flash Cannon
+- Thunderbolt
+- Magnet Rise
+
+=== TRAINER_WATTSON_3 ===
+Name: WATTSON
+Class: Leader
+Pic: Leader Wattson
+Gender: Male
+Music: Male
+Double Battle: Yes
+Mugshot: Yellow
+AI: Smart Trainer
+Difficulty: Normal
+
+Klinklang @ Air Balloon
+Ability: Electric Surge
+Level: 100  
+- Gear Grind
+- Flash Cannon
+- Discharge
+- Shift Gear
+
+Bellibolt @ Sitrus Berry
+Ability: Electromorphosis
+Level: 100  
+- Parabolic Charge
+- Muddy Water
+- Substitute
+- Soak
+
+Ampharos @ Salac Berry
+Ability: Woolly-Charged
+Level: 100  
+- Thunderbolt
+- Electroweb
+- Dragon Pulse
+- Grass Knot
+
+Manectric @ Manectite
+Ability: Lightning Rod
+Level: 100  
+- Volt Switch
+- Discharge
+- Ice Fang
+- Overheat
+
+Toxtricity @ Throat Spray
+Ability: Punk Rock
+Level: 100  
+- Overdrive
+- Sludge Bomb
+- Boomburst
 - Protect
-- Thunder Wave
-- Light Screen
 
-Electrode
-Level: 41
-- Rollout
-- Thunder
-- Explosion
-- Rain Dance
+Magnezone @ Weakness Policy
+Ability: Sturdy
+Level: 100  
+- Flash Cannon
+- Charge Beam
+- Tri Attack
+- Magnet Rise
 
-Magneton @ Sitrus Berry
-Level: 43
-- Supersonic
+=== TRAINER_WATTSON_3 ===
+Name: WATTSON
+Class: Leader
+Pic: Leader Wattson
+Gender: Male
+Music: Male
+Double Battle: Yes
+Mugshot: Yellow
+AI: Smart Trainer
+Difficulty: Hard
+
+Klinklang @ Air Balloon
+Ability: Electric Surge
+Level: 100
+EVs: 128 HP / 252 Atk / 0 Def / 128 SpA / 0 SpD / 0 Spe  
+- Gear Grind
+- Flash Cannon
+- Discharge
+- Shift Gear
+
+Ampharos @ Salac Berry
+Ability: Woolly-Charged
+Level: 100
+EVs: 128 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 128 Spe  
+- Thunderbolt
+- Electroweb
+- Dragon Pulse
+- Grass Knot
+
+Manectric @ Manectite
+Ability: Lightning Rod
+Level: 100
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Volt Switch
+- Discharge
+- Ice Fang
+- Overheat
+
+Toxtricity @ Throat Spray
+Ability: Punk Rock
+Level: 100
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Overdrive
+- Sludge Bomb
+- Boomburst
 - Protect
-- Thunder
-- Rain Dance
 
-Manectric @ Sitrus Berry
-Level: 45
-- Bite
-- Thunder Wave
-- Thunder
-- Protect
+Magnezone @ Weakness Policy
+Ability: Sturdy
+Level: 100
+EVs: 252 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe  
+- Flash Cannon
+- Charge Beam
+- Tri Attack
+- Magnet Rise
+
+Bellibolt @ Sitrus Berry
+Ability: Electromorphosis
+Level: 100
+EVs: 252 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe  
+- Parabolic Charge
+- Muddy Water
+- Substitute
+- Soak
 
 === TRAINER_WATTSON_4 ===
 Name: WATTSON
@@ -17479,35 +18644,172 @@ Pic: Leader Flannery
 Gender: Female
 Music: Female
 Double Battle: Yes
-AI: Smart Trainer 
-
-Magcargo @ White Herb
-Level: 38
-- Overheat
-- Attract
-- Light Screen
-- Rock Slide
-
-Ponyta
-Level: 36
-- Flamethrower
-- Attract
-- Solar Beam
-- Bounce
-
-Camerupt @ White Herb
-Level: 38
-- Overheat
-- Sunny Day
-- Earthquake
-- Attract
+AI: Smart Trainer
+Difficulty: Easy 
 
 Torkoal @ White Herb
-Level: 40
+Ability: Drought
+Level: 67  
 - Overheat
+- Body Press
+- Solar Beam
+
+Armarouge
+Ability: Flash Fire
+Level: 67  
+- Armor Cannon
+- Expanding Force
+- Trick Room
+
+Camerupt @ Cameruptite
+Ability: Solid Rock
+Level: 67  
+- Earth Power
+- Lava Plume
+- Rock Slide
+
+Weezing
+Ability: Levitate
+Level: 67  
+- Sludge Bomb
+- Heat Wave
+- Will-O-Wisp
+
+Ninetales
+Ability: Drought
+Level: 67  
+- Heat Wave
+- Extrasensory
+- Solar Beam
+
+Walking Wake @ Sitrus Berry
+Ability: Protosynthesis
+Level: 67  
+- Hydro Steam
+- Dragon Pulse
+- Flamethrower
+
+=== TRAINER_FLANNERY_2 ===
+Name: FLANNERY
+Class: Leader
+Pic: Leader Flannery
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal 
+
+Torkoal @ White Herb
+Ability: Drought
+Level: 67  
+- Overheat
+- Body Press
+- Solar Beam
 - Sunny Day
-- Explosion
-- Attract
+
+Armarouge @ Focus Sash
+Ability: Flash Fire
+Level: 67  
+- Armor Cannon
+- Expanding Force
+- Psyshock
+- Trick Room
+
+Camerupt @ Cameruptite
+Ability: Solid Rock
+Level: 67  
+- Heat Wave
+- Earth Power
+- Lava Plume
+- Rock Slide
+
+Weezing @ Heat Rock
+Ability: Levitate
+Level: 67  
+- Sludge Bomb
+- Heat Wave
+- Will-O-Wisp
+- Sunny Day
+
+Ninetales @ Life Orb
+Ability: Drought
+Level: 67  
+- Heat Wave
+- Extrasensory
+- Solar Beam
+- Disable
+
+Walking Wake @ Sitrus Berry
+Ability: Protosynthesis
+Level: 67  
+- Hydro Steam
+- Dragon Pulse
+- Flamethrower
+- Sunny Day
+
+=== TRAINER_FLANNERY_2 ===
+Name: FLANNERY
+Class: Leader
+Pic: Leader Flannery
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard 
+
+Torkoal @ White Herb
+Ability: Drought
+Level: 67
+EVs: 124 HP / 0 Atk / 192 Def / 192 SpA / 0 SpD / 0 Spe  
+- Overheat
+- Body Press
+- Solar Beam
+- Sunny Day
+
+Armarouge @ Focus Sash
+Ability: Flash Fire
+Level: 67
+EVs: 252 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe  
+- Armor Cannon
+- Expanding Force
+- Psyshock
+- Trick Room
+
+Camerupt @ Cameruptite
+Ability: Solid Rock
+Level: 67
+EVs: 252 HP / 0 Atk / 0 Def / 128 SpA / 128 SpD / 0 Spe  
+- Heat Wave
+- Earth Power
+- Lava Plume
+- Rock Slide
+
+Weezing @ Heat Rock
+Ability: Levitate
+Level: 67
+EVs: 124 HP / 0 Atk / 128 Def / 128 SpA / 128 SpD / 0 Spe  
+- Sludge Bomb
+- Heat Wave
+- Will-O-Wisp
+- Sunny Day
+
+Ninetales @ Life Orb
+Ability: Drought
+Level: 67
+EVs: 0 HP / 0 Atk / 0 Def / 128 SpA / 128 SpD / 252 Spe  
+- Heat Wave
+- Extrasensory
+- Solar Beam
+- Disable
+
+Walking Wake @ Sitrus Berry
+Ability: Protosynthesis
+Level: 67
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Hydro Steam
+- Dragon Pulse
+- Flamethrower
+- Sunny Day
 
 === TRAINER_FLANNERY_3 ===
 Name: FLANNERY
@@ -17517,41 +18819,171 @@ Gender: Female
 Music: Female
 Double Battle: Yes
 AI: Smart Trainer
-
-Growlithe
-Level: 41
-- Helping Hand
-- Flamethrower
-- Roar
-- Sunny Day
-
-Magcargo @ White Herb
-Level: 43
-- Overheat
-- Attract
-- Light Screen
-- Rock Slide
-
-Ponyta
-Level: 41
-- Flamethrower
-- Attract
-- Solar Beam
-- Bounce
-
-Camerupt @ White Herb
-Level: 43
-- Overheat
-- Sunny Day
-- Earthquake
-- Attract
+Difficulty: Easy 
 
 Torkoal @ White Herb
-Level: 45
+Ability: Drought
+Level: 100  
 - Overheat
+- Body Press
+- Solar Beam
+
+Armarouge
+Ability: Flash Fire
+Level: 100  
+- Armor Cannon
+- Expanding Force
+- Trick Room
+
+Camerupt @ Cameruptite
+Ability: Solid Rock
+Level: 100  
+- Earth Power
+- Lava Plume
+- Rock Slide
+
+Weezing
+Ability: Levitate
+Level: 100  
+- Sludge Bomb
+- Heat Wave
+- Will-O-Wisp
+
+Ninetales
+Ability: Drought
+Level: 100  
+- Heat Wave
+- Extrasensory
+- Solar Beam
+
+Walking Wake @ Sitrus Berry
+Ability: Protosynthesis
+Level: 100  
+- Hydro Steam
+- Dragon Pulse
+- Flamethrower
+
+=== TRAINER_FLANNERY_3 ===
+Name: FLANNERY
+Class: Leader
+Pic: Leader Flannery
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal 
+
+Torkoal @ White Herb
+Ability: Drought
+Level: 100  
+- Overheat
+- Body Press
+- Solar Beam
 - Sunny Day
-- Explosion
-- Attract
+
+Armarouge @ Focus Sash
+Ability: Flash Fire
+Level: 100  
+- Armor Cannon
+- Expanding Force
+- Psyshock
+- Trick Room
+
+Camerupt @ Cameruptite
+Ability: Solid Rock
+Level: 100  
+- Heat Wave
+- Earth Power
+- Lava Plume
+- Rock Slide
+
+Weezing @ Heat Rock
+Ability: Levitate
+Level: 100  
+- Sludge Bomb
+- Heat Wave
+- Will-O-Wisp
+- Sunny Day
+
+Ninetales @ Life Orb
+Ability: Drought
+Level: 100  
+- Heat Wave
+- Extrasensory
+- Solar Beam
+- Disable
+
+Walking Wake @ Sitrus Berry
+Ability: Protosynthesis
+Level: 100  
+- Hydro Steam
+- Dragon Pulse
+- Flamethrower
+- Sunny Day
+
+=== TRAINER_FLANNERY_3 ===
+Name: FLANNERY
+Class: Leader
+Pic: Leader Flannery
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard 
+
+Torkoal @ White Herb
+Ability: Drought
+Level: 100
+EVs: 124 HP / 0 Atk / 192 Def / 192 SpA / 0 SpD / 0 Spe  
+- Overheat
+- Body Press
+- Solar Beam
+- Sunny Day
+
+Armarouge @ Focus Sash
+Ability: Flash Fire
+Level: 100
+EVs: 252 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe  
+- Armor Cannon
+- Expanding Force
+- Psyshock
+- Trick Room
+
+Camerupt @ Cameruptite
+Ability: Solid Rock
+Level: 100
+EVs: 252 HP / 0 Atk / 0 Def / 128 SpA / 128 SpD / 0 Spe  
+- Heat Wave
+- Earth Power
+- Lava Plume
+- Rock Slide
+
+Weezing @ Heat Rock
+Ability: Levitate
+Level: 100
+EVs: 124 HP / 0 Atk / 128 Def / 128 SpA / 128 SpD / 0 Spe  
+- Sludge Bomb
+- Heat Wave
+- Will-O-Wisp
+- Sunny Day
+
+Ninetales @ Life Orb
+Ability: Drought
+Level: 100
+EVs: 0 HP / 0 Atk / 0 Def / 128 SpA / 128 SpD / 252 Spe  
+- Heat Wave
+- Extrasensory
+- Solar Beam
+- Disable
+
+Walking Wake @ Sitrus Berry
+Ability: Protosynthesis
+Level: 100
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Hydro Steam
+- Dragon Pulse
+- Flamethrower
+- Sunny Day
 
 === TRAINER_FLANNERY_4 ===
 Name: FLANNERY
@@ -17663,34 +19095,171 @@ Gender: Male
 Music: Male
 Double Battle: Yes
 AI: Smart Trainer
+Difficulty: Easy
 
-Chansey
-Level: 42
-- Light Screen
-- Sing
+Farigiraf
+Ability: Armor Tail
+Level: 68  
+- Hyper Voice
+- Twin Beam
 - Skill Swap
-- Focus Punch
 
-Slaking @ Sitrus Berry
-Level: 42
-- Blizzard
-- Shadow Ball
-- Double Edge
-- Fire Blast
+Slaking
+Ability: Truant
+Level: 68  
+- Mega Kick
+- Play Rough
+- Dynamic Punch
 
-Spinda
-Level: 43
-- Teeter Dance
-- Skill Swap
+Drampa @ Drampanite
+Ability: Berserk
+Level: 68  
+- Hyper Voice
+- Dragon Pulse
+- Earth Power
+
+Snorlax @ Leftovers
+Ability: Thick Fat
+Level: 68  
+- Body Slam
+- Curse
+- Rest
+
+Ursaluna @ Flame Orb
+Ability: Guts
+Level: 68  
 - Facade
-- Hypnosis
+- Headlong Rush
+- Drain Punch
 
 Slaking @ Sitrus Berry
-Level: 45
-- Hyper Beam
-- Flamethrower
-- Thunderbolt
-- Shadow Ball
+Ability: Truant
+Level: 68  
+- Facade
+- Knock Off
+- Close Combat
+
+=== TRAINER_NORMAN_2 ===
+Name: NORMAN
+Class: Leader
+Pic: Leader Norman
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal
+
+Farigiraf @ Mental Herb
+Ability: Armor Tail
+Level: 68  
+- Hyper Voice
+- Twin Beam
+- Skill Swap
+- Trick Room
+
+Slaking @ Lum Berry
+Ability: Truant
+Level: 68  
+- Mega Kick
+- Play Rough
+- Dynamic Punch
+- Rock Slide
+
+Drampa @ Drampanite
+Ability: Berserk
+Level: 68  
+- Hyper Voice
+- Dragon Pulse
+- Extrasensory
+- Earth Power
+
+Snorlax @ Leftovers
+Ability: Thick Fat
+Level: 68  
+- Body Slam
+- Curse
+- Sleep Talk
+- Rest
+
+Ursaluna @ Flame Orb
+Ability: Guts
+Level: 68  
+- Facade
+- Headlong Rush
+- Drain Punch
+- Play Rough
+
+Slaking @ Sitrus Berry
+Ability: Truant
+Level: 68  
+- Facade
+- Knock Off
+- Close Combat
+- Play Rough
+
+=== TRAINER_NORMAN_2 ===
+Name: NORMAN
+Class: Leader
+Pic: Leader Norman
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard
+
+Farigiraf @ Mental Herb
+Ability: Armor Tail
+Level: 68
+EVs: 252 HP / 0 Atk / 128 Def / 128 SpA / 0 SpD / 0 Spe  
+- Hyper Voice
+- Twin Beam
+- Skill Swap
+- Trick Room
+
+Slaking @ Lum Berry
+Ability: Truant
+Level: 68
+EVs: 252 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
+- Mega Kick
+- Play Rough
+- Dynamic Punch
+- Rock Slide
+
+Drampa @ Drampanite
+Ability: Berserk
+Level: 68
+EVs: 252 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe  
+- Hyper Voice
+- Dragon Pulse
+- Extrasensory
+- Earth Power
+
+Snorlax @ Leftovers
+Ability: Thick Fat
+Level: 68
+EVs: 0 HP / 128 Atk / 128 Def / 0 SpA / 252 SpD / 0 Spe  
+- Body Slam
+- Curse
+- Sleep Talk
+- Rest
+
+Ursaluna @ Flame Orb
+Ability: Guts
+Level: 68
+EVs: 128 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe  
+- Facade
+- Headlong Rush
+- Drain Punch
+- Play Rough
+
+Slaking @ Sitrus Berry
+Ability: Truant
+Level: 68
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Facade
+- Knock Off
+- Close Combat
+- Play Rough
 
 === TRAINER_NORMAN_3 ===
 Name: NORMAN
@@ -17700,41 +19269,171 @@ Gender: Male
 Music: Male
 Double Battle: Yes
 AI: Smart Trainer
+Difficulty: Easy
 
-Slaking @ Sitrus Berry
-Level: 47
-- Blizzard
-- Shadow Ball
-- Double Edge
-- Fire Blast
-
-Chansey
-Level: 47
-- Light Screen
-- Sing
+Farigiraf
+Ability: Armor Tail
+Level: 100  
+- Hyper Voice
+- Twin Beam
 - Skill Swap
-- Focus Punch
 
-Kangaskhan
-Level: 45
-- Fake Out
-- Dizzy Punch
-- Endure
-- Reversal
+Slaking
+Ability: Truant
+Level: 100  
+- Mega Kick
+- Play Rough
+- Dynamic Punch
 
-Spinda
-Level: 48
-- Teeter Dance
-- Skill Swap
+Drampa @ Drampanite
+Ability: Berserk
+Level: 100  
+- Hyper Voice
+- Dragon Pulse
+- Earth Power
+
+Snorlax @ Leftovers
+Ability: Thick Fat
+Level: 100  
+- Body Slam
+- Curse
+- Rest
+
+Ursaluna @ Flame Orb
+Ability: Guts
+Level: 100  
 - Facade
-- Hypnosis
+- Headlong Rush
+- Drain Punch
 
 Slaking @ Sitrus Berry
-Level: 50
-- Hyper Beam
-- Flamethrower
-- Thunderbolt
-- Shadow Ball
+Ability: Truant
+Level: 100  
+- Facade
+- Knock Off
+- Close Combat
+
+=== TRAINER_NORMAN_3 ===
+Name: NORMAN
+Class: Leader
+Pic: Leader Norman
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal
+
+Farigiraf @ Mental Herb
+Ability: Armor Tail
+Level: 100  
+- Hyper Voice
+- Twin Beam
+- Skill Swap
+- Trick Room
+
+Slaking @ Lum Berry
+Ability: Truant
+Level: 100  
+- Mega Kick
+- Play Rough
+- Dynamic Punch
+- Rock Slide
+
+Drampa @ Drampanite
+Ability: Berserk
+Level: 100  
+- Hyper Voice
+- Dragon Pulse
+- Extrasensory
+- Earth Power
+
+Snorlax @ Leftovers
+Ability: Thick Fat
+Level: 100  
+- Body Slam
+- Curse
+- Sleep Talk
+- Rest
+
+Ursaluna @ Flame Orb
+Ability: Guts
+Level: 100  
+- Facade
+- Headlong Rush
+- Drain Punch
+- Play Rough
+
+Slaking @ Sitrus Berry
+Ability: Truant
+Level: 100  
+- Facade
+- Knock Off
+- Close Combat
+- Play Rough
+
+=== TRAINER_NORMAN_3 ===
+Name: NORMAN
+Class: Leader
+Pic: Leader Norman
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard
+
+Farigiraf @ Mental Herb
+Ability: Armor Tail
+Level: 100
+EVs: 252 HP / 0 Atk / 128 Def / 128 SpA / 0 SpD / 0 Spe  
+- Hyper Voice
+- Twin Beam
+- Skill Swap
+- Trick Room
+
+Slaking @ Lum Berry
+Ability: Truant
+Level: 100
+EVs: 252 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
+- Mega Kick
+- Play Rough
+- Dynamic Punch
+- Rock Slide
+
+Drampa @ Drampanite
+Ability: Berserk
+Level: 100
+EVs: 252 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe  
+- Hyper Voice
+- Dragon Pulse
+- Extrasensory
+- Earth Power
+
+Snorlax @ Leftovers
+Ability: Thick Fat
+Level: 100
+EVs: 0 HP / 128 Atk / 128 Def / 0 SpA / 252 SpD / 0 Spe  
+- Body Slam
+- Curse
+- Sleep Talk
+- Rest
+
+Ursaluna @ Flame Orb
+Ability: Guts
+Level: 100
+EVs: 128 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe  
+- Facade
+- Headlong Rush
+- Drain Punch
+- Play Rough
+
+Slaking @ Sitrus Berry
+Ability: Truant
+Level: 100
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Facade
+- Knock Off
+- Close Combat
+- Play Rough
 
 === TRAINER_NORMAN_4 ===
 Name: NORMAN
@@ -17839,41 +19538,173 @@ Gender: Female
 Music: Female
 Double Battle: Yes
 AI: Smart Trainer
+Difficulty: Easy
 
-Dratini @ Sitrus Berry
-Level: 40
-- Thunder Wave
-- Thunderbolt
-- Protect
-- Ice Beam
+Pelipper @ Focus Sash
+Ability: Drizzle
+Level: 69  
+- Hurricane
+- Weather Ball
+- U-Turn
+- Tailwind
 
-Tropius
-Level: 38
-- Sunny Day
-- Aerial Ace
-- Solar Beam
+Kilowattrel
+Ability: Wind Power
+Level: 69  
+- Hurricane
+- Electro Ball
+- Volt Switch
+
+Swellow @ Flame Orb
+Ability: Guts
+Level: 69  
+- Facade
+- Brave Bird
+- U-Turn
+
+Corviknight
+Ability: Mirror Armor
+Level: 69  
+- Iron Head
+- U-Turn
+- Tailwind
+
+Talonflame
+Ability: Gale Wings
+Level: 69  
+- Brave Bird
+- Flare Blitz
+- U-Turn
+
+Altaria @ Altarianite
+Ability: Cloud Nine
+Level: 69  
+- Double-Edge
+- Air Slash
 - Earthquake
-
-Pelipper
-Level: 41
-- Surf
-- Supersonic
-- Protect
-- Aerial Ace
-
-Skarmory
-Level: 43
-- Whirlwind
-- Spikes
-- Steel Wing
-- Aerial Ace
-
-Altaria @ Chesto Berry
-Level: 45
-- Aerial Ace
-- Rest
 - Dragon Dance
+
+=== TRAINER_WINONA_2 ===
+Name: WINONA
+Class: Leader
+Pic: Leader Winona
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal
+
+Pelipper @ Focus Sash
+Ability: Drizzle
+Level: 69  
+- Hurricane
+- Weather Ball
+- U-Turn
+- Tailwind
+
+Kilowattrel @ Covert Cloak
+Ability: Wind Power
+Level: 69  
+- Hurricane
+- Electro Ball
+- Volt Switch
+- Rain Dance
+
+Swellow @ Flame Orb
+Ability: Guts
+Level: 69  
+- Facade
+- Brave Bird
+- U-Turn
+- Protect
+
+Corviknight @ Leftovers
+Ability: Mirror Armor
+Level: 69  
+- Iron Head
+- U-Turn
+- Tailwind
+- Roost
+
+Talonflame @ Life Orb
+Ability: Gale Wings
+Level: 69  
+- Brave Bird
+- Flare Blitz
+- U-Turn
+- Tailwind
+
+Altaria @ Altarianite
+Ability: Cloud Nine
+Level: 69  
+- Double-Edge
+- Air Slash
 - Earthquake
+- Dragon Dance
+
+=== TRAINER_WINONA_2 ===
+Name: WINONA
+Class: Leader
+Pic: Leader Winona
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard
+
+Pelipper @ Focus Sash
+Ability: Drizzle
+Level: 69
+EVs: 128 HP / 0 Atk / 0 Def / 0 SpA / 252 SpD / 128 Spe  
+- Hurricane
+- Weather Ball
+- U-Turn
+- Tailwind
+
+Kilowattrel @ Covert Cloak
+Ability: Wind Power
+Level: 69
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Hurricane
+- Electro Ball
+- Volt Switch
+- Rain Dance
+
+Swellow @ Flame Orb
+Ability: Guts
+Level: 69
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Facade
+- Brave Bird
+- U-Turn
+- Protect
+
+Corviknight @ Leftovers
+Ability: Mirror Armor
+Level: 69
+EVs: 252 HP / 128 Atk / 0 Def / 0 SpA / 128 SpD / 0 Spe  
+- Iron Head
+- U-Turn
+- Tailwind
+- Roost
+
+Talonflame @ Life Orb
+Ability: Gale Wings
+Level: 69
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Brave Bird
+- Flare Blitz
+- U-Turn
+- Tailwind
+
+Altaria @ Altarianite
+Ability: Cloud Nine
+Level: 69
+EVs: 0 HP / 192 Atk / 0 Def / 252 SpA / 0 SpD / 64 Spe  
+- Double-Edge
+- Air Slash
+- Earthquake
+- Dragon Dance
 
 === TRAINER_WINONA_3 ===
 Name: WINONA
@@ -17883,48 +19714,173 @@ Gender: Female
 Music: Female
 Double Battle: Yes
 AI: Smart Trainer
+Difficulty: Easy
 
-Hoothoot
-Level: 43
-- Hypnosis
-- Psychic
-- Reflect
-- Dream Eater
+Pelipper @ Focus Sash
+Ability: Drizzle
+Level: 100  
+- Hurricane
+- Weather Ball
+- U-Turn
+- Tailwind
 
-Tropius
-Level: 43
-- Sunny Day
-- Aerial Ace
-- Solar Beam
+Kilowattrel
+Ability: Wind Power
+Level: 100  
+- Hurricane
+- Electro Ball
+- Volt Switch
+
+Swellow @ Flame Orb
+Ability: Guts
+Level: 100  
+- Facade
+- Brave Bird
+- U-Turn
+
+Corviknight
+Ability: Mirror Armor
+Level: 100  
+- Iron Head
+- U-Turn
+- Tailwind
+
+Talonflame
+Ability: Gale Wings
+Level: 100  
+- Brave Bird
+- Flare Blitz
+- U-Turn
+
+Altaria @ Altarianite
+Ability: Cloud Nine
+Level: 100  
+- Double-Edge
+- Air Slash
 - Earthquake
-
-Dragonair @ Sitrus Berry
-Level: 45
-- Thunder Wave
-- Thunderbolt
-- Protect
-- Ice Beam
-
-Pelipper
-Level: 46
-- Surf
-- Supersonic
-- Protect
-- Aerial Ace
-
-Skarmory
-Level: 48
-- Whirlwind
-- Spikes
-- Steel Wing
-- Aerial Ace
-
-Altaria @ Chesto Berry
-Level: 50
-- Aerial Ace
-- Rest
 - Dragon Dance
+
+=== TRAINER_WINONA_3 ===
+Name: WINONA
+Class: Leader
+Pic: Leader Winona
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal
+
+Pelipper @ Focus Sash
+Ability: Drizzle
+Level: 100  
+- Hurricane
+- Weather Ball
+- U-Turn
+- Tailwind
+
+Kilowattrel @ Covert Cloak
+Ability: Wind Power
+Level: 100  
+- Hurricane
+- Electro Ball
+- Volt Switch
+- Rain Dance
+
+Swellow @ Flame Orb
+Ability: Guts
+Level: 100  
+- Facade
+- Brave Bird
+- U-Turn
+- Protect
+
+Corviknight @ Leftovers
+Ability: Mirror Armor
+Level: 100  
+- Iron Head
+- U-Turn
+- Tailwind
+- Roost
+
+Talonflame @ Life Orb
+Ability: Gale Wings
+Level: 100  
+- Brave Bird
+- Flare Blitz
+- U-Turn
+- Tailwind
+
+Altaria @ Altarianite
+Ability: Cloud Nine
+Level: 100  
+- Double-Edge
+- Air Slash
 - Earthquake
+- Dragon Dance
+
+=== TRAINER_WINONA_3 ===
+Name: WINONA
+Class: Leader
+Pic: Leader Winona
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard
+
+Pelipper @ Focus Sash
+Ability: Drizzle
+Level: 100
+EVs: 128 HP / 0 Atk / 0 Def / 0 SpA / 252 SpD / 128 Spe  
+- Hurricane
+- Weather Ball
+- U-Turn
+- Tailwind
+
+Kilowattrel @ Covert Cloak
+Ability: Wind Power
+Level: 100
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Hurricane
+- Electro Ball
+- Volt Switch
+- Rain Dance
+
+Swellow @ Flame Orb
+Ability: Guts
+Level: 100
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Facade
+- Brave Bird
+- U-Turn
+- Protect
+
+Corviknight @ Leftovers
+Ability: Mirror Armor
+Level: 100
+EVs: 252 HP / 128 Atk / 0 Def / 0 SpA / 128 SpD / 0 Spe  
+- Iron Head
+- U-Turn
+- Tailwind
+- Roost
+
+Talonflame @ Life Orb
+Ability: Gale Wings
+Level: 100
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Brave Bird
+- Flare Blitz
+- U-Turn
+- Tailwind
+
+Altaria @ Altarianite
+Ability: Cloud Nine
+Level: 100
+EVs: 0 HP / 192 Atk / 0 Def / 252 SpA / 0 SpD / 64 Spe  
+- Double-Edge
+- Air Slash
+- Earthquake
+- Dragon Dance
 
 === TRAINER_WINONA_4 ===
 Name: WINONA
@@ -18028,202 +19984,483 @@ Level: 60
 - Dragon Dance
 - Earthquake
 
-=== TRAINER_TATE_AND_LIZA_2 ===
-Name: TATE&LIZA
+=== TRAINER_TATE_2 ===
+Name: TATE
 Class: Leader
-Pic: Leader Tate And Liza
+Pic: Leader Tate
 Gender: Male
 Music: Female
 Double Battle: Yes
 AI: Smart Trainer
+Difficulty: Easy
 
-Slowpoke
-Level: 48
-- Yawn
+Absol @ Iron Plate
+Ability: Sharpness
+Level: 70  
+- Extreme Speed
+- Psycho Cut
+- Doom Desire
+
+Bronzong @ Leftovers
+Ability: Levitate
+Level: 70  
+- Stored Power
+- Body Press
+- Iron Defense
+
+Volcarona
+Ability: Flame Body
+Level: 70  
+- Fiery Dance
 - Psychic
-- Calm Mind
-- Protect
+- Quiver Dance
 
-Claydol
-Level: 49
-- Earthquake
-- Ancient Power
-- Psychic
-- Light Screen
-
-Xatu @ Chesto Berry
-Level: 49
-- Psychic
-- Rest
-- Confuse Ray
-- Calm Mind
-
-Lunatone @ Chesto Berry
-Level: 50
-- Earthquake
-- Psychic
-- Rest
-- Calm Mind
-
-Solrock @ Sitrus Berry
-Level: 50
-- Sunny Day
-- Solar Beam
-- Psychic
-- Flamethrower
-
-=== TRAINER_TATE_AND_LIZA_3 ===
-Name: TATE&LIZA
+=== TRAINER_LIZA_2 ===
+Name: LIZA
 Class: Leader
-Pic: Leader Tate And Liza
+Pic: Leader Liza
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Easy
+
+Cresselia @ Sitrus Berry
+Ability: Levitate
+Level: 70  
+- Moonblast
+- Icy Wind
+- Calm Mind
+
+Xatu
+Ability: Psych Out
+Level: 70  
+- Future Sight
+- Air Slash
+- Reflect
+
+Chimecho @ Chimechite
+Ability: Levitate
+Level: 70  
+- Flash Cannon
+- Psychic
+- Heal Pulse
+- Revival Blessing
+
+=== TRAINER_TATE_2 ===
+Name: TATE
+Class: Leader
+Pic: Leader Tate
 Gender: Male
 Music: Female
 Double Battle: Yes
 AI: Smart Trainer
+Difficulty: Normal
 
-Drowzee
-Level: 53
-- Hypnosis
-- Dream Eater
-- Headbutt
-- Protect
+Medicham
+Ability: Pure Power
+Level: 70  
+- Fake Out
+- Zen Headbutt
+- Close Combat
+- Feint
 
-Slowpoke
-Level: 53
-- Yawn
-- Psychic
+Absol @ Iron Plate
+Ability: Sharpness
+Level: 70  
+- Extreme Speed
+- Knock Off
+- Psycho Cut
+- Doom Desire
+
+Bronzong
+Ability: Levitate
+Level: 70  
+- Stored Power
+- Body Press
 - Calm Mind
-- Protect
+- Iron Defense
 
-Claydol
-Level: 54
-- Earthquake
-- Explosion
+Volcarona @ Life Orb
+Ability: Flame Body
+Level: 70  
+- Fiery Dance
+- Giga Drain
 - Psychic
+- Quiver Dance
+
+=== TRAINER_LIZA_2 ===
+Name: LIZA
+Class: Leader
+Pic: Leader Liza
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal
+
+Cresselia @ Sitrus Berry
+Ability: Levitate
+Level: 70  
+- Moonblast
+- Icy Wind
+- Calm Mind
+- Moonlight
+
+Xatu @ Focus Sash
+Ability: Psych Out
+Level: 70  
+- Future Sight
+- Air Slash
+- Reflect
 - Light Screen
 
-Xatu @ Chesto Berry
-Level: 54
+Gothitelle
+Ability: Shadow Tag
+Level: 70  
+- Fake Out
 - Psychic
-- Rest
-- Confuse Ray
-- Calm Mind
+- Thunder Wave
+- Protect
 
-Lunatone @ Chesto Berry
-Level: 55
-- Earthquake
+Chimecho @ Chimechite
+Ability: Levitate
+Level: 70  
+- Flash Cannon
 - Psychic
-- Rest
-- Calm Mind
+- Heal Pulse
+- Revival Blessing
 
-Solrock @ Sitrus Berry
-Level: 55
-- Sunny Day
-- Solar Beam
-- Psychic
-- Flamethrower
-
-=== TRAINER_TATE_AND_LIZA_4 ===
-Name: TATE&LIZA
+=== TRAINER_TATE_2 ===
+Name: TATE
 Class: Leader
-Pic: Leader Tate And Liza
+Pic: Leader Tate
 Gender: Male
 Music: Female
 Double Battle: Yes
 AI: Smart Trainer
+Difficulty: Hard
 
-Hypno
-Level: 58
-- Hypnosis
-- Dream Eater
-- Headbutt
-- Protect
+Medicham @ Medichamite
+Ability: Pure Power
+Level: 70
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 128 SpD / 128 Spe  
+- Fake Out
+- Zen Headbutt
+- Close Combat
+- Feint
 
-Claydol
-Level: 59
-- Earthquake
-- Explosion
+Bronzong @ Clear Amulet
+Ability: Levitate
+Level: 70
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe  
+- Stored Power
+- Body Press
+- Calm Mind
+- Iron Defense
+
+Absol @ Iron Plate
+Ability: Sharpness
+Level: 70
+EVs: 0 HP / 192 Atk / 0 Def / 64 SpA / 0 SpD / 252 Spe  
+- Extreme Speed
+- Knock Off
+- Psycho Cut
+- Doom Desire
+
+Volcarona @ Life Orb
+Ability: Flame Body
+Level: 70
+EVs: 252 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe  
+- Fiery Dance
+- Giga Drain
 - Psychic
+- Quiver Dance
+
+=== TRAINER_LIZA_2 ===
+Name: LIZA
+Class: Leader
+Pic: Leader Liza
+Gender: Female
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard
+
+Cresselia @ Sitrus Berry
+Ability: Levitate
+Level: 70
+EVs: 252 HP / 0 Atk / 128 Def / 128 SpA / 0 SpD / 0 Spe  
+- Moonblast
+- Icy Wind
+- Calm Mind
+- Moonlight
+
+Xatu @ Focus Sash
+Ability: Psych Out
+Level: 70
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Future Sight
+- Air Slash
+- Reflect
 - Light Screen
 
-Slowpoke
-Level: 58
-- Yawn
+Gothitelle @ Leftovers
+Ability: Shadow Tag
+Level: 70
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe  
+- Fake Out
 - Psychic
-- Calm Mind
+- Thunder Wave
 - Protect
 
-Xatu @ Chesto Berry
-Level: 59
+Chimecho @ Chimechite
+Ability: Levitate
+Level: 70
+EVs: 252 HP / 0 Atk / 128 Def / 128 SpA / 0 SpD / 0 Spe  
+- Flash Cannon
 - Psychic
-- Rest
-- Confuse Ray
-- Calm Mind
+- Heal Pulse
+- Revival Blessing
 
-Lunatone @ Chesto Berry
-Level: 60
-- Earthquake
-- Psychic
-- Rest
-- Calm Mind
-
-Solrock @ Sitrus Berry
-Level: 60
-- Sunny Day
-- Solar Beam
-- Psychic
-- Flamethrower
-
-=== TRAINER_TATE_AND_LIZA_5 ===
-Name: TATE&LIZA
+=== TRAINER_TATE_3 ===
+Name: TATE
 Class: Leader
-Pic: Leader Tate And Liza
+Pic: Leader Tate
 Gender: Male
 Music: Female
 Double Battle: Yes
 AI: Smart Trainer
+Difficulty: Easy
 
-Hypno
-Level: 63
-- Hypnosis
-- Dream Eater
-- Headbutt
-- Protect
+Absol @ Iron Plate
+Ability: Sharpness
+Level: 100
+- Extreme Speed
+- Psycho Cut
+- Doom Desire
 
-Claydol
-Level: 64
-- Earthquake
-- Explosion
+Bronzong @ Leftovers
+Ability: Levitate
+Level: 100
+- Stored Power
+- Body Press
+- Iron Defense
+
+Volcarona
+Ability: Flame Body
+Level: 100
+- Fiery Dance
 - Psychic
+- Quiver Dance
+
+=== TRAINER_LIZA_3 ===
+Name: LIZA
+Class: Leader
+Pic: Leader Liza
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Easy
+
+Cresselia @ Sitrus Berry
+Ability: Levitate
+Level: 100
+- Moonblast
+- Icy Wind
+- Calm Mind
+
+Xatu
+Ability: Psych Out
+Level: 100
+- Future Sight
+- Air Slash
+- Reflect
+
+Chimecho @ Chimechite
+Ability: Levitate
+Level: 100
+- Flash Cannon
+- Psychic
+- Heal Pulse
+- Revival Blessing
+
+=== TRAINER_TATE_3 ===
+Name: TATE
+Class: Leader
+Pic: Leader Tate
+Gender: Male
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal
+
+Medicham
+Ability: Pure Power
+Level: 100
+- Fake Out
+- Zen Headbutt
+- Close Combat
+- Feint
+
+Absol @ Iron Plate
+Ability: Sharpness
+Level: 100
+- Extreme Speed
+- Knock Off
+- Psycho Cut
+- Doom Desire
+
+Bronzong
+Ability: Levitate
+Level: 100
+- Stored Power
+- Body Press
+- Calm Mind
+- Iron Defense
+
+Volcarona @ Life Orb
+Ability: Flame Body
+Level: 100
+- Fiery Dance
+- Giga Drain
+- Psychic
+- Quiver Dance
+
+=== TRAINER_LIZA_3 ===
+Name: LIZA
+Class: Leader
+Pic: Leader Liza
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal
+
+Cresselia @ Sitrus Berry
+Ability: Levitate
+Level: 100
+- Moonblast
+- Icy Wind
+- Calm Mind
+- Moonlight
+
+Xatu @ Focus Sash
+Ability: Psych Out
+Level: 100
+- Future Sight
+- Air Slash
+- Reflect
 - Light Screen
 
-Slowking
-Level: 63
-- Yawn
+Gothitelle
+Ability: Shadow Tag
+Level: 100
+- Fake Out
 - Psychic
-- Calm Mind
+- Thunder Wave
 - Protect
 
-Xatu @ Chesto Berry
-Level: 64
+Chimecho @ Chimechite
+Ability: Levitate
+Level: 100
+- Flash Cannon
 - Psychic
-- Rest
-- Confuse Ray
-- Calm Mind
+- Heal Pulse
+- Revival Blessing
 
-Lunatone @ Chesto Berry
-Level: 65
-- Earthquake
-- Psychic
-- Rest
-- Calm Mind
+=== TRAINER_TATE_3 ===
+Name: TATE
+Class: Leader
+Pic: Leader Tate
+Gender: Male
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard
 
-Solrock @ Sitrus Berry
-Level: 65
-- Sunny Day
-- Solar Beam
+Medicham @ Medichamite
+Ability: Pure Power
+Level: 100
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 128 SpD / 128 Spe  
+- Fake Out
+- Zen Headbutt
+- Close Combat
+- Feint
+
+Bronzong @ Clear Amulet
+Ability: Levitate
+Level: 100
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe  
+- Stored Power
+- Body Press
+- Calm Mind
+- Iron Defense
+
+Absol @ Iron Plate
+Ability: Sharpness
+Level: 100
+EVs: 0 HP / 192 Atk / 0 Def / 64 SpA / 0 SpD / 252 Spe  
+- Extreme Speed
+- Knock Off
+- Psycho Cut
+- Doom Desire
+
+Volcarona @ Life Orb
+Ability: Flame Body
+Level: 100
+EVs: 252 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe  
+- Fiery Dance
+- Giga Drain
 - Psychic
-- Flamethrower
+- Quiver Dance
+
+=== TRAINER_LIZA_3 ===
+Name: LIZA
+Class: Leader
+Pic: Leader Liza
+Gender: Female
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard
+
+Cresselia @ Sitrus Berry
+Ability: Levitate
+Level: 100
+EVs: 252 HP / 0 Atk / 128 Def / 128 SpA / 0 SpD / 0 Spe  
+- Moonblast
+- Icy Wind
+- Calm Mind
+- Moonlight
+
+Xatu @ Focus Sash
+Ability: Psych Out
+Level: 100
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Future Sight
+- Air Slash
+- Reflect
+- Light Screen
+
+Gothitelle @ Leftovers
+Ability: Shadow Tag
+Level: 100
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe  
+- Fake Out
+- Psychic
+- Thunder Wave
+- Protect
+
+Chimecho @ Chimechite
+Ability: Levitate
+Level: 100
+EVs: 252 HP / 0 Atk / 128 Def / 128 SpA / 0 SpD / 0 Spe  
+- Flash Cannon
+- Psychic
+- Heal Pulse
+- Revival Blessing
 
 === TRAINER_JUAN_2 ===
 Name: JUAN
@@ -18233,43 +20470,52 @@ Gender: Male
 Music: Male
 Double Battle: Yes
 AI: Smart Trainer
+Difficulty: Easy
 
-Poliwag
-Level: 46
-- Hypnosis
-- Rain Dance
-- Protect
-- Hydro Pump
+Crawdaunt @ Focus Sash
+Ability: Adaptability
+Level: 72  
+- Aqua Jet
+- Crabhammer
+- Knock Off
+- Swords Dance
 
 Whiscash
-Level: 46
-- Rain Dance
-- Water Pulse
-- Double Team
-- Fissure
+Ability: Oblivious
+Level: 72  
+- Muddy Water
+- Earth Power
+- Dragon Dance
 
-Walrein
-Level: 48
-- Water Pulse
+Walrein @ Sitrus Berry
+Ability: Thick Fat
+Level: 72  
+- Brine
+- Glaciate
 - Body Slam
-- Protect
+
+Ludicolo
+Ability: Rain Dish
+Level: 72  
+- Fake Out
+- Energy Ball
+- Hydro Pump
+
+Milotic @ Leftovers
+Ability: Competitive
+Level: 72  
+- Scald
+- Alluring Voice
+- Recover
+
+Kingdra
+Ability: Swift Swim
+Level: 72  
+- Snipe Shot
+- Dragon Pulse
 - Ice Beam
 
-Crawdaunt @ Chesto Berry
-Level: 48
-- Rest
-- Crabhammer
-- Taunt
-- Double Team
-
-Kingdra @ Chesto Berry
-Level: 51
-- Water Pulse
-- Double Team
-- Ice Beam
-- Rest
-
-=== TRAINER_JUAN_3 ===
+=== TRAINER_JUAN_2 ===
 Name: JUAN
 Class: Leader
 Pic: Leader Juan
@@ -18277,41 +20523,31 @@ Gender: Male
 Music: Male
 Double Battle: Yes
 AI: Smart Trainer
+Difficulty: Normal
 
-Poliwhirl
-Level: 50
-- Hypnosis
-- Rain Dance
-- Protect
-- Hydro Pump
-
-Whiscash
-Level: 51
-- Rain Dance
-- Water Pulse
-- Double Team
-- Fissure
-
-Walrein
-Level: 53
-- Water Pulse
-- Body Slam
-- Protect
+Kingdra
+Ability: Swift Swim
+Level: 72  
+- Snipe Shot
+- Dragon Pulse
 - Ice Beam
 
-Crawdaunt @ Chesto Berry
-Level: 53
-- Rest
-- Guillotine
-- Taunt
-- Double Team
+=== TRAINER_JUAN_2 ===
+Name: JUAN
+Class: Leader
+Pic: Leader Juan
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard
 
-Kingdra @ Chesto Berry
-Level: 56
-- Water Pulse
-- Double Team
+Kingdra
+Ability: Swift Swim
+Level: 72  
+- Snipe Shot
+- Dragon Pulse
 - Ice Beam
-- Rest
 
 === TRAINER_JUAN_4 ===
 Name: JUAN
@@ -18359,57 +20595,6 @@ Level: 58
 
 Kingdra @ Chesto Berry
 Level: 61
-- Water Pulse
-- Double Team
-- Ice Beam
-- Rest
-
-=== TRAINER_JUAN_5 ===
-Name: JUAN
-Class: Leader
-Pic: Leader Juan
-Gender: Male
-Music: Male
-Double Battle: Yes
-AI: Smart Trainer
-
-Lapras
-Level: 61
-- Hydro Pump
-- Perish Song
-- Ice Beam
-- Confuse Ray
-
-Whiscash
-Level: 63
-- Rain Dance
-- Water Pulse
-- Double Team
-- Fissure
-
-Politoed
-Level: 61
-- Hypnosis
-- Rain Dance
-- Hydro Pump
-- Perish Song
-
-Walrein
-Level: 63
-- Water Pulse
-- Body Slam
-- Protect
-- Sheer Cold
-
-Crawdaunt @ Chesto Berry
-Level: 63
-- Rest
-- Guillotine
-- Taunt
-- Double Team
-
-Kingdra @ Chesto Berry
-Level: 66
 - Water Pulse
 - Double Team
 - Ice Beam
@@ -18468,7 +20653,7 @@ Level: 32
 - Bulldoze
 - Bug Buzz
 
-=== TRAINER_STEVEN ===
+=== TRAINER_STEVEN_CHAMPION_2 ===
 Name: STEVEN
 Class: Rival
 Pic: Steven
@@ -18480,48 +20665,333 @@ Difficulty: Easy
 
 Skarmory @ Rocky Helmet
 Ability: Sturdy
-Level: 77  
-- Steel Wing
+Level: 80  
+- Iron Head
 - Drill Peck
 - Spikes
-- Roost
+- Sandstorm
 
-Regieleki
+Tyranitar @ Chople Berry
+Ability: Sand Stream
+Level: 80  
+- Rock Slide
+- Pursuit
+- Dragon Dance
+
+Regieleki @ Light Clay
 Ability: Transistor
-Level: 76  
+Level: 80  
 - Thunder Cage
-- Thunderbolt
+- Electroweb
+- Light Screen
+
+Regidrago @ Choice Scarf
+Ability: Dragon's Maw
+Level: 80  
+- Dragon Energy
+- Earth Power
+
+Aggron @ Weakness Policy
+Ability: Sturdy
+Level: 80  
+- Iron Tail
+- Head Smash
+- Body Press
+
+Metagross @ Metagrossite
+Ability: Full-Metal Body
+Level: 80  
+- Meteor Mash
+- Psychic Fangs
+- Hammer Arm
+
+=== TRAINER_STEVEN_CHAMPION_2 ===
+Name: STEVEN
+Class: Rival
+Pic: Steven
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal
+
+Skarmory @ Rocky Helmet
+Ability: Sturdy
+Level: 80  
+- Iron Head
+- Drill Peck
+- Spikes
+- Sandstorm
+
+Tyranitar @ Chople Berry
+Ability: Sand Stream
+Level: 80  
+- Rock Slide
+- Pursuit
+- Earthquake
+- Dragon Dance
+
+Regieleki @ Light Clay
+Ability: Transistor
+Level: 80  
+- Thunder Cage
+- Electroweb
 - Light Screen
 - Reflect
 
-Jirachi
-Ability: Serene Grace
-Level: 75  
-- Iron Head
-- Future Sight
-- Life Dew
-- Substitute
-
-Deoxys - Attack
-Ability: Pressure
-Level: 77  
-- Psycho Boost
-- Knock Off
-- Superpower
-
-Regidrago
+Regidrago @ Choice Scarf
 Ability: Dragon's Maw
-Level: 76  
+Level: 80  
 - Dragon Energy
-- Breaking Swipe
 - Earth Power
 
-Metagross @ Sitrus Berry
+Aggron @ Weakness Policy
+Ability: Sturdy
+Level: 80  
+- Iron Tail
+- Head Smash
+- Body Press
+- Rock Slide
+
+Metagross @ Metagrossite
 Ability: Full-Metal Body
-Level: 78  
+Level: 80  
 - Meteor Mash
-- Zen Headbutt
+- Psychic Fangs
 - Hammer Arm
+- Earthquake
+
+=== TRAINER_STEVEN_CHAMPION_2 ===
+Name: STEVEN
+Class: Rival
+Pic: Steven
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard
+
+Skarmory @ Rocky Helmet
+Ability: Sturdy
+Level: 80
+EVs: 252 HP / 0 Atk / 0 Def / 0 SpA / 252 SpD / 0 Spe  
+- Iron Head
+- Drill Peck
+- Spikes
+- Sandstorm
+
+Tyranitar @ Chople Berry
+Ability: Sand Stream
+Level: 80
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Rock Slide
+- Pursuit
+- Earthquake
+- Dragon Dance
+
+Regieleki @ Light Clay
+Ability: Transistor
+Level: 80
+EVs: 252 HP / 0 Atk / 128 Def / 128 SpA / 0 SpD / 0 Spe  
+- Thunder Cage
+- Electroweb
+- Light Screen
+- Reflect
+
+Regidrago @ Choice Scarf
+Ability: Dragon's Maw
+Level: 80
+EVs: 0 HP / 128 Atk / 0 Def / 128 SpA / 0 SpD / 252 Spe  
+- Dragon Energy
+- Earth Power
+
+Aggron @ Weakness Policy
+Ability: Sturdy
+Level: 80
+EVs: 252 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
+- Iron Tail
+- Head Smash
+- Body Press
+- Rock Slide
+
+Metagross @ Metagrossite
+Ability: Full-Metal Body
+Level: 80
+EVs: 128 HP / 252 Atk / 128 Def / 0 SpA / 0 SpD / 0 Spe  
+- Meteor Mash
+- Psychic Fangs
+- Hammer Arm
+- Earthquake
+
+=== TRAINER_STEVEN_CHAMPION_3 ===
+Name: STEVEN
+Class: Rival
+Pic: Steven
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Easy
+
+Skarmory @ Rocky Helmet
+Ability: Sturdy
+Level: 100  
+- Iron Head
+- Drill Peck
+- Spikes
+- Sandstorm
+
+Tyranitar @ Chople Berry
+Ability: Sand Stream
+Level: 100  
+- Rock Slide
+- Pursuit
+- Dragon Dance
+
+Regieleki @ Light Clay
+Ability: Transistor
+Level: 100  
+- Thunder Cage
+- Electroweb
+- Light Screen
+
+Regidrago @ Choice Scarf
+Ability: Dragon's Maw
+Level: 100  
+- Dragon Energy
+- Earth Power
+
+Aggron @ Weakness Policy
+Ability: Sturdy
+Level: 100  
+- Iron Tail
+- Head Smash
+- Body Press
+
+Metagross @ Metagrossite
+Ability: Full-Metal Body
+Level: 100  
+- Meteor Mash
+- Psychic Fangs
+- Hammer Arm
+
+=== TRAINER_STEVEN_CHAMPION_3 ===
+Name: STEVEN
+Class: Rival
+Pic: Steven
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal
+
+Skarmory @ Rocky Helmet
+Ability: Sturdy
+Level: 100  
+- Iron Head
+- Drill Peck
+- Spikes
+- Sandstorm
+
+Tyranitar @ Chople Berry
+Ability: Sand Stream
+Level: 100  
+- Rock Slide
+- Pursuit
+- Earthquake
+- Dragon Dance
+
+Regieleki @ Light Clay
+Ability: Transistor
+Level: 100  
+- Thunder Cage
+- Electroweb
+- Light Screen
+- Reflect
+
+Regidrago @ Choice Scarf
+Ability: Dragon's Maw
+Level: 100  
+- Dragon Energy
+- Earth Power
+
+Aggron @ Weakness Policy
+Ability: Sturdy
+Level: 100  
+- Iron Tail
+- Head Smash
+- Body Press
+- Rock Slide
+
+Metagross @ Metagrossite
+Ability: Full-Metal Body
+Level: 100  
+- Meteor Mash
+- Psychic Fangs
+- Hammer Arm
+- Earthquake
+
+=== TRAINER_STEVEN_CHAMPION_3 ===
+Name: STEVEN
+Class: Rival
+Pic: Steven
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard
+
+Skarmory @ Rocky Helmet
+Ability: Sturdy
+Level: 100
+EVs: 252 HP / 0 Atk / 0 Def / 0 SpA / 252 SpD / 0 Spe  
+- Iron Head
+- Drill Peck
+- Spikes
+- Sandstorm
+
+Tyranitar @ Chople Berry
+Ability: Sand Stream
+Level: 100
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Rock Slide
+- Pursuit
+- Earthquake
+- Dragon Dance
+
+Regieleki @ Light Clay
+Ability: Transistor
+Level: 100
+EVs: 252 HP / 0 Atk / 128 Def / 128 SpA / 0 SpD / 0 Spe  
+- Thunder Cage
+- Electroweb
+- Light Screen
+- Reflect
+
+Regidrago @ Choice Scarf
+Ability: Dragon's Maw
+Level: 100
+EVs: 0 HP / 128 Atk / 0 Def / 128 SpA / 0 SpD / 252 Spe  
+- Dragon Energy
+- Earth Power
+
+Aggron @ Weakness Policy
+Ability: Sturdy
+Level: 100
+EVs: 252 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
+- Iron Tail
+- Head Smash
+- Body Press
+- Rock Slide
+
+Metagross @ Metagrossite
+Ability: Full-Metal Body
+Level: 100
+EVs: 128 HP / 252 Atk / 128 Def / 0 SpA / 0 SpD / 0 Spe  
+- Meteor Mash
+- Psychic Fangs
+- Hammer Arm
+- Earthquake
 
 === TRAINER_ANABEL ===
 Name: ANABEL
@@ -19441,7 +21911,6 @@ Pic: Leader Roxanne
 Gender: Female
 Music: Female
 Double Battle: Yes
-Mugshot: Pink
 AI: Smart Trainer
 Difficulty: Easy
 
@@ -19869,7 +22338,7 @@ Pic: Leader Wattson
 Gender: Male
 Music: Male
 Double Battle: Yes
-Mugshot: Blue
+Mugshot: Yellow
 AI: Smart Trainer
 Difficulty: Easy
 
@@ -20000,7 +22469,6 @@ Pic: Leader Flannery
 Gender: Female
 Music: Female
 Double Battle: Yes
-Mugshot: Purple
 AI: Smart Trainer
 Difficulty: Easy
 
@@ -20050,7 +22518,6 @@ Pic: Leader Norman
 Gender: Male
 Music: Male
 Double Battle: Yes
-Mugshot: Yellow
 AI: Smart Trainer
 Difficulty: Easy
 
@@ -20099,37 +22566,34 @@ Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
 
-Clamperl @ Deep-Sea Scale
+Clamperl
 Ability: Dazzling
-Level: 33
+Level: 33  
 - Clamp
 - Iron Defense
 
 Pelipper
 Ability: Drizzle
-Level: 31
+Level: 31  
 - Air Slash
 - Water Pulse
-- U-Turn
 
-Skarmory @ Focus Sash
+Skarmory
 Ability: Weak Armor
-Level: 31
+Level: 31  
 - Steel Wing
-- Aerial Ace
 - Slash
-- Swords Dance
 
-Armaldo
+Anorith
 Ability: Swift Swim
-Level: 31
+Level: 31  
 - X-Scissor
 - Rock Slide
 - Liquidation
 
 Seaking
 Ability: Swift Swim
-Level: 33
+Level: 33  
 - Waterfall
 - Smart Strike
 
@@ -20146,7 +22610,7 @@ Difficulty: Easy
 Grumpig
 Ability: Magic Bounce
 Level: 32
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Power Gem
 - Bounce
@@ -20186,7 +22650,7 @@ Difficulty: Easy
 Grumpig
 Ability: Magic Bounce
 Level: 32
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Power Gem
 - Bounce
@@ -20226,7 +22690,7 @@ Difficulty: Easy
 Grumpig
 Ability: Magic Bounce
 Level: 32
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Power Gem
 - Bounce
@@ -20265,7 +22729,7 @@ Difficulty: Easy
 Grumpig
 Ability: Magic Bounce
 Level: 32
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Power Gem
 - Bounce
@@ -20305,7 +22769,7 @@ Difficulty: Easy
 Grumpig
 Ability: Magic Bounce
 Level: 32
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Power Gem
 - Bounce
@@ -20345,7 +22809,7 @@ Difficulty: Easy
 Grumpig
 Ability: Magic Bounce
 Level: 32
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Power Gem
 - Bounce
@@ -20378,7 +22842,6 @@ Pic: Leader Winona
 Gender: Female
 Music: Female
 Double Battle: Yes
-Mugshot: Blue
 AI: Smart Trainer
 Difficulty: Easy
 
@@ -20440,7 +22903,7 @@ Difficulty: Easy
 Grumpig
 Ability: Magic Bounce
 Level: 36
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
@@ -20488,7 +22951,7 @@ Difficulty: Easy
 Grumpig
 Ability: Magic Bounce
 Level: 36
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
@@ -20537,7 +23000,7 @@ Difficulty: Easy
 Grumpig
 Ability: Magic Bounce
 Level: 36
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
@@ -20586,7 +23049,7 @@ Difficulty: Easy
 Grumpig
 Ability: Magic Bounce
 Level: 36
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
@@ -20634,7 +23097,7 @@ Difficulty: Easy
 Grumpig
 Ability: Magic Bounce
 Level: 36
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
@@ -20683,7 +23146,7 @@ Difficulty: Easy
 Grumpig
 Ability: Magic Bounce
 Level: 36
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
@@ -20894,62 +23357,67 @@ Level: 41
 - Close Combat
 - Shell Smash
 
-=== TRAINER_TATE_AND_LIZA_1 ===
-Name: TATE&LIZA
+=== TRAINER_TATE_1 ===
+Name: TATE
 Class: Leader
-Pic: Leader Tate And Liza
+Pic: Leader Tate
 Gender: Male
 Music: Female
 Double Battle: Yes
-Mugshot: Pink
 AI: Smart Trainer
 Difficulty: Easy
 
+Absol
+Ability: Sharpness
+Level: 43  
+- Extreme Speed
+- Psycho Cut
+- Doom Desire
+
+Claydol
+Ability: Levitate
+Level: 43  
+- Extrasensory
+- Earthquake
+- Rapid Spin
+
 Solrock @ Life Orb
 Ability: Levitate
-Level: 45
+Level: 45  
 - Rock Slide
 - Zen Headbutt
-- Flare Blitz
-- Rock Polish
+- Hypnosis
+
+=== TRAINER_LIZA_1 ===
+Name: LIZA
+Class: Leader
+Pic: Leader Liza
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Easy
+
+Lunatone @ Power Herb
+Ability: Levitate
+Level: 45  
+- Psychic
+- Meteor Beam
+- Moonlight
 
 Xatu
 Ability: Psych Out
-Level: 43
+Level: 43  
 - Future Sight
 - Air Slash
 - Reflect
 
-Claydol
+Chimecho
 Ability: Levitate
-Level: 43
-- Extrasensory
-- Earthquake
-- Shadow Ball
-- Rapid Spin
-
-Absol @ Iron Plate
-Ability: Justified
-Level: 43
-- Night Slash
-- Psycho Cut
-- Doom Desire
-
-Medicham
-Ability: Pure Power
-Level: 43
-- Fake Out
-- Zen Headbutt
-- Aura Sphere
-- Meditate
-
-Lunatone @ Sitrus Berry
-Ability: Levitate
-Level: 45
+Level: 43  
 - Psychic
-- Moonblast
-- Light Screen
-- Moonlight
+- Heal Pulse
+- Revival Blessing
 
 === TRAINER_COURTNEY_MOSSDEEP ===
 Name: COURTNEY
@@ -20959,6 +23427,7 @@ Gender: Female
 Music: Magma
 Double Battle: Yes
 AI: Smart Trainer
+Multi Party: Half
 Difficulty: Easy
 
 Cacturne
@@ -20991,6 +23460,7 @@ Gender: Male
 Music: Magma
 Double Battle: Yes
 AI: Smart Trainer
+Multi Party: Half
 Difficulty: Easy
 
 Weezing
@@ -21125,54 +23595,30 @@ Pic: Leader Juan
 Gender: Male
 Music: Male
 Double Battle: Yes
-Mugshot: Purple
 AI: Smart Trainer
 Difficulty: Easy
 
-Crawdaunt
-Ability: Adaptability
-Level: 49
-- Aqua Jet
-- Razor Shell
-- Swords Dance
+Kingdra @ Lum Berry
+Ability: Swift Swim
+Level: 50  
+- Snipe Shot
+- Dragon Pulse
+- Rest
 
 Whiscash
 Ability: Oblivious
-Level: 48
+Level: 48  
 - Muddy Water
 - Earth Power
 - Zen Headbutt
 - Dragon Dance
 
-Walrein
-Ability: Thick Fat
-Level: 48
-- Brine
-- Icy Wind
-- Body Slam
-
-Ludicolo
-Ability: Rain Dish
-Level: 48
-- Fake Out
-- Energy Ball
-- Hydro Pump
-- Rain Dance
-
-Milotic
-Ability: Competitive
-Level: 50
-- Scald
-- Alluring Voice
-- Recover
-
-Kingdra @ Chesto Berry
-Ability: Swift Swim
-Level: 50
-- Snipe Shot
-- Dragon Pulse
-- Rest
-- Rain Dance
+Crawdaunt
+Ability: Adaptability
+Level: 49  
+- Crabhammer
+- Knock Off
+- Swords Dance
 
 === TRAINER_WALLY_VR_1 ===
 Name: WALLY
@@ -21184,51 +23630,46 @@ Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
 
-Gardevoir
-Ability: Telepathy
-Level: 49
-- Moonblast
-- Psychic
-- Calm Mind
+Gallade @ Choice Scarf
+Ability: Sharpness
+Level: 50  
+- Sacred Sword
+- Psycho Cut
 
-Roselia @ Eviolite
+Roselia
 Ability: Poison Point
-Level: 49
+Level: 49  
 - Giga Drain
 - Venoshock
 - Toxic Spikes
-- Spikes
 
 Delcatty @ Silk Scarf
 Ability: Normalize
-Level: 49
+Level: 49  
 - Fake Out
 - Iron Tail
 - Charm
-- Sing
 
 Altaria
 Ability: Cloud Nine
-Level: 49
+Level: 49  
 - Acrobatics
-- Dragon Rush
 - Dazzling Gleam
 - Dragon Dance
 
 Magneton
 Ability: Sturdy
-Level: 49
+Level: 49  
 - Thunderbolt
 - Flash Cannon
-- Tri Attack
 - Metal Sound
 
-Gallade @ Galladite
-Ability: Inner Focus
-Level: 50
-- Sacred Sword
-- Psycho Cut
-- Swords Dance
+Gardevoir
+Ability: Telepathy
+Level: 50  
+- Dazzling Gleam
+- Psychic
+- Calm Mind
 
 === TRAINER_SIDNEY ===
 Name: SIDNEY
@@ -21488,7 +23929,6 @@ Pic: Leader Roxanne
 Gender: Female
 Music: Female
 Double Battle: Yes
-Mugshot: Pink
 AI: Smart Trainer
 Difficulty: Normal
 
@@ -21782,7 +24222,7 @@ Level: 18
 Spoink
 Ability: Gluttony
 Level: 18
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Bounce
 
@@ -21828,7 +24268,7 @@ Level: 18
 Spoink
 Ability: Gluttony
 Level: 18
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Bounce
 
@@ -21874,7 +24314,7 @@ Level: 18
 Spoink
 Ability: Gluttony
 Level: 18
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Bounce
 
@@ -21920,7 +24360,7 @@ Level: 18
 Spoink
 Ability: Gluttony
 Level: 18
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Bounce
 
@@ -21966,7 +24406,7 @@ Level: 18
 Spoink
 Ability: Gluttony
 Level: 18
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Bounce
 
@@ -22012,7 +24452,7 @@ Level: 18
 Spoink
 Ability: Gluttony
 Level: 18
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Bounce
 
@@ -22045,8 +24485,8 @@ Pic: Wally
 Gender: Male
 Music: Male
 Double Battle: Yes
-Difficulty: Normal
 AI: Smart Trainer
+Difficulty: Normal
 
 Ralts @ Wise Glasses
 Ability: Synchronize
@@ -22097,7 +24537,7 @@ Pic: Leader Wattson
 Gender: Male
 Music: Male
 Double Battle: Yes
-Mugshot: Blue
+Mugshot: Yellow
 AI: Smart Trainer
 Difficulty: Normal
 
@@ -22254,7 +24694,6 @@ Pic: Leader Flannery
 Gender: Female
 Music: Female
 Double Battle: Yes
-Mugshot: Purple
 AI: Smart Trainer
 Difficulty: Normal
 
@@ -22316,7 +24755,6 @@ Pic: Leader Norman
 Gender: Male
 Music: Male
 Double Battle: Yes
-Mugshot: Yellow
 AI: Smart Trainer
 Difficulty: Normal
 
@@ -22375,51 +24813,38 @@ Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
 
-Clamperl @ Eviolite
+Clamperl @ Deep-Sea Scale
 Ability: Dazzling
-Level: 33
-EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 128 SpD / 0 Spe  
+Level: 33  
 - Clamp
-- Substitute
 - Iron Defense
 
 Pelipper
 Ability: Drizzle
-Level: 33
-EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe  
+Level: 31  
 - Air Slash
-- Scald
+- Water Pulse
 - U-Turn
 
 Skarmory @ Focus Sash
 Ability: Weak Armor
-Level: 33
-EVs: 128 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
-- Iron Head
+Level: 31  
+- Steel Wing
 - Aerial Ace
 - Slash
 - Swords Dance
 
 Armaldo
 Ability: Swift Swim
-Level: 33
-EVs: 0 HP / 128 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
+Level: 31  
 - X-Scissor
 - Rock Slide
 - Liquidation
 
-Lanturn @ Choice Scarf
-Ability: Dazzling
-Level: 33
-EVs: 128 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
-- Scald
-- Volt Switch
-
 Seaking
 Ability: Swift Swim
-Level: 33
-EVs: 0 HP / 128 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
-- Waterfall
+Level: 33  
+- Wave Crash
 - Smart Strike
 - Megahorn
 
@@ -22444,7 +24869,7 @@ Level: 31
 Grumpig
 Ability: Magic Bounce
 Level: 32
-- Heart Stamp
+- Arrhythmia
 - Psyshock
 - Power Gem
 - Bounce
@@ -22509,7 +24934,7 @@ Level: 31
 Grumpig
 Ability: Magic Bounce
 Level: 32
-- Heart Stamp
+- Arrhythmia
 - Psyshock
 - Power Gem
 - Bounce
@@ -22534,7 +24959,7 @@ Difficulty: Normal
 Grumpig
 Ability: Magic Bounce
 Level: 32
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Power Gem
 - Bounce
@@ -22581,7 +25006,7 @@ Level: 31
 Grumpig
 Ability: Magic Bounce
 Level: 32
-- Heart Stamp
+- Arrhythmia
 - Psyshock
 - Power Gem
 - Bounce
@@ -22646,7 +25071,7 @@ Level: 31
 Grumpig
 Ability: Magic Bounce
 Level: 32
-- Heart Stamp
+- Arrhythmia
 - Psyshock
 - Power Gem
 - Bounce
@@ -22679,7 +25104,7 @@ Level: 31
 Grumpig
 Ability: Magic Bounce
 Level: 32
-- Heart Stamp
+- Arrhythmia
 - Psyshock
 - Power Gem
 - Bounce
@@ -22713,7 +25138,6 @@ Pic: Leader Winona
 Gender: Female
 Music: Female
 Double Battle: Yes
-Mugshot: Blue
 AI: Smart Trainer
 Difficulty: Normal
 
@@ -22775,7 +25199,7 @@ Difficulty: Normal
 Grumpig
 Ability: Magic Bounce
 Level: 36
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
@@ -22832,7 +25256,7 @@ Difficulty: Normal
 Grumpig
 Ability: Magic Bounce
 Level: 36
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
@@ -22890,7 +25314,7 @@ Difficulty: Normal
 Grumpig
 Ability: Magic Bounce
 Level: 36
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
@@ -22948,7 +25372,7 @@ Difficulty: Normal
 Grumpig
 Ability: Magic Bounce
 Level: 36
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
@@ -23005,7 +25429,7 @@ Difficulty: Normal
 Grumpig
 Ability: Magic Bounce
 Level: 36
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
@@ -23063,7 +25487,7 @@ Difficulty: Normal
 Grumpig
 Ability: Magic Bounce
 Level: 36
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
@@ -23120,7 +25544,7 @@ Difficulty: Normal
 
 Mightyena @ Magnet
 Ability: Intimidate
-Level: 35
+Level: 35  
 - Snarl
 - Crunch
 - Play Rough
@@ -23128,15 +25552,23 @@ Level: 35
 
 Machoke @ Toxic Orb
 Ability: Guts
-Level: 35
+Level: 35  
 - Brick Break
 - Dual Chop
 - Knock Off
 - Bulk Up
 
+Golbat
+Ability: Inner Focus
+Level: 36  
+- Poison Fang
+- Dual Wingbeat
+- Crunch
+- Leech Life
+
 Huntail
 Ability: Defiant
-Level: 37
+Level: 37  
 - Aqua Tail
 - Reversal
 - Ice Fang
@@ -23307,64 +25739,73 @@ Level: 41
 - Close Combat
 - Shell Smash
 
-=== TRAINER_TATE_AND_LIZA_1 ===
-Name: TATE&LIZA
+=== TRAINER_TATE_1 ===
+Name: TATE
 Class: Leader
-Pic: Leader Tate And Liza
+Pic: Leader Tate
 Gender: Male
 Music: Female
 Double Battle: Yes
-Mugshot: Pink
 AI: Smart Trainer
 Difficulty: Normal
 
-Solrock @ Life Orb
-Ability: Levitate
-Level: 45
-- Rock Slide
-- Zen Headbutt
-- Flare Blitz
-- Hypnosis
-
-Xatu
-Ability: Psych Out
-Level: 43
-- Future Sight
-- Air Slash
-- Reflect
-- Light Screen
+Absol @ Iron Plate
+Ability: Sharpness
+Level: 43  
+- Extreme Speed
+- Knock Off
+- Psycho Cut
+- Doom Desire
 
 Claydol
 Ability: Levitate
-Level: 43
+Level: 43  
 - Extrasensory
 - Earthquake
 - Shadow Ball
 - Rapid Spin
 
-Absol @ Iron Plate
-Ability: Sharpness
-Level: 43
-- Extreme Speed
-- Night Slash
-- Psycho Cut
-- Doom Desire
-
-Medicham
-Ability: Telepathy
-Level: 43
-- Fake Out
+Solrock @ Life Orb
+Ability: Levitate
+Level: 45  
+- Rock Slide
 - Zen Headbutt
-- Aura Sphere
-- Meditate
+- Flare Blitz
+- Hypnosis
+
+=== TRAINER_LIZA_1 ===
+Name: TATE
+Class: Leader
+Pic: Leader Liza
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Normal
 
 Lunatone @ Power Herb
 Ability: Levitate
-Level: 45
+Level: 45  
 - Psychic
 - Meteor Beam
 - Moonblast
 - Moonlight
+
+Xatu
+Ability: Psych Out
+Level: 43  
+- Future Sight
+- Air Slash
+- Reflect
+- Light Screen
+
+Chimecho
+Ability: Levitate
+Level: 43  
+- Flash Cannon
+- Psychic
+- Heal Pulse
+- Revival Blessing
 
 === TRAINER_COURTNEY_MOSSDEEP ===
 Name: COURTNEY
@@ -23374,6 +25815,7 @@ Gender: Female
 Music: Magma
 Double Battle: Yes
 AI: Smart Trainer
+Multi Party: Half
 Difficulty: Normal
 
 Cacturne @ Smooth Rock
@@ -23408,6 +25850,7 @@ Gender: Male
 Music: Magma
 Double Battle: Yes
 AI: Smart Trainer
+Multi Party: Half
 Difficulty: Normal
 
 Weezing @ Safety Goggles
@@ -23552,55 +25995,40 @@ Pic: Leader Juan
 Gender: Male
 Music: Male
 Double Battle: Yes
-Mugshot: Purple
 AI: Smart Trainer
 Difficulty: Normal
 
-Crawdaunt
-Ability: Adaptability
-Level: 49
-- Aqua Jet
-- Crabhammer
-- Swords Dance
+Kingdra @ Lum Berry
+Ability: Swift Swim
+Level: 50  
+- Snipe Shot
+- Dragon Pulse
+- Ice Beam
+- Rest
 
 Whiscash @ Rindo Berry
 Ability: Oblivious
-Level: 48
+Level: 50  
 - Muddy Water
 - Earth Power
 - Zen Headbutt
 - Dragon Dance
 
-Walrein
+Walrein @ Sitrus Berry
 Ability: Thick Fat
-Level: 48
-- Brine
+Level: 50  
+- Surf
 - Glaciate
-- Body Slam
-
-Ludicolo
-Ability: Rain Dish
-Level: 48
-- Fake Out
-- Energy Ball
-- Hydro Pump
+- Brine
 - Rain Dance
 
-Milotic @ Leftovers
-Ability: Competitive
-Level: 50
-- Scald
-- Alluring Voice
-- Coil
-- Recover
-
-Kingdra @ Chesto Berry
-Ability: Swift Swim
-Level: 50
-- Snipe Shot
-- Dragon Pulse
-- Ice Beam
-- Rest
+Crawdaunt @ Focus Sash
+Ability: Adaptability
+Level: 50  
+- Aqua Jet
+- Crabhammer
+- Knock Off
+- Swords Dance
 
 === TRAINER_WALLY_VR_1 ===
 Name: WALLY
@@ -23612,25 +26040,24 @@ Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
 
-Gardevoir
+Gallade @ Choice Scarf
 Ability: Sharpness
-Level: 49
-- Moonblast
-- Psychic
-- Shadow Ball
-- Calm Mind
+Level: 50  
+- Sacred Sword
+- Psycho Cut
+- Night Slash
 
 Roselia @ Eviolite
 Ability: Poison Point
-Level: 49
+Level: 49  
 - Giga Drain
 - Venoshock
+- Mortal Spin
 - Toxic Spikes
-- Spikes
 
 Delcatty @ Silk Scarf
 Ability: Normalize
-Level: 49
+Level: 49  
 - Fake Out
 - Iron Tail
 - Charm
@@ -23638,27 +26065,26 @@ Level: 49
 
 Altaria
 Ability: Cloud Nine
-Level: 49
+Level: 49  
 - Acrobatics
-- Dragon Rush
+- Dragon Edge
 - Dazzling Gleam
 - Dragon Dance
 
-Magneton @ Leppa Berry
+Magneton
 Ability: Sturdy
-Level: 49
+Level: 49  
 - Thunderbolt
 - Flash Cannon
-- Zap Cannon
 - Tri Attack
+- Metal Sound
 
-Gallade @ Galladite
-Ability: Justified
-Level: 50
-- Shadow Sneak
-- Sacred Sword
-- Psycho Cut
-- Swords Dance
+Gardevoir @ Gardevoirite
+Ability: Telepathy
+Level: 50  
+- Hyper Voice
+- Psychic
+- Calm Mind
 
 === TRAINER_SIDNEY ===
 Name: SIDNEY
@@ -23848,7 +26274,7 @@ Flygon @ Choice Scarf
 Ability: Levitate
 Level: 59
 - Earthquake
-- Dragon Rush
+- Dragon Edge
 - U-Turn
 
 Gyarados
@@ -23949,62 +26375,6 @@ Level: 63
 - Psychic Fangs
 - Hammer Arm
 
-=== TRAINER_STEVEN ===
-Name: STEVEN
-Class: Rival
-Pic: Steven
-Gender: Male
-Music: Male
-Double Battle: Yes
-AI: Smart Trainer
-Difficulty: Normal
-
-Skarmory @ Rocky Helmet
-Ability: Sturdy
-Level: 99  
-- Iron Head
-- Drill Peck
-- Spikes
-- Roost
-
-Regieleki @ Light Clay
-Ability: Transistor
-Level: 98  
-- Thunder Cage
-- Light Screen
-- Reflect
-
-Jirachi @ Leftovers
-Ability: Serene Grace
-Level: 97  
-- Iron Head
-- Future Sight
-- Life Dew
-- Substitute
-
-Deoxys - Attack @ White Herb
-Ability: Pressure
-Level: 99  
-- Psycho Boost
-- Knock Off
-- Superpower
-- Shadow Ball
-
-Regidrago @ Sitrus Berry
-Ability: Dragon's Maw
-Level: 98  
-- Dragon Energy
-- Breaking Swipe
-- Earth Power
-
-Metagross @ Life Orb
-Ability: Full-Metal Body
-Level: 100  
-- Meteor Mash
-- Psychic Fangs
-- Hammer Arm
-- Earthquake
-
 /* START MASTER MODE BOSSES */
 
 === TRAINER_ROXANNE_1 ===
@@ -24014,7 +26384,6 @@ Pic: Leader Roxanne
 Gender: Female
 Music: Female
 Double Battle: Yes
-Mugshot: Pink
 AI: Smart Trainer
 Difficulty: Hard
 
@@ -24390,7 +26759,7 @@ Spoink
 Ability: Magic Bounce
 Level: 18
 EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Bounce
 
@@ -24443,7 +26812,7 @@ Spoink
 Ability: Magic Bounce
 Level: 20
 EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Bounce
 
@@ -24496,7 +26865,7 @@ Spoink
 Ability: Magic Bounce
 Level: 18
 EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Bounce
 
@@ -24548,7 +26917,7 @@ Spoink
 Ability: Magic Bounce
 Level: 18
 EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Bounce
 
@@ -24601,7 +26970,7 @@ Spoink
 Ability: Magic Bounce
 Level: 20
 EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Bounce
 
@@ -24654,7 +27023,7 @@ Spoink
 Ability: Magic Bounce
 Level: 18
 EVs: 64 HP / 0 Atk / 0 Def / 64 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Psybeam
 - Bounce
 
@@ -24690,8 +27059,8 @@ Pic: Wally
 Gender: Male
 Music: Male
 Double Battle: Yes
-Difficulty: Hard
 AI: Smart Trainer
+Difficulty: Hard
 
 Ralts @ Wise Glasses
 Ability: Synchronize
@@ -24749,7 +27118,7 @@ Pic: Leader Wattson
 Gender: Male
 Music: Male
 Double Battle: Yes
-Mugshot: Blue
+Mugshot: Yellow
 AI: Smart Trainer
 Difficulty: Hard
 
@@ -24940,7 +27309,6 @@ Pic: Leader Flannery
 Gender: Female
 Music: Female
 Double Battle: Yes
-Mugshot: Purple
 AI: Smart Trainer
 Difficulty: Hard
 
@@ -25003,7 +27371,6 @@ Pic: Leader Norman
 Gender: Male
 Music: Male
 Double Battle: Yes
-Mugshot: Yellow
 AI: Smart Trainer
 Difficulty: Hard
 
@@ -25071,43 +27438,55 @@ Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
 
-Clamperl @ Deep-Sea Scale
+Clamperl @ Eviolite
 Ability: Dazzling
 Level: 33
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 128 SpD / 0 Spe  
 - Clamp
+- Substitute
 - Iron Defense
 
-Pelipper
+Pelipper @ Wacan Berry
 Ability: Drizzle
-Level: 31
+Level: 33
 EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe  
 - Air Slash
-- Water Pulse
+- Scald
 - U-Turn
+- Rain Dance
 
 Skarmory @ Focus Sash
 Ability: Weak Armor
-Level: 31
+Level: 33
 EVs: 128 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
-- Steel Wing
+- Iron Head
 - Aerial Ace
+- Slash
+- Swords Dance
 
 Armaldo
 Ability: Swift Swim
-Level: 31
+Level: 33
 EVs: 0 HP / 128 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
 - X-Scissor
 - Rock Slide
 - Liquidation
 
-Seaking
+Lanturn @ Choice Scarf
+Ability: Dazzling
+Level: 33
+EVs: 128 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
+- Scald
+- Volt Switch
+
+Seaking @ Metal Coat
 Ability: Swift Swim
 Level: 33
-EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe  
+EVs: 0 HP / 128 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
+- Wave Crash
 - Waterfall
-- Aqua Tail
 - Smart Strike
+- Megahorn
 
 === TRAINER_BRENDAN_ROUTE_119_MUDKIP ===
 Name: BRENDAN
@@ -25150,7 +27529,7 @@ Grumpig
 Ability: Magic Bounce
 Level: 33
 EVs: 64 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Psyshock
 - Power Gem
 - Bounce
@@ -25214,7 +27593,7 @@ Grumpig
 Ability: Magic Bounce
 Level: 33
 EVs: 64 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Psyshock
 - Power Gem
 - Bounce
@@ -25278,7 +27657,7 @@ Grumpig
 Ability: Magic Bounce
 Level: 33
 EVs: 64 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Psyshock
 - Power Gem
 - Bounce
@@ -25342,7 +27721,7 @@ Grumpig
 Ability: Magic Bounce
 Level: 33
 EVs: 64 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Psyshock
 - Power Gem
 - Bounce
@@ -25406,7 +27785,7 @@ Grumpig
 Ability: Magic Bounce
 Level: 33
 EVs: 64 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Psyshock
 - Power Gem
 - Bounce
@@ -25470,7 +27849,7 @@ Grumpig
 Ability: Magic Bounce
 Level: 33
 EVs: 64 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Psyshock
 - Power Gem
 - Bounce
@@ -25500,30 +27879,30 @@ Pic: Leader Winona
 Gender: Female
 Music: Female
 Double Battle: Yes
-Mugshot: Blue
 AI: Smart Trainer
 Difficulty: Hard
 
 Swellow @ Flame Orb
 Ability: Guts
-Level: 32
+Level: 34
 EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 192 Spe  
 - Facade
 - Aerial Ace
 - U-Turn
 - Protect
 
-Pelipper @ Wacan Berry
+Pelipper @ Focus Sash
 Ability: Rain Dish
-Level: 32
+Level: 34
 EVs: 128 HP / 0 Atk / 0 Def / 0 SpA / 252 SpD / 0 Spe  
 - Air Slash
 - Hydro Pump
+- Icy Wind
 - Tailwind
 
 Flygon @ Sharp Beak
 Ability: Levitate
-Level: 33
+Level: 34
 EVs: 128 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
 - Earthquake
 - Dragon Pulse
@@ -25532,7 +27911,7 @@ EVs: 128 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Skarmory
 Ability: Sturdy
-Level: 33
+Level: 34
 EVs: 192 HP / 192 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe  
 - Steel Wing
 - Brave Bird
@@ -25541,7 +27920,7 @@ EVs: 192 HP / 192 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe
 
 Tropius @ Sitrus Berry
 Ability: Protosynthesis
-Level: 33
+Level: 34
 EVs: 0 HP / 64 Atk / 192 Def / 128 SpA / 0 SpD / 64 Spe  
 - Aerial Ace
 - Leaf Storm
@@ -25569,16 +27948,16 @@ Difficulty: Hard
 
 Grumpig @ Sitrus Berry
 Ability: Magic Bounce
-Level: 37
+Level: 36
 EVs: 128 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
 
 Mawile @ Mawilite
 Ability: Intimidate
-Level: 37
+Level: 36
 EVs: 0 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 128 Spe  
 - Iron Head
 - Play Rough
@@ -25587,7 +27966,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 128 Spe
 
 Raichu @ Focus Sash
 Ability: Static
-Level: 37
+Level: 36
 EVs: 0 HP / 192 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe  
 - Fake Out
 - Volt Switch
@@ -25596,7 +27975,7 @@ EVs: 0 HP / 192 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe
 
 Magcargo @ Assault Vest
 Ability: Pyroclastic Flow
-Level: 37
+Level: 36
 EVs: 192 HP / 0 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe  
 - Magma Storm
 - Power Gem
@@ -25605,7 +27984,7 @@ EVs: 192 HP / 0 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe
 
 Wailord @ Chesto Berry
 Ability: Water Veil
-Level: 37
+Level: 36
 EVs: 64 HP / 0 Atk / 128 Def / 0 SpA / 64 SpD / 0 Spe  
 - Hydro Pump
 - Dive
@@ -25614,7 +27993,7 @@ EVs: 64 HP / 0 Atk / 128 Def / 0 SpA / 64 SpD / 0 Spe
 
 Sceptile @ Sceptilite
 Ability: Unburden
-Level: 37
+Level: 36
 EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 192 Spe  
 - Leaf Blade
 - Dual Chop
@@ -25633,16 +28012,16 @@ Difficulty: Hard
 
 Grumpig @ Sitrus Berry
 Ability: Magic Bounce
-Level: 37
+Level: 36
 EVs: 128 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
 
 Raichu @ Focus Sash
 Ability: Static
-Level: 37
+Level: 36
 EVs: 0 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 128 Spe  
 - Fake Out
 - Volt Switch
@@ -25651,7 +28030,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 128 Spe
 
 Mawile @ Mawilite
 Ability: Intimidate
-Level: 37
+Level: 36
 EVs: 0 HP / 192 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe  
 - Iron Head
 - Play Rough
@@ -25660,7 +28039,7 @@ EVs: 0 HP / 192 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe
 
 Wailord @ Chesto Berry
 Ability: Water Veil
-Level: 37
+Level: 36
 EVs: 64 HP / 0 Atk / 128 Def / 0 SpA / 0 SpD / 0 Spe  
 - Hydro Pump
 - Dive
@@ -25669,7 +28048,7 @@ EVs: 64 HP / 0 Atk / 128 Def / 0 SpA / 0 SpD / 0 Spe
 
 Breloom @ Toxic Orb
 Ability: Poison Heal
-Level: 37
+Level: 36
 EVs: 128 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe  
 - Force Palm
 - Giga Drain
@@ -25678,7 +28057,7 @@ EVs: 128 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe
 
 Blaziken @ Blazikenite
 Ability: Speed Boost
-Level: 37
+Level: 36
 EVs: 64 HP / 128 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe  
 - Temper Flare
 - Double Kick
@@ -25697,16 +28076,16 @@ Difficulty: Hard
 
 Grumpig @ Sitrus Berry
 Ability: Magic Bounce
-Level: 37
+Level: 36
 EVs: 128 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
 
 Raichu @ Focus Sash
 Ability: Static
-Level: 37
+Level: 36
 EVs: 0 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 128 Spe  
 - Fake Out
 - Volt Switch
@@ -25715,7 +28094,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 128 Spe
 
 Mawile @ Mawilite
 Ability: Intimidate
-Level: 37
+Level: 36
 EVs: 0 HP / 192 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe  
 - Iron Head
 - Play Rough
@@ -25724,7 +28103,7 @@ EVs: 0 HP / 192 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe
 
 Breloom @ Toxic Orb
 Ability: Poison Heal
-Level: 37
+Level: 36
 EVs: 128 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe  
 - Force Palm
 - Giga Drain
@@ -25733,7 +28112,7 @@ EVs: 128 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 
 Magcargo @ Assault Vest
 Ability: Pyroclastic Flow
-Level: 37
+Level: 36
 EVs: 0 HP / 0 Atk / 64 Def / 0 SpA / 128 SpD / 0 Spe  
 - Magma Storm
 - Power Gem
@@ -25742,7 +28121,7 @@ EVs: 0 HP / 0 Atk / 64 Def / 0 SpA / 128 SpD / 0 Spe
 
 Swampert @ Swampertite
 Ability: Gooey
-Level: 37
+Level: 36
 EVs: 192 HP / 0 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe  
 - Water Pulse
 - Mud Shot
@@ -25761,16 +28140,16 @@ Difficulty: Hard
 
 Grumpig @ Sitrus Berry
 Ability: Magic Bounce
-Level: 37
+Level: 36
 EVs: 128 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
 
 Mawile @ Mawilite
 Ability: Intimidate
-Level: 37
+Level: 36
 EVs: 0 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 128 Spe  
 - Iron Head
 - Play Rough
@@ -25779,7 +28158,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 128 Spe
 
 Raichu @ Focus Sash
 Ability: Static
-Level: 37
+Level: 36
 EVs: 0 HP / 192 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe  
 - Fake Out
 - Volt Switch
@@ -25788,7 +28167,7 @@ EVs: 0 HP / 192 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe
 
 Magcargo @ Assault Vest
 Ability: Pyroclastic Flow
-Level: 37
+Level: 36
 EVs: 192 HP / 0 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe  
 - Magma Storm
 - Power Gem
@@ -25797,7 +28176,7 @@ EVs: 192 HP / 0 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe
 
 Wailord @ Chesto Berry
 Ability: Water Veil
-Level: 37
+Level: 36
 EVs: 64 HP / 0 Atk / 128 Def / 0 SpA / 64 SpD / 0 Spe  
 - Hydro Pump
 - Dive
@@ -25806,7 +28185,7 @@ EVs: 64 HP / 0 Atk / 128 Def / 0 SpA / 64 SpD / 0 Spe
 
 Sceptile @ Sceptilite
 Ability: Unburden
-Level: 37
+Level: 36
 EVs: 0 HP / 64 Atk / 0 Def / 0 SpA / 0 SpD / 192 Spe  
 - Leaf Blade
 - Dual Chop
@@ -25825,16 +28204,16 @@ Difficulty: Hard
 
 Grumpig @ Sitrus Berry
 Ability: Magic Bounce
-Level: 37
+Level: 36
 EVs: 128 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
 
 Raichu @ Focus Sash
 Ability: Static
-Level: 37
+Level: 36
 EVs: 0 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 128 Spe  
 - Fake Out
 - Volt Switch
@@ -25843,7 +28222,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 128 Spe
 
 Mawile @ Mawilite
 Ability: Intimidate
-Level: 37
+Level: 36
 EVs: 0 HP / 192 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe  
 - Iron Head
 - Play Rough
@@ -25852,7 +28231,7 @@ EVs: 0 HP / 192 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe
 
 Wailord @ Chesto Berry
 Ability: Water Veil
-Level: 37
+Level: 36
 EVs: 64 HP / 0 Atk / 128 Def / 0 SpA / 0 SpD / 0 Spe  
 - Hydro Pump
 - Dive
@@ -25861,7 +28240,7 @@ EVs: 64 HP / 0 Atk / 128 Def / 0 SpA / 0 SpD / 0 Spe
 
 Breloom @ Toxic Orb
 Ability: Poison Heal
-Level: 37
+Level: 36
 EVs: 128 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe  
 - Force Palm
 - Giga Drain
@@ -25870,7 +28249,7 @@ EVs: 128 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe
 
 Blaziken @ Blazikenite
 Ability: Speed Boost
-Level: 37
+Level: 36
 EVs: 64 HP / 128 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe  
 - Temper Flare
 - Double Kick
@@ -25889,16 +28268,16 @@ Difficulty: Hard
 
 Grumpig @ Sitrus Berry
 Ability: Magic Bounce
-Level: 37
+Level: 36
 EVs: 128 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 0 Spe  
-- Heart Stamp
+- Arrhythmia
 - Extrasensory
 - Shadow Ball
 - Bounce
 
 Raichu @ Focus Sash
 Ability: Static
-Level: 37
+Level: 36
 EVs: 0 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 128 Spe  
 - Fake Out
 - Volt Switch
@@ -25907,7 +28286,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 128 Spe
 
 Mawile @ Mawilite
 Ability: Intimidate
-Level: 37
+Level: 36
 EVs: 0 HP / 192 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe  
 - Iron Head
 - Play Rough
@@ -25916,7 +28295,7 @@ EVs: 0 HP / 192 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe
 
 Breloom @ Toxic Orb
 Ability: Poison Heal
-Level: 37
+Level: 36
 EVs: 128 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe  
 - Force Palm
 - Giga Drain
@@ -25925,7 +28304,7 @@ EVs: 128 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 
 Magcargo @ Assault Vest
 Ability: Pyroclastic Flow
-Level: 37
+Level: 36
 EVs: 0 HP / 0 Atk / 64 Def / 0 SpA / 128 SpD / 0 Spe  
 - Magma Storm
 - Power Gem
@@ -25934,7 +28313,7 @@ EVs: 0 HP / 0 Atk / 64 Def / 0 SpA / 128 SpD / 0 Spe
 
 Swampert @ Swampertite
 Ability: Gooey
-Level: 37
+Level: 36
 EVs: 192 HP / 0 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe  
 - Water Pulse
 - Mud Shot
@@ -25953,7 +28332,7 @@ Difficulty: Hard
 
 Mightyena @ Magnet
 Ability: Intimidate
-Level: 35
+Level: 37
 EVs: 0 HP / 128 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe  
 - Snarl
 - Crunch
@@ -25962,12 +28341,25 @@ EVs: 0 HP / 128 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 
 Machamp @ Toxic Orb
 Ability: Guts
-Level: 35
+Level: 37
 EVs: 64 HP / 64 Atk / 0 Def / 0 SpA / 64 SpD / 0 Spe  
 - Brick Break
 - Dual Chop
 - Knock Off
 - Bulk Up
+
+Crobat @ Sitrus Berry
+Ability: Inner Focus
+Level: 37  
+- Poison Fang
+- Dual Wingbeat
+- Crunch
+- Leech Life
+
+Crawdaunt @ Choice Band
+Ability: Adaptability
+Level: 37  
+- Aqua Jet
 
 Huntail @ White Herb
 Ability: Defiant
@@ -26040,7 +28432,7 @@ EVs: 64 HP / 128 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Solar Blade
 - Dual Wingbeat
 - Razor Leaf
-- Dragon Rush
+- Dragon Edge
 
 === TRAINER_MAXIE_MAGMA_HIDEOUT ===
 Name: MAXIE
@@ -26166,34 +28558,33 @@ EVs: 0 HP / 128 Atk / 0 Def / 0 SpA / 0 SpD / 64 Spe
 - Ice Fang
 - Shell Smash
 
-=== TRAINER_TATE_AND_LIZA_1 ===
-Name: TATE&LIZA
+=== TRAINER_TATE_1 ===
+Name: TATE
 Class: Leader
-Pic: Leader Tate And Liza
+Pic: Leader Tate
 Gender: Male
 Music: Female
 Double Battle: Yes
-Mugshot: Pink
 AI: Smart Trainer
 Difficulty: Hard
 
-Solrock @ Life Orb
-Ability: Levitate
+Medicham @ Medichamite
+Ability: Pure Power
 Level: 45
-EVs: 128 HP / 128 Atk / 128 Def / 0 SpA / 0 SpD / 64 Spe  
-- Rock Slide
+EVs: 0 HP / 192 Atk / 0 Def / 0 SpA / 64 SpD / 192 Spe  
+- Fake Out
 - Zen Headbutt
-- Flare Blitz
-- Hypnosis
+- Close Combat
+- Feint
 
-Xatu @ Mirror Herb
-Ability: Psych Out
+Absol @ Iron Plate
+Ability: Sharpness
 Level: 45
-EVs: 0 HP / 0 Atk / 0 Def / 128 SpA / 252 SpD / 64 Spe  
-- Future Sight
-- Air Slash
-- Reflect
-- Light Screen
+EVs: 0 HP / 192 Atk / 0 Def / 64 SpA / 0 SpD / 192 Spe  
+- Extreme Speed
+- Knock Off
+- Psycho Cut
+- Doom Desire
 
 Claydol @ Clear Amulet
 Ability: Levitate
@@ -26204,23 +28595,24 @@ EVs: 128 HP / 64 Atk / 64 Def / 64 SpA / 64 SpD / 64 Spe
 - Shadow Ball
 - Rapid Spin
 
-Absol @ Iron Plate
-Ability: Sharpness
+Solrock @ Life Orb
+Ability: Levitate
 Level: 45
-EVs: 0 HP / 192 Atk / 0 Def / 64 SpA / 0 SpD / 128 Spe  
-- Extreme Speed
-- Night Slash
-- Psycho Cut
-- Doom Desire
-
-Medicham @ Medichamite
-Ability: Telepathy
-Level: 45
-EVs: 0 HP / 64 Atk / 0 Def / 252 SpA / 0 SpD / 128 Spe  
-- Fake Out
+EVs: 128 HP / 128 Atk / 128 Def / 0 SpA / 0 SpD / 64 Spe  
+- Rock Slide
 - Zen Headbutt
-- Aura Sphere
-- Meditate
+- Flare Blitz
+- Hypnosis
+
+=== TRAINER_LIZA_1 ===
+Name: LIZA
+Class: Leader
+Pic: Leader Liza
+Gender: Female
+Music: Female
+Double Battle: Yes
+AI: Smart Trainer
+Difficulty: Hard
 
 Lunatone @ Power Herb
 Ability: Levitate
@@ -26231,14 +28623,42 @@ EVs: 128 HP / 0 Atk / 128 Def / 128 SpA / 0 SpD / 64 Spe
 - Moonblast
 - Moonlight
 
+Xatu @ Light Clay
+Ability: Psych Out
+Level: 45
+EVs: 0 HP / 0 Atk / 0 Def / 128 SpA / 252 SpD / 64 Spe  
+- Future Sight
+- Air Slash
+- Reflect
+- Light Screen
+
+Wobbuffet @ Leftovers
+Ability: Shadow Tag
+Level: 45
+EVs: 252 HP / 0 Atk / 192 Def / 0 SpA / 0 SpD / 0 Spe  
+- Encore
+- Tickle
+- Counter
+- Amnesia
+
+Chimecho @ Chimechite
+Ability: Levitate
+Level: 45
+EVs: 252 HP / 0 Atk / 128 Def / 64 SpA / 0 SpD / 0 Spe  
+- Flash Cannon
+- Psychic
+- Heal Pulse
+- Revival Blessing
+
 === TRAINER_COURTNEY_MOSSDEEP ===
 Name: COURTNEY
 Class: Magma Admin F
-Pic: Magma Admin
+Pic: Magma Admin F
 Gender: Female
 Music: Magma
 Double Battle: Yes
 AI: Smart Trainer
+Multi Party: Half
 Difficulty: Hard
 
 Cacturne @ Smooth Rock
@@ -26276,6 +28696,7 @@ Gender: Male
 Music: Magma
 Double Battle: Yes
 AI: Smart Trainer
+Multi Party: Half
 Difficulty: Hard
 
 Weezing @ Safety Goggles
@@ -26438,22 +28859,21 @@ Pic: Leader Juan
 Gender: Male
 Music: Male
 Double Battle: Yes
-Mugshot: Purple
 AI: Smart Trainer
 Difficulty: Hard
 
-Crawdaunt @ Focus Sash
-Ability: Adaptability
-Level: 49
-EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
-- Aqua Jet
-- Crabhammer
-- Knock Off
-- Swords Dance
+Kingdra @ Lum Berry
+Ability: Swift Swim
+Level: 50
+EVs: 0 HP / 0 Atk / 128 Def / 252 SpA / 0 SpD / 128 Spe  
+- Snipe Shot
+- Dragon Pulse
+- Ice Beam
+- Rest
 
 Whiscash @ Rindo Berry
 Ability: Oblivious
-Level: 48
+Level: 50
 EVs: 128 HP / 128 Atk / 0 Def / 128 SpA / 0 SpD / 128 Spe  
 - Muddy Water
 - Earth Power
@@ -26462,39 +28882,21 @@ EVs: 128 HP / 128 Atk / 0 Def / 128 SpA / 0 SpD / 128 Spe
 
 Walrein @ Sitrus Berry
 Ability: Thick Fat
-Level: 48
+Level: 50
 EVs: 0 HP / 0 Atk / 252 Def / 252 SpA / 0 SpD / 0 Spe  
-- Brine
+- Surf
 - Glaciate
-- Body Slam
+- Brine
 - Rain Dance
 
-Ludicolo @ Damp Rock
-Ability: Rain Dish
-Level: 48
-EVs: 192 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 192 Spe  
-- Fake Out
-- Energy Ball
-- Hydro Pump
-- Rain Dance
-
-Milotic @ Leftovers
-Ability: Competitive
+Crawdaunt @ Focus Sash
+Ability: Adaptability
 Level: 50
-EVs: 252 HP / 0 Atk / 0 Def / 128 SpA / 128 SpD / 0 Spe  
-- Scald
-- Alluring Voice
-- Rain Dance
-- Recover
-
-Kingdra @ Chesto Berry
-Ability: Swift Swim
-Level: 50
-EVs: 0 HP / 0 Atk / 128 Def / 252 SpA / 0 SpD / 128 Spe  
-- Snipe Shot
-- Dragon Pulse
-- Ice Beam
-- Rest
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Aqua Jet
+- Crabhammer
+- Knock Off
+- Swords Dance
 
 === TRAINER_WALLY_VR_1 ===
 Name: WALLY
@@ -26506,18 +28908,18 @@ Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
 
-Gardevoir
+Gallade @ Choice Scarf
 Ability: Sharpness
-Level: 49
-EVs: 128 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 252 Spe  
-- Moonblast
-- Psychic
-- Shadow Ball
-- Calm Mind
+Level: 50
+EVs: 128 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe  
+- Sacred Sword
+- Psycho Cut
+- Night Slash
+- Leaf Blade
 
-Roselia @ Eviolite
+Roserade @ Eviolite
 Ability: Poison Point
-Level: 49
+Level: 50
 EVs: 252 HP / 0 Atk / 252 Def / 0 SpA / 0 SpD / 0 Spe  
 - Giga Drain
 - Venoshock
@@ -26526,39 +28928,38 @@ EVs: 252 HP / 0 Atk / 252 Def / 0 SpA / 0 SpD / 0 Spe
 
 Delcatty @ Silk Scarf
 Ability: Normalize
-Level: 49
+Level: 50
 EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
 - Fake Out
 - Iron Tail
 - Charm
 - Sing
 
-Altaria
+Altaria @ Focus Sash
 Ability: Cloud Nine
-Level: 49
+Level: 50
 EVs: 128 HP / 128 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
 - Acrobatics
-- Dragon Rush
+- Dragon Edge
 - Dazzling Gleam
 - Dragon Dance
 
-Magneton @ Leppa Berry
+Magnezone @ Salac Berry
 Ability: Sturdy
-Level: 49
+Level: 50
 EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe  
 - Thunderbolt
 - Flash Cannon
-- Zap Cannon
 - Tri Attack
 
-Gallade @ Galladite
-Ability: Justified
+Gardevoir @ Gardevoirite
+Ability: Telepathy
 Level: 50
-EVs: 128 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe  
-- Shadow Sneak
-- Sacred Sword
-- Psycho Cut
-- Swords Dance
+EVs: 128 HP / 0 Atk / 0 Def / 128 SpA / 0 SpD / 252 Spe  
+- Hyper Voice
+- Psychic
+- Shadow Ball
+- Calm Mind
 
 === TRAINER_HOPE ===
 Name: OSCAR
@@ -26567,8 +28968,8 @@ Pic: Running Triathlete M
 Gender: Male
 Music: Male
 Double Battle: Yes
-Difficulty: Hard
 AI: Smart Trainer
+Difficulty: Hard
 
 Pelipper
 Ability: Drizzle
@@ -26775,6 +29176,7 @@ Level: 57
 EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
 - Extreme Speed
 - Ceaseless Edge
+- Close Combat
 - Play Rough
 
 Cacturne @ Focus Sash
@@ -26857,6 +29259,7 @@ EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Energy Ball
 - Moonblast
 - Pollen Puff
+- Quiver Dance
 
 Banette @ Banettite
 Ability: Cursed Body
@@ -26957,7 +29360,7 @@ Ability: Levitate
 Level: 60
 EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
 - Earthquake
-- Dragon Rush
+- Dragon Edge
 - U-Turn
 
 Gyarados
@@ -27070,65 +29473,1414 @@ EVs: 128 HP / 252 Atk / 128 Def / 0 SpA / 0 SpD / 0 Spe
 - Hammer Arm
 - Ice Punch
 
-=== TRAINER_STEVEN ===
-Name: STEVEN
-Class: Rival
-Pic: Steven
+=== TRAINER_SIDNEY_2 ===
+Name: SIDNEY
+Class: Elite Four
+Pic: Elite Four Sidney
 Gender: Male
-Music: Male
+Music: Elite Four
 Double Battle: Yes
+Mugshot: Purple
+AI: Smart Trainer
+Difficulty: Easy
+
+Incineroar @ Sitrus Berry
+Ability: Intimidate
+Level: 75  
+- Fake Out
+- Throat Chop
+- Flare Blitz
+
+Absol @ Absolite Z
+Ability: Sharpness
+Level: 75  
+- Extreme Speed
+- Ceaseless Edge
+- Shadow Claw
+
+Cacturne
+Ability: Hardy Thorns
+Level: 75  
+- Needle Arm
+- Sucker Punch
+- Spiky Shield
+
+Zoroark - Hisui
+Ability: Disguise
+Level: 75  
+- Hyper Voice
+- Bitter Malice
+- Flamethrower
+
+Crobat @ Life Orb
+Ability: Inner Focus
+Level: 75  
+- Cross Poison
+- Brave Bird
+- U-Turn
+
+Kingambit
+Ability: Supreme Overlord
+Level: 75  
+- Sucker Punch
+- Kowtow Cleave
+- Iron Head
+
+=== TRAINER_SIDNEY_2 ===
+Name: SIDNEY
+Class: Elite Four
+Pic: Elite Four Sidney
+Gender: Male
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Purple
+AI: Smart Trainer
+Difficulty: Normal
+
+Incineroar @ Sitrus Berry
+Ability: Intimidate
+Level: 75  
+- Fake Out
+- Throat Chop
+- Flare Blitz
+- Parting Shot
+
+Absol @ Absolite Z
+Ability: Sharpness
+Level: 75  
+- Extreme Speed
+- Ceaseless Edge
+- Shadow Claw
+- Play Rough
+
+Cacturne @ Focus Sash
+Ability: Hardy Thorns
+Level: 75  
+- Needle Arm
+- Sucker Punch
+- Leech Seed
+- Spiky Shield
+
+Zoroark - Hisui @ Expert Belt
+Ability: Disguise
+Level: 75  
+- Hyper Voice
+- Bitter Malice
+- Flamethrower
+- Nasty Plot
+
+Crobat @ Life Orb
+Ability: Inner Focus
+Level: 75  
+- Cross Poison
+- Brave Bird
+- Heat Wave
+- U-Turn
+
+Kingambit @ Black Glasses
+Ability: Supreme Overlord
+Level: 75  
+- Sucker Punch
+- Kowtow Cleave
+- Iron Head
+- Low Kick
+
+=== TRAINER_SIDNEY_2 ===
+Name: SIDNEY
+Class: Elite Four
+Pic: Elite Four Sidney
+Gender: Male
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Purple
 AI: Smart Trainer
 Difficulty: Hard
 
-Skarmory @ Rocky Helmet
-Ability: Sturdy
-Level: 100
-EVs: 252 HP / 0 Atk / 0 Def / 0 SpA / 252 SpD / 0 Spe  
-- Iron Head
-- Drill Peck
-- Spikes
-- Roost
+Incineroar @ Sitrus Berry
+Ability: Intimidate
+Level: 75
+EVs: 252 HP / 128 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe  
+- Fake Out
+- Throat Chop
+- Flare Blitz
+- Parting Shot
 
-Regieleki @ Light Clay
-Ability: Transistor
-Level: 100
-EVs: 252 HP / 0 Atk / 128 Def / 128 SpA / 0 SpD / 0 Spe  
-- Thunder Cage
-- Electroweb
-- Light Screen
-- Reflect
+Absol @ Absolite
+Ability: Sharpness
+Level: 75
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Extreme Speed
+- Ceaseless Edge
+- Close Combat
+- Play Rough
 
-Jirachi @ Leftovers
-Ability: Serene Grace
-Level: 100
-EVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+Cacturne @ Focus Sash
+Ability: Hardy Thorns
+Level: 75
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe  
+- Needle Arm
+- Sucker Punch
+- Leech Seed
+- Spiky Shield
+
+Zoroark - Hisui @ Expert Belt
+Ability: Disguise
+Level: 75
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Hyper Voice
+- Bitter Malice
+- Flamethrower
+- Nasty Plot
+
+Crobat @ Life Orb
+Ability: Inner Focus
+Level: 75
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 128 SpD / 128 Spe  
+- Cross Poison
+- Brave Bird
+- Heat Wave
+- U-Turn
+
+Kingambit @ Black Glasses
+Ability: Supreme Overlord
+Level: 75
+EVs: 252 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
+- Sucker Punch
+- Kowtow Cleave
 - Iron Head
-- Future Sight
-- Life Dew
+- Low Kick
+
+=== TRAINER_PHOEBE_2 ===
+Name: PHOEBE
+Class: Elite Four
+Pic: Elite Four Phoebe
+Gender: Female
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Green
+AI: Smart Trainer
+Difficulty: Easy
+
+Dusclops @ Eviolite
+Ability: Pressure
+Level: 76  
+- Night Shade
+- Trick Room
+- Protect
+
+Sableye
+Ability: Prankster
+Level: 76  
+- Fake Out
+- Foul Play
+- Will-O-Wisp
+
+Marowak - Alola @ Thick Club
+Ability: Rock Head
+Level: 76  
+- Shadow Bone
+- Flare Blitz
+- Bone Rush
+
+Banette @ Banettite
+Ability: Cursed Body
+Level: 76  
+- Shadow Sneak
+- Crush Claw
+- Will-O-Wisp
+
+Bellossom
+Ability: Dancer
+Level: 76  
+- Energy Ball
+- Moonblast
+- Quiver Dance
+
+Flutter Mane
+Ability: Protosynthesis
+Level: 76  
+- Shadow Ball
+- Dazzling Gleam
+- Moonblast
+
+=== TRAINER_PHOEBE_2 ===
+Name: PHOEBE
+Class: Elite Four
+Pic: Elite Four Phoebe
+Gender: Female
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Green
+AI: Smart Trainer
+Difficulty: Normal
+
+Dusclops @ Eviolite
+Ability: Pressure
+Level: 76  
+- Night Shade
+- Ally Switch
+- Trick Room
+- Protect
+
+Sableye @ Roseli Berry
+Ability: Prankster
+Level: 76  
+- Fake Out
+- Poltergeist
+- Foul Play
+- Will-O-Wisp
+
+Marowak - Alola @ Thick Club
+Ability: Rock Head
+Level: 76  
+- Shadow Bone
+- Flare Blitz
+- Bone Rush
+
+Banette @ Banettite
+Ability: Cursed Body
+Level: 76  
+- Shadow Sneak
+- Crush Claw
+- Knock Off
+- Will-O-Wisp
+
+Bellossom @ Life Orb
+Ability: Dancer
+Level: 76  
+- Energy Ball
+- Moonblast
+- Pollen Puff
+- Quiver Dance
+
+Flutter Mane @ Booster Energy
+Ability: Protosynthesis
+Level: 76  
+- Shadow Ball
+- Dazzling Gleam
+- Moonblast
+- Icy Wind
+
+=== TRAINER_PHOEBE_2 ===
+Name: PHOEBE
+Class: Elite Four
+Pic: Elite Four Phoebe
+Gender: Female
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Green
+AI: Smart Trainer
+Difficulty: Hard
+
+Dusclops @ Eviolite
+Ability: Pressure
+Level: 76
+EVs: 252 HP / 0 Atk / 252 Def / 0 SpA / 0 SpD / 0 Spe  
+- Night Shade
+- Ally Switch
+- Trick Room
+- Protect
+
+Sableye @ Roseli Berry
+Ability: Prankster
+Level: 76
+EVs: 252 HP / 192 Atk / 64 Def / 0 SpA / 0 SpD / 0 Spe  
+- Fake Out
+- Poltergeist
+- Foul Play
+- Will-O-Wisp
+
+Marowak - Alola @ Thick Club
+Ability: Rock Head
+Level: 76
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 252 SpD / 0 Spe  
+- Shadow Bone
+- Flare Blitz
+- Bone Rush
+
+Banette @ Banettite
+Ability: Cursed Body
+Level: 76
+EVs: 252 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
+- Shadow Sneak
+- Crush Claw
+- Knock Off
+- Will-O-Wisp
+
+Bellossom @ Life Orb
+Ability: Dancer
+Level: 76
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Energy Ball
+- Moonblast
+- Pollen Puff
+- Quiver Dance
+
+Flutter Mane @ Booster Energy
+Ability: Protosynthesis
+Level: 76
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Shadow Ball
+- Dazzling Gleam
+- Moonblast
+- Icy Wind
+
+=== TRAINER_GLACIA_2 ===
+Name: GLACIA
+Class: Elite Four
+Pic: Elite Four Glacia
+Gender: Female
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Pink
+AI: Smart Trainer
+Difficulty: Easy
+
+Aurorus @ Power Herb
+Ability: Snow Warning
+Level: 77  
+- Freeze-Dry
+- Meteor Beam
+- Aurora Veil
+
+Articuno
+Ability: Snow Cloak
+Level: 77  
+- Blizzard
+- Freeze-Dry
 - Substitute
 
-Deoxys - Attack @ White Herb
+Great Tusk
+Ability: Protosynthesis
+Level: 77  
+- Headlong Rush
+- Close Combat
+- Ice Spinner
+
+Ninetales - Alola
+Ability: Snow Warning
+Level: 77  
+- Blizzard
+- Moonblast
+- Aurora Veil
+
+Walrein @ Leftovers
+Ability: Ice Body
+Level: 77  
+- Blizzard
+- Dive
+- Glaciate
+
+Froslass @ Froslassite
+Ability: Snow Cloak
+Level: 77  
+- Blizzard
+- Shadow Ball
+- Disable
+
+=== TRAINER_GLACIA_2 ===
+Name: GLACIA
+Class: Elite Four
+Pic: Elite Four Glacia
+Gender: Female
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Pink
+AI: Smart Trainer
+Difficulty: Normal
+
+Aurorus @ Focus Sash
+Ability: Snow Warning
+Level: 77  
+- Blizzard
+- Freeze-Dry
+- Meteor Beam
+- Aurora Veil
+
+Articuno @ Choice Scarf
+Ability: Snow Cloak
+Level: 77  
+- Blizzard
+- Freeze-Dry
+- Substitute
+- Snowscape
+
+Great Tusk @ Booster Energy
+Ability: Protosynthesis
+Level: 77  
+- Headlong Rush
+- Close Combat
+- Ice Spinner
+- Rapid Spin
+
+Ninetales - Alola @ Focus Sash
+Ability: Snow Warning
+Level: 77  
+- Blizzard
+- Moonblast
+- Icy Wind
+- Aurora Veil
+
+Walrein @ Leftovers
+Ability: Ice Body
+Level: 77  
+- Blizzard
+- Dive
+- Glaciate
+- Super Fang
+
+Froslass @ Froslassite
+Ability: Snow Cloak
+Level: 77  
+- Blizzard
+- Shadow Ball
+- Draining Kiss
+- Disable
+
+=== TRAINER_GLACIA_2 ===
+Name: GLACIA
+Class: Elite Four
+Pic: Elite Four Glacia
+Gender: Female
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Pink
+AI: Smart Trainer
+Difficulty: Hard
+
+Aurorus @ Focus Sash
+Ability: Snow Warning
+Level: 77
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe  
+- Blizzard
+- Freeze-Dry
+- Meteor Beam
+- Aurora Veil
+
+Articuno @ Choice Scarf
+Ability: Snow Cloak
+Level: 77
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Blizzard
+- Freeze-Dry
+- Substitute
+- Snowscape
+
+Great Tusk @ Booster Energy
+Ability: Protosynthesis
+Level: 77
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 128 SpD / 128 Spe  
+- Headlong Rush
+- Close Combat
+- Ice Spinner
+- Rapid Spin
+
+Ninetales - Alola @ Focus Sash
+Ability: Snow Warning
+Level: 77
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Blizzard
+- Moonblast
+- Icy Wind
+- Aurora Veil
+
+Walrein @ Leftovers
+Ability: Ice Body
+Level: 77
+EVs: 252 HP / 0 Atk / 252 Def / 0 SpA / 0 SpD / 0 Spe  
+- Blizzard
+- Dive
+- Glaciate
+- Super Fang
+
+Froslass @ Froslassite
+Ability: Snow Cloak
+Level: 77
+EVs: 128 HP / 0 Atk / 0 Def / 128 SpA / 128 SpD / 128 Spe  
+- Blizzard
+- Shadow Ball
+- Draining Kiss
+- Disable
+
+=== TRAINER_DRAKE_2 ===
+Name: DRAKE
+Class: Elite Four
+Pic: Elite Four Drake
+Gender: Male
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Blue
+AI: Smart Trainer
+Difficulty: Easy
+
+Dragonite @ Silk Scarf
+Ability: Inner Focus
+Level: 78  
+- Extreme Speed
+- Dragon Claw
+- Dragon Dance
+
+Garchomp @ Rocky Helmet
+Ability: Rough Skin
+Level: 78  
+- Earthquake
+- Dragon Claw
+- Rock Slide
+
+Hydreigon @ Life Orb
+Ability: Sniper
+Level: 78  
+- Dragon Pulse
+- Flamethrower
+- Flash Cannon
+
+Goodra - Hisui @ Leftovers
+Ability: Shell Armor
+Level: 78  
+- Dragon Tail
+- Iron Tail
+- Poison Tail
+
+Kommo-O @ Roseli Berry
+Ability: Soundproof
+Level: 78  
+- Clanging Scales
+- Aura Sphere
+- Body Press
+
+Salamence @ Salamencite
+Ability: Intimidate
+Level: 78  
+- Dragon Claw
+- Hyper Voice
+- Dragon Dance
+
+=== TRAINER_DRAKE_2 ===
+Name: DRAKE
+Class: Elite Four
+Pic: Elite Four Drake
+Gender: Male
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Blue
+AI: Smart Trainer
+Difficulty: Normal
+
+Dragonite @ Silk Scarf
+Ability: Inner Focus
+Level: 78  
+- Extreme Speed
+- Dragon Claw
+- Ice Spinner
+- Dragon Dance
+
+Garchomp @ Rocky Helmet
+Ability: Rough Skin
+Level: 78  
+- Earthquake
+- Dragon Claw
+- Rock Slide
+- Fire Blast
+
+Hydreigon @ Life Orb
+Ability: Sniper
+Level: 78  
+- Dragon Pulse
+- Flamethrower
+- Surf
+- Flash Cannon
+
+Goodra - Hisui @ Leftovers
+Ability: Shell Armor
+Level: 78  
+- Dragon Tail
+- Iron Tail
+- Poison Tail
+- Recover
+
+Kommo-O @ Roseli Berry
+Ability: Soundproof
+Level: 78  
+- Clanging Scales
+- Aura Sphere
+- Body Press
+- Clangorous Soul
+
+Salamence @ Salamencite
+Ability: Intimidate
+Level: 78  
+- Dragon Claw
+- Hyper Voice
+- Double-Edge
+- Dragon Dance
+
+=== TRAINER_DRAKE_2 ===
+Name: DRAKE
+Class: Elite Four
+Pic: Elite Four Drake
+Gender: Male
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Blue
+AI: Smart Trainer
+Difficulty: Hard
+
+Dragonite @ Silk Scarf
+Ability: Inner Focus
+Level: 78
+EVs: 128 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe  
+- Extreme Speed
+- Dragon Claw
+- Ice Spinner
+- Dragon Dance
+
+Garchomp @ Rocky Helmet
+Ability: Rough Skin
+Level: 78
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Earthquake
+- Dragon Claw
+- Rock Slide
+- Fire Blast
+
+Hydreigon @ Life Orb
+Ability: Sniper
+Level: 78
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Dragon Pulse
+- Flamethrower
+- Surf
+- Flash Cannon
+
+Goodra - Hisui @ Leftovers
+Ability: Shell Armor
+Level: 78
+EVs: 252 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Dragon Tail
+- Iron Tail
+- Poison Tail
+- Recover
+
+Kommo-O @ Roseli Berry
+Ability: Soundproof
+Level: 78
+EVs: 0 HP / 0 Atk / 252 Def / 0 SpA / 0 SpD / 252 Spe  
+- Clanging Scales
+- Aura Sphere
+- Body Press
+- Clangorous Soul
+
+Salamence @ Salamencite
+Ability: Intimidate
+Level: 78
+EVs: 0 HP / 252 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe  
+- Dragon Claw
+- Hyper Voice
+- Double-Edge
+- Dragon Dance
+
+=== TRAINER_SIDNEY_3 ===
+Name: SIDNEY
+Class: Elite Four
+Pic: Elite Four Sidney
+Gender: Male
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Purple
+AI: Smart Trainer
+Difficulty: Easy
+
+Incineroar @ Sitrus Berry
+Ability: Intimidate
+Level: 100  
+- Fake Out
+- Throat Chop
+- Flare Blitz
+
+Absol @ Absolite Z
+Ability: Sharpness
+Level: 100  
+- Extreme Speed
+- Ceaseless Edge
+- Shadow Claw
+
+Cacturne
+Ability: Hardy Thorns
+Level: 100  
+- Needle Arm
+- Sucker Punch
+- Spiky Shield
+
+Zoroark - Hisui
+Ability: Disguise
+Level: 100  
+- Hyper Voice
+- Bitter Malice
+- Flamethrower
+
+Crobat @ Life Orb
+Ability: Inner Focus
+Level: 100  
+- Cross Poison
+- Brave Bird
+- U-Turn
+
+Kingambit
+Ability: Supreme Overlord
+Level: 100  
+- Sucker Punch
+- Kowtow Cleave
+- Iron Head
+
+=== TRAINER_SIDNEY_3 ===
+Name: SIDNEY
+Class: Elite Four
+Pic: Elite Four Sidney
+Gender: Male
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Purple
+AI: Smart Trainer
+Difficulty: Normal
+
+Incineroar @ Sitrus Berry
+Ability: Intimidate
+Level: 100  
+- Fake Out
+- Throat Chop
+- Flare Blitz
+- Parting Shot
+
+Absol @ Absolite Z
+Ability: Sharpness
+Level: 100  
+- Extreme Speed
+- Ceaseless Edge
+- Shadow Claw
+- Play Rough
+
+Cacturne @ Focus Sash
+Ability: Hardy Thorns
+Level: 100  
+- Needle Arm
+- Sucker Punch
+- Leech Seed
+- Spiky Shield
+
+Zoroark - Hisui @ Expert Belt
+Ability: Disguise
+Level: 100  
+- Hyper Voice
+- Bitter Malice
+- Flamethrower
+- Nasty Plot
+
+Crobat @ Life Orb
+Ability: Inner Focus
+Level: 100  
+- Cross Poison
+- Brave Bird
+- Heat Wave
+- U-Turn
+
+Kingambit @ Black Glasses
+Ability: Supreme Overlord
+Level: 100  
+- Sucker Punch
+- Kowtow Cleave
+- Iron Head
+- Low Kick
+
+=== TRAINER_SIDNEY_3 ===
+Name: SIDNEY
+Class: Elite Four
+Pic: Elite Four Sidney
+Gender: Male
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Purple
+AI: Smart Trainer
+Difficulty: Hard
+
+Incineroar @ Sitrus Berry
+Ability: Intimidate
+Level: 100
+EVs: 252 HP / 128 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe  
+- Fake Out
+- Throat Chop
+- Flare Blitz
+- Parting Shot
+
+Absol @ Absolite Z
+Ability: Sharpness
+Level: 100
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Extreme Speed
+- Ceaseless Edge
+- Shadow Claw
+- Play Rough
+
+Cacturne @ Focus Sash
+Ability: Hardy Thorns
+Level: 100
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe  
+- Needle Arm
+- Sucker Punch
+- Leech Seed
+- Spiky Shield
+
+Zoroark - Hisui @ Expert Belt
+Ability: Disguise
+Level: 100
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Hyper Voice
+- Bitter Malice
+- Flamethrower
+- Nasty Plot
+
+Crobat @ Life Orb
+Ability: Inner Focus
+Level: 100
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 128 SpD / 128 Spe  
+- Cross Poison
+- Brave Bird
+- Heat Wave
+- U-Turn
+
+Kingambit @ Black Glasses
+Ability: Supreme Overlord
+Level: 100
+EVs: 252 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
+- Sucker Punch
+- Kowtow Cleave
+- Iron Head
+- Low Kick
+
+=== TRAINER_PHOEBE_3 ===
+Name: PHOEBE
+Class: Elite Four
+Pic: Elite Four Phoebe
+Gender: Female
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Green
+AI: Smart Trainer
+Difficulty: Easy
+
+Dusclops @ Eviolite
+Ability: Pressure
+Level: 100  
+- Night Shade
+- Trick Room
+- Protect
+
+Sableye
+Ability: Prankster
+Level: 100  
+- Fake Out
+- Foul Play
+- Will-O-Wisp
+
+Marowak - Alola @ Thick Club
+Ability: Rock Head
+Level: 100  
+- Shadow Bone
+- Flare Blitz
+- Bone Rush
+
+Banette @ Banettite
+Ability: Cursed Body
+Level: 100  
+- Shadow Sneak
+- Crush Claw
+- Will-O-Wisp
+
+Bellossom
+Ability: Dancer
+Level: 100  
+- Energy Ball
+- Moonblast
+- Quiver Dance
+
+Flutter Mane
+Ability: Protosynthesis
+Level: 100  
+- Shadow Ball
+- Dazzling Gleam
+- Moonblast
+
+=== TRAINER_PHOEBE_3 ===
+Name: PHOEBE
+Class: Elite Four
+Pic: Elite Four Phoebe
+Gender: Female
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Green
+AI: Smart Trainer
+Difficulty: Normal
+
+Dusclops @ Eviolite
+Ability: Pressure
+Level: 100  
+- Night Shade
+- Ally Switch
+- Trick Room
+- Protect
+
+Sableye @ Roseli Berry
+Ability: Prankster
+Level: 100  
+- Fake Out
+- Poltergeist
+- Foul Play
+- Will-O-Wisp
+
+Marowak - Alola @ Thick Club
+Ability: Rock Head
+Level: 100  
+- Shadow Bone
+- Flare Blitz
+- Bone Rush
+
+Banette @ Banettite
+Ability: Cursed Body
+Level: 100  
+- Shadow Sneak
+- Crush Claw
+- Knock Off
+- Will-O-Wisp
+
+Bellossom @ Life Orb
+Ability: Dancer
+Level: 100  
+- Energy Ball
+- Moonblast
+- Pollen Puff
+- Quiver Dance
+
+Flutter Mane @ Booster Energy
+Ability: Protosynthesis
+Level: 100  
+- Shadow Ball
+- Dazzling Gleam
+- Moonblast
+- Icy Wind
+
+=== TRAINER_PHOEBE_3 ===
+Name: PHOEBE
+Class: Elite Four
+Pic: Elite Four Phoebe
+Gender: Female
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Green
+AI: Smart Trainer
+Difficulty: Hard
+
+Dusclops @ Eviolite
 Ability: Pressure
 Level: 100
-EVs: 0 HP / 128 Atk / 0 Def / 128 SpA / 0 SpD / 252 Spe  
-- Psycho Boost
+EVs: 252 HP / 0 Atk / 252 Def / 0 SpA / 0 SpD / 0 Spe  
+- Night Shade
+- Ally Switch
+- Trick Room
+- Protect
+
+Sableye @ Roseli Berry
+Ability: Prankster
+Level: 100
+EVs: 252 HP / 192 Atk / 64 Def / 0 SpA / 0 SpD / 0 Spe  
+- Fake Out
+- Poltergeist
+- Foul Play
+- Will-O-Wisp
+
+Marowak - Alola @ Thick Club
+Ability: Rock Head
+Level: 100
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 252 SpD / 0 Spe  
+- Shadow Bone
+- Flare Blitz
+- Bone Rush
+
+Banette @ Banettite
+Ability: Cursed Body
+Level: 100
+EVs: 252 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
+- Shadow Sneak
+- Crush Claw
 - Knock Off
-- Superpower
+- Will-O-Wisp
+
+Bellossom @ Life Orb
+Ability: Dancer
+Level: 100
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Energy Ball
+- Moonblast
+- Pollen Puff
+- Quiver Dance
+
+Flutter Mane @ Booster Energy
+Ability: Protosynthesis
+Level: 100
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
 - Shadow Ball
+- Dazzling Gleam
+- Moonblast
+- Icy Wind
 
-Regidrago @ Sitrus Berry
-Ability: Dragon's Maw
-Level: 100
-EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 128 SpD / 128 Spe  
-- Dragon Energy
-- Breaking Swipe
-- Earth Power
+=== TRAINER_GLACIA_3 ===
+Name: GLACIA
+Class: Elite Four
+Pic: Elite Four Glacia
+Gender: Female
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Pink
+AI: Smart Trainer
+Difficulty: Easy
 
-Metagross - Mega @ Metagrossite
-Ability: Full-Metal Body
+Aurorus @ Power Herb
+Ability: Snow Warning
+Level: 100  
+- Freeze-Dry
+- Meteor Beam
+- Aurora Veil
+
+Articuno
+Ability: Snow Cloak
+Level: 100  
+- Blizzard
+- Freeze-Dry
+- Substitute
+
+Great Tusk
+Ability: Protosynthesis
+Level: 100  
+- Headlong Rush
+- Close Combat
+- Ice Spinner
+
+Ninetales - Alola
+Ability: Snow Warning
+Level: 100  
+- Blizzard
+- Moonblast
+- Aurora Veil
+
+Walrein @ Leftovers
+Ability: Ice Body
+Level: 100  
+- Blizzard
+- Dive
+- Glaciate
+
+Froslass @ Froslassite
+Ability: Snow Cloak
+Level: 100  
+- Blizzard
+- Shadow Ball
+- Disable
+
+=== TRAINER_GLACIA_3 ===
+Name: GLACIA
+Class: Elite Four
+Pic: Elite Four Glacia
+Gender: Female
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Pink
+AI: Smart Trainer
+Difficulty: Normal
+
+Aurorus @ Focus Sash
+Ability: Snow Warning
+Level: 100  
+- Blizzard
+- Freeze-Dry
+- Meteor Beam
+- Aurora Veil
+
+Articuno @ Choice Scarf
+Ability: Snow Cloak
+Level: 100  
+- Blizzard
+- Freeze-Dry
+- Substitute
+- Snowscape
+
+Great Tusk @ Booster Energy
+Ability: Protosynthesis
+Level: 100  
+- Headlong Rush
+- Close Combat
+- Ice Spinner
+- Rapid Spin
+
+Ninetales - Alola @ Focus Sash
+Ability: Snow Warning
+Level: 100  
+- Blizzard
+- Moonblast
+- Icy Wind
+- Aurora Veil
+
+Walrein @ Leftovers
+Ability: Ice Body
+Level: 100  
+- Blizzard
+- Dive
+- Glaciate
+- Super Fang
+
+Froslass @ Froslassite
+Ability: Snow Cloak
+Level: 100  
+- Blizzard
+- Shadow Ball
+- Draining Kiss
+- Disable
+
+=== TRAINER_GLACIA_3 ===
+Name: GLACIA
+Class: Elite Four
+Pic: Elite Four Glacia
+Gender: Female
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Pink
+AI: Smart Trainer
+Difficulty: Hard
+
+Aurorus @ Focus Sash
+Ability: Snow Warning
 Level: 100
-EVs: 128 HP / 252 Atk / 128 Def / 0 SpA / 0 SpD / 0 Spe  
-- Meteor Mash
-- Psychic Fangs
-- Hammer Arm
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe  
+- Blizzard
+- Freeze-Dry
+- Meteor Beam
+- Aurora Veil
+
+Articuno @ Choice Scarf
+Ability: Snow Cloak
+Level: 100
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Blizzard
+- Freeze-Dry
+- Substitute
+- Snowscape
+
+Great Tusk @ Booster Energy
+Ability: Protosynthesis
+Level: 100
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 128 SpD / 128 Spe  
+- Headlong Rush
+- Close Combat
+- Ice Spinner
+- Rapid Spin
+
+Ninetales - Alola @ Focus Sash
+Ability: Snow Warning
+Level: 100
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Blizzard
+- Moonblast
+- Icy Wind
+- Aurora Veil
+
+Walrein @ Leftovers
+Ability: Ice Body
+Level: 100
+EVs: 252 HP / 0 Atk / 252 Def / 0 SpA / 0 SpD / 0 Spe  
+- Blizzard
+- Dive
+- Glaciate
+- Super Fang
+
+Froslass @ Froslassite
+Ability: Snow Cloak
+Level: 100
+EVs: 128 HP / 0 Atk / 0 Def / 128 SpA / 128 SpD / 128 Spe  
+- Blizzard
+- Shadow Ball
+- Draining Kiss
+- Disable
+
+=== TRAINER_DRAKE_3 ===
+Name: DRAKE
+Class: Elite Four
+Pic: Elite Four Drake
+Gender: Male
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Blue
+AI: Smart Trainer
+Difficulty: Easy
+
+Dragonite @ Silk Scarf
+Ability: Inner Focus
+Level: 100  
+- Extreme Speed
+- Dragon Claw
+- Dragon Dance
+
+Garchomp @ Rocky Helmet
+Ability: Rough Skin
+Level: 100  
 - Earthquake
+- Dragon Claw
+- Rock Slide
+
+Hydreigon @ Life Orb
+Ability: Sniper
+Level: 100  
+- Dragon Pulse
+- Flamethrower
+- Flash Cannon
+
+Goodra - Hisui @ Leftovers
+Ability: Shell Armor
+Level: 100  
+- Dragon Tail
+- Iron Tail
+- Poison Tail
+
+Kommo-O @ Roseli Berry
+Ability: Soundproof
+Level: 100  
+- Clanging Scales
+- Aura Sphere
+- Body Press
+
+Salamence @ Salamencite
+Ability: Intimidate
+Level: 100  
+- Dragon Claw
+- Hyper Voice
+- Dragon Dance
+
+=== TRAINER_DRAKE_3 ===
+Name: DRAKE
+Class: Elite Four
+Pic: Elite Four Drake
+Gender: Male
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Blue
+AI: Smart Trainer
+Difficulty: Normal
+
+Dragonite @ Silk Scarf
+Ability: Inner Focus
+Level: 100  
+- Extreme Speed
+- Dragon Claw
+- Ice Spinner
+- Dragon Dance
+
+Garchomp @ Rocky Helmet
+Ability: Rough Skin
+Level: 100  
+- Earthquake
+- Dragon Claw
+- Rock Slide
+- Fire Blast
+
+Hydreigon @ Life Orb
+Ability: Sniper
+Level: 100  
+- Dragon Pulse
+- Flamethrower
+- Surf
+- Flash Cannon
+
+Goodra - Hisui @ Leftovers
+Ability: Shell Armor
+Level: 100  
+- Dragon Tail
+- Iron Tail
+- Poison Tail
+- Recover
+
+Kommo-O @ Roseli Berry
+Ability: Soundproof
+Level: 100  
+- Clanging Scales
+- Aura Sphere
+- Body Press
+- Clangorous Soul
+
+Salamence @ Salamencite
+Ability: Intimidate
+Level: 100  
+- Dragon Claw
+- Hyper Voice
+- Double-Edge
+- Dragon Dance
+
+=== TRAINER_DRAKE_3 ===
+Name: DRAKE
+Class: Elite Four
+Pic: Elite Four Drake
+Gender: Male
+Music: Elite Four
+Double Battle: Yes
+Mugshot: Blue
+AI: Smart Trainer
+Difficulty: Hard
+
+Dragonite @ Silk Scarf
+Ability: Inner Focus
+Level: 100
+EVs: 128 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 128 Spe  
+- Extreme Speed
+- Dragon Claw
+- Ice Spinner
+- Dragon Dance
+
+Garchomp @ Rocky Helmet
+Ability: Rough Skin
+Level: 100
+EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Earthquake
+- Dragon Claw
+- Rock Slide
+- Fire Blast
+
+Hydreigon @ Life Orb
+Ability: Sniper
+Level: 100
+EVs: 0 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe  
+- Dragon Pulse
+- Flamethrower
+- Surf
+- Flash Cannon
+
+Goodra - Hisui @ Leftovers
+Ability: Shell Armor
+Level: 100
+EVs: 252 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe  
+- Dragon Tail
+- Iron Tail
+- Poison Tail
+- Recover
+
+Kommo-O @ Roseli Berry
+Ability: Soundproof
+Level: 100
+EVs: 0 HP / 0 Atk / 252 Def / 0 SpA / 0 SpD / 252 Spe  
+- Clanging Scales
+- Aura Sphere
+- Body Press
+- Clangorous Soul
+
+Salamence @ Salamencite
+Ability: Intimidate
+Level: 100
+EVs: 0 HP / 252 Atk / 0 Def / 252 SpA / 0 SpD / 0 Spe  
+- Dragon Claw
+- Hyper Voice
+- Double-Edge
+- Dragon Dance

@@ -5080,7 +5080,7 @@ static const struct LevelUpMove sKleavorLevelUpLearnset[] = {
 static const struct LevelUpMove sSmoochumLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_LICK),
     LEVEL_UP_MOVE( 1, MOVE_POUND),
-    LEVEL_UP_MOVE( 4, MOVE_HEART_STAMP),
+    LEVEL_UP_MOVE( 4, MOVE_ARRHYTHMIA),
     LEVEL_UP_MOVE( 8, MOVE_POWDER_SNOW),
     LEVEL_UP_MOVE(12, MOVE_CONFUSION),
     //Brock Lv14
@@ -5110,7 +5110,7 @@ static const struct LevelUpMove sJynxLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_LICK),
     LEVEL_UP_MOVE( 1, MOVE_POUND),
     LEVEL_UP_MOVE( 1, MOVE_POWDER_SNOW),
-    LEVEL_UP_MOVE( 1, MOVE_HEART_STAMP),
+    LEVEL_UP_MOVE( 1, MOVE_ARRHYTHMIA),
     LEVEL_UP_MOVE(12, MOVE_CONFUSION),
     //Brock Lv14
     LEVEL_UP_MOVE(16, MOVE_COVET),
@@ -9546,10 +9546,10 @@ static const struct LevelUpMove sTreeckoLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 6, MOVE_QUICK_ATTACK),
     LEVEL_UP_MOVE( 9, MOVE_DETECT),
     LEVEL_UP_MOVE(12, MOVE_MEGA_DRAIN),
-    //Brock Lv14
-    LEVEL_UP_MOVE(15, MOVE_QUICK_GUARD),
-    //Misty Lv21
-    // >>> EVO Lv 16
+    //Roxanne Lv14
+    LEVEL_UP_MOVE(15, MOVE_SUBSTITUTE),
+    //Brawly Lv16
+    // >>> Evo Lv 16
     LEVEL_UP_MOVE(18, MOVE_ASSURANCE),
     LEVEL_UP_MOVE(21, MOVE_GIGA_DRAIN),
     LEVEL_UP_MOVE(24, MOVE_SCREECH),
@@ -9576,11 +9576,10 @@ static const struct LevelUpMove sGrovyleLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_LEAFAGE),
     LEVEL_UP_MOVE( 9, MOVE_DETECT),
     LEVEL_UP_MOVE(12, MOVE_MEGA_DRAIN),
-    //Brock Lv14
-    LEVEL_UP_MOVE(15, MOVE_QUICK_GUARD),
-    //Evo
-    //Misty Lv21
-    // >>> EVO Lv 16
+    //Roxanne Lv14
+    LEVEL_UP_MOVE(15, MOVE_SUBSTITUTE),
+    //Brawly Lv16
+    // >>> Evo Lv 16
     LEVEL_UP_MOVE(20, MOVE_ASSURANCE),
     //Lt. Surge Lv24
     LEVEL_UP_MOVE(25, MOVE_GIGA_DRAIN),
@@ -9613,22 +9612,22 @@ static const struct LevelUpMove sSceptileLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_LEAFAGE),
     LEVEL_UP_MOVE( 9, MOVE_DETECT),
     LEVEL_UP_MOVE(12, MOVE_MEGA_DRAIN),
-    //Brock Lv14
-    LEVEL_UP_MOVE(15, MOVE_QUICK_GUARD),
-    //Misty Lv21
+    //Roxanne Lv14
+    LEVEL_UP_MOVE(15, MOVE_SUBSTITUTE),
+    //Brawly Lv16
     LEVEL_UP_MOVE(20, MOVE_ASSURANCE),
     //Lt. Surge Lv24
     LEVEL_UP_MOVE(25, MOVE_GIGA_DRAIN),
     //Erika Lv29
     LEVEL_UP_MOVE(30, MOVE_SCREECH),
     LEVEL_UP_MOVE(35, MOVE_DUAL_CHOP),
-    //KogaSabrina Lv43
-    // >>> EVO Lv36
-    LEVEL_UP_MOVE(40, MOVE_ENERGY_BALL),
-    LEVEL_UP_MOVE(45, MOVE_DRAGON_PULSE),
-    //Blaine Lv47
+    //Winona Lv35
+    // >>> Evo Lv36
+    LEVEL_UP_MOVE(40, MOVE_DRAGON_PULSE),
+    LEVEL_UP_MOVE(45, MOVE_LEAF_STORM),
+    //Tate&Liza Lv45
     LEVEL_UP_MOVE(50, MOVE_ENDEAVOR),
-    LEVEL_UP_MOVE(50, MOVE_LEAF_STORM),
+    LEVEL_UP_MOVE(50, MOVE_IRON_TAIL),
     LEVEL_UP_MOVE(50, MOVE_DRAGON_CHEER),
     //Giovanni Lv50, Lorelei Lv52, Lance Lv60, Blue Lv63
     LEVEL_UP_END
@@ -10813,8 +10812,8 @@ static const struct LevelUpMove sNincadaLevelUpLearnset[] = {
 };
 
 static const struct LevelUpMove sNinjaskLevelUpLearnset[] = {
-    LEVEL_UP_MOVE( 0, MOVE_U_TURN),
     LEVEL_UP_MOVE( 1, MOVE_SCREECH),
+    LEVEL_UP_MOVE( 1, MOVE_BATON_PASS),
     LEVEL_UP_MOVE( 1, MOVE_DOUBLE_TEAM),
     LEVEL_UP_MOVE( 1, MOVE_FURY_SWIPES),
     LEVEL_UP_MOVE( 1, MOVE_FALSE_SWIPE),
@@ -10824,15 +10823,14 @@ static const struct LevelUpMove sNinjaskLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_HARDEN),
     //Brock Lv14
     LEVEL_UP_MOVE(15, MOVE_FURY_CUTTER),
-    //Evo
-    //Misty Lv21
-    // >>> EVO Lv 20
-    LEVEL_UP_MOVE(23, MOVE_AERIAL_ACE),
-    //Lt. Surge Lv24
-    LEVEL_UP_MOVE(29, MOVE_BUG_BITE),
-    //Erika Lv29
-    //KogaSabrina Lv43
-    LEVEL_UP_MOVE(36, MOVE_BATON_PASS),
+    // >>> Evo Lv 20
+    LEVEL_UP_MOVE(23, MOVE_U_TURN),
+    //Wattson Lv24
+    LEVEL_UP_MOVE(29, MOVE_AERIAL_ACE),
+    //Flannery Lv29
+    //Norman Lv31
+    //Winona Lv35
+    LEVEL_UP_MOVE(36, MOVE_BUG_BITE),
     LEVEL_UP_MOVE(43, MOVE_LEECH_LIFE),
     //Blaine Lv47
     LEVEL_UP_MOVE(50, MOVE_SLASH),
@@ -11886,6 +11884,7 @@ static const struct LevelUpMove sCameruptLevelUpLearnset[] = {
 
 #if P_FAMILY_TORKOAL
 static const struct LevelUpMove sTorkoalLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_SUNNY_DAY),
     LEVEL_UP_MOVE( 1, MOVE_EMBER),
     LEVEL_UP_MOVE( 1, MOVE_SMOG),
     LEVEL_UP_MOVE( 4, MOVE_WITHDRAW),
@@ -11946,7 +11945,7 @@ static const struct LevelUpMove sSpoinkLevelUpLearnset[] = {
 };
 
 static const struct LevelUpMove sGrumpigLevelUpLearnset[] = {
-    LEVEL_UP_MOVE( 0, MOVE_HEART_STAMP),
+    LEVEL_UP_MOVE( 0, MOVE_ARRHYTHMIA),
     LEVEL_UP_MOVE( 1, MOVE_TEETER_DANCE),
     LEVEL_UP_MOVE( 1, MOVE_BELCH),
     LEVEL_UP_MOVE( 1, MOVE_PSYCH_UP),
@@ -12140,11 +12139,12 @@ static const struct LevelUpMove sCacneaLevelUpLearnset[] = {
 static const struct LevelUpMove sCacturneLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 0, MOVE_SPIKY_SHIELD),
     LEVEL_UP_MOVE( 1, MOVE_SPIKES),
+    LEVEL_UP_MOVE( 1, MOVE_SPIKES),
     LEVEL_UP_MOVE( 1, MOVE_POISON_STING),
     LEVEL_UP_MOVE( 1, MOVE_LEER),
     LEVEL_UP_MOVE( 1, MOVE_ABSORB),
     LEVEL_UP_MOVE( 1, MOVE_GROWTH),
-    LEVEL_UP_MOVE( 1, MOVE_DESTINY_BOND),
+    LEVEL_UP_MOVE( 1, MOVE_SANDSTORM),
     LEVEL_UP_MOVE(10, MOVE_LEECH_SEED),
     LEVEL_UP_MOVE(13, MOVE_SAND_ATTACK),
     //Brock Lv14
@@ -12163,9 +12163,8 @@ static const struct LevelUpMove sCacturneLevelUpLearnset[] = {
     LEVEL_UP_MOVE(44, MOVE_ENERGY_BALL),
     //SabrinaKoga Lv45
     LEVEL_UP_MOVE(49, MOVE_COTTON_SPORE),
-    //Blaine Lv47
-    LEVEL_UP_MOVE(50, MOVE_SANDSTORM),
-    //Giovanni Lv50, Lorelei Lv52, Lance Lv60, Blue Lv63
+    LEVEL_UP_MOVE(50, MOVE_DESTINY_BOND),
+    //Juan Lv50, Sidney Lv54, Drake Lv60, Steven Lv63
     LEVEL_UP_END
 };
 #endif //P_FAMILY_CACNEA
@@ -12227,6 +12226,7 @@ static const struct LevelUpMove sAltariaLevelUpLearnset[] = {
 
 #if P_FAMILY_ZANGOOSE
 static const struct LevelUpMove sZangooseLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_FAKE_OUT),
     LEVEL_UP_MOVE( 1, MOVE_DETECT),
     LEVEL_UP_MOVE( 1, MOVE_DOUBLE_KICK),
     LEVEL_UP_MOVE( 1, MOVE_DISABLE),
@@ -12416,22 +12416,23 @@ static const struct LevelUpMove sCorphishLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 4, MOVE_LEER),
     // >>> CATCH
     LEVEL_UP_MOVE( 8, MOVE_VICE_GRIP),
-    LEVEL_UP_MOVE(12, MOVE_BUBBLE_BEAM),
-    //Misty Lv21
-    //Brock Lv14
+    LEVEL_UP_MOVE(12, MOVE_AQUA_JET),
+    //Roxanne Lv14
+    //Brawly Lv16
     LEVEL_UP_MOVE(16, MOVE_KNOCK_OFF),
-    LEVEL_UP_MOVE(20, MOVE_FALSE_SWIPE),
-    LEVEL_UP_MOVE(24, MOVE_PROTECT),
-    //Lt. Surge Lv24
-    LEVEL_UP_MOVE(28, MOVE_NIGHT_SLASH),
-    // >>> EVO Lv30
-    //Erika Lv29
-    LEVEL_UP_MOVE(32, MOVE_RAZOR_SHELL),
-    //KogaSabrina Lv43
-    LEVEL_UP_MOVE(36, MOVE_SWORDS_DANCE),
+    LEVEL_UP_MOVE(20, MOVE_SWORDS_DANCE),
+    LEVEL_UP_MOVE(24, MOVE_RAZOR_SHELL),
+    //Wattson Lv24
+    LEVEL_UP_MOVE(28, MOVE_FALSE_SWIPE),
+    //Flannery Lv29
+    // >>> Evo Lv30
+    //Norman Lv31
+    LEVEL_UP_MOVE(32, MOVE_CRABHAMMER),
+    //Winona Lv35
+    LEVEL_UP_MOVE(36, MOVE_IRON_DEFENSE),
     LEVEL_UP_MOVE(40, MOVE_CRUNCH),
-    LEVEL_UP_MOVE(44, MOVE_CRABHAMMER),
-    //SabrinaKoga Lv45
+    LEVEL_UP_MOVE(44, MOVE_DRAGON_DANCE),
+    //Tate&Liza Lv45
     LEVEL_UP_MOVE(48, MOVE_ENDEAVOR),
     //Blaine Lv47
     LEVEL_UP_MOVE(50, MOVE_GUILLOTINE),
@@ -12440,32 +12441,32 @@ static const struct LevelUpMove sCorphishLevelUpLearnset[] = {
 };
 
 static const struct LevelUpMove sCrawdauntLevelUpLearnset[] = {
-    LEVEL_UP_MOVE( 0, MOVE_AQUA_JET),
+    LEVEL_UP_MOVE( 0, MOVE_NIGHT_SLASH),
     LEVEL_UP_MOVE( 1, MOVE_SWIFT),
     LEVEL_UP_MOVE( 1, MOVE_LEER),
     LEVEL_UP_MOVE( 1, MOVE_WATER_GUN),
     LEVEL_UP_MOVE( 1, MOVE_HARDEN),
     LEVEL_UP_MOVE( 1, MOVE_TAUNT),
     LEVEL_UP_MOVE( 1, MOVE_VICE_GRIP),
-    LEVEL_UP_MOVE(12, MOVE_BUBBLE_BEAM),
-    //Brock Lv14
+    LEVEL_UP_MOVE(12, MOVE_AQUA_JET),
+    //Roxanne Lv14
     LEVEL_UP_MOVE(16, MOVE_KNOCK_OFF),
-    //Misty Lv21
-    LEVEL_UP_MOVE(20, MOVE_FALSE_SWIPE),
-    LEVEL_UP_MOVE(24, MOVE_PROTECT),
-    //Lt. Surge Lv24
-    LEVEL_UP_MOVE(28, MOVE_NIGHT_SLASH),
-    // >>> EVO Lv30
-    //Erika Lv29
-    LEVEL_UP_MOVE(34, MOVE_RAZOR_SHELL),
-    //KogaSabrina Lv43
-    LEVEL_UP_MOVE(40, MOVE_SWORDS_DANCE),
-    //SabrinaKoga Lv45
+    //Brawly Lv16
+    LEVEL_UP_MOVE(20, MOVE_SWORDS_DANCE),
+    LEVEL_UP_MOVE(24, MOVE_RAZOR_SHELL),
+    //Wattson Lv24
+    LEVEL_UP_MOVE(28, MOVE_FALSE_SWIPE),
+    // >>> Evo Lv30
+    //Norman Lv31
+    //Flannery Lv29
+    LEVEL_UP_MOVE(34, MOVE_CRABHAMMER),
+    //Winona Lv35
+    LEVEL_UP_MOVE(40, MOVE_IRON_DEFENSE),
+    //Tate&Liza Lv45
     LEVEL_UP_MOVE(46, MOVE_CRUNCH),
-    //Blaine Lv47
-    LEVEL_UP_MOVE(50, MOVE_CRABHAMMER),
-    LEVEL_UP_MOVE(50, MOVE_ENDEAVOR),
     LEVEL_UP_MOVE(50, MOVE_DRAGON_DANCE),
+    LEVEL_UP_MOVE(50, MOVE_ENDEAVOR),
+    LEVEL_UP_MOVE(50, MOVE_SCARY_FACE),
     LEVEL_UP_MOVE(50, MOVE_GUILLOTINE),
     //Giovanni Lv50, Lorelei Lv52, Lance Lv60, Blue Lv63
     LEVEL_UP_END
@@ -12936,6 +12937,7 @@ static const struct LevelUpMove sChinglingLevelUpLearnset[] = {
 #endif //P_GEN_4_CROSS_EVOS
 
 static const struct LevelUpMove sChimechoLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_REVIVAL_BLESSING),
     LEVEL_UP_MOVE( 1, MOVE_WRAP),
     LEVEL_UP_MOVE( 1, MOVE_GROWL),
     LEVEL_UP_MOVE( 1, MOVE_CONFUSION),
