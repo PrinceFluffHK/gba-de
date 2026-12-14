@@ -59,15 +59,15 @@ PalletTown_PlayersHouse_2F_Text_PressLRForHelp::
 	.string "Press the L or R Button!$"
 
 PalletTown_PlayersHouse_2F_Text_ItsAGameCube:
-	.string "It's a Nintendo GameCube.$"
+	.string "It's a Nintendo Entertainment System.$"
 	
 PalletTown_PlayersHouse_2F_Text_EnableBossRush:
-	.string "Pressing the GameCube's POWER button\n"
+	.string "Pressing the NES's POWER button\n"
 	.string "will enable Boss Rush Mode.\p"
-	.string "ALL filler trainers will disappear,\n"
-	.string "and Gym Leaders give extra prize money.\p"
-	.string "NOTE: THIS CANNOT BE UNDONE.\p"
-	.string "Press and enable Boss Rush Mode?$"
+	.string "Normal trainers will not challenge you,\n"
+	.string "and must be spoken to to battle.\p"
+	.string "Press and enable Boss Rush Mode?\n"
+	.string "NOTE: THIS CANNOT BE UNDONE.$"
 	
 PalletTown_PlayersHouse_2F_Text_GoodLuckInBossRush:
 	.string "Boss Rush Mode has been enabled.\p"
