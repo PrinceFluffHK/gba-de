@@ -159,7 +159,7 @@
 #define FLAG_DOWSING_MCHN                   0x0B6
 #define FLAG_IS_TURN_START                  0x0B7
 #define FLAG_UNLOCK_STONE_SHOP              0x0B8
-#define FLAG_HIDE_VIRIDIAN_CITY_SHROOMISH     0x0B9
+#define FLAG_MET_VIRIDIAN_CITY_SHROOMISH     0x0B9
 #define FLAG_HIDE_PALLET_TOWN_SHROOMISH     0x0BA
 #define FLAG_RECEIVED_EMBER_SPA_EGG         0x0BB
 #define FLAG_0x0BC               0x0BC

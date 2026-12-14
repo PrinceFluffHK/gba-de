@@ -228,6 +228,71 @@ ViridianCity_EventScript_DoTutorialBattle::
 	setvar VAR_MAP_SCENE_VIRIDIAN_CITY_OLD_MAN, 2
 	return
 
+ViridianCity_EventScript_Shroomish::
+	lock
+	faceplayer
+	playmoncry SPECIES_SHROOMISH, CRY_MODE_NORMAL
+	goto_if_unset FLAG_MET_VIRIDIAN_CITY_SHROOMISH, ViridianCity_EventScript_Shroomish_Introduction
+	goto_if_ne B_VAR_DIFFICULTY, DIFFICULTY_NORMAL, ViridianCity_EventScript_ShroomishWantToSetChallengeMode
+	msgbox ViridianCity_Text_WantToSetStandardMode, MSGBOX_DEFAULT
+	yesnobox 20, 8
+	goto_if_eq VAR_RESULT, YES, ViridianCity_EventScript_ShroomishSetStandardMode
+	msgbox ViridianCity_Text_WantToSetMasterMode, MSGBOX_DEFAULT
+	yesnobox 20, 8
+	goto_if_eq VAR_RESULT, YES, ViridianCity_EventScript_ShroomishSetMasterMode
+	goto_if_eq VAR_RESULT, NO, ViridianCity_EventScript_ShroomishKeepMode
+	end
+
+ViridianCity_EventScript_Shroomish_Introduction::
+	msgbox ViridianCity_Text_WantToEnableChallengeMode, MSGBOX_DEFAULT
+	setflag FLAG_MET_VIRIDIAN_CITY_SHROOMISH
+	yesnobox 20, 8
+	goto_if_eq VAR_RESULT, YES, ViridianCity_EventScript_ShroomishSetChallengeMode
+	goto_if_eq VAR_RESULT, NO, ViridianCity_EventScript_ShroomishKeepMode
+	end
+
+ViridianCity_EventScript_ShroomishSetStandardMode::
+	msgbox ViridianCity_Text_WantToSetStandardMode, MSGBOX_DEFAULT
+	yesnobox 20, 8
+	goto_if_eq VAR_RESULT, NO, ViridianCity_EventScript_ShroomishKeepMode
+	playfanfare MUS_REGISTER_MATCH_CALL
+	msgbox ViridianCity_Text_EnabledStandardMode, MSGBOX_DEFAULT
+	waitfanfare
+	msgbox ViridianCity_Text_SwitchedDifficulty, MSGBOX_DEFAULT
+	setdifficulty DIFFICULTY_EASY
+	release
+	end
+
+ViridianCity_EventScript_ShroomishWantToSetChallengeMode::
+	msgbox ViridianCity_Text_WantToSetChallengeMode, MSGBOX_DEFAULT
+	yesnobox 20, 8
+	goto_if_eq VAR_RESULT, NO, ViridianCity_EventScript_ShroomishKeepMode
+	goto ViridianCity_EventScript_ShroomishSetChallengeMode
+	end
+
+ViridianCity_EventScript_ShroomishSetChallengeMode::
+	playfanfare MUS_REGISTER_MATCH_CALL
+	msgbox ViridianCity_Text_EnabledChallengeMode, MSGBOX_DEFAULT
+	waitfanfare
+	msgbox ViridianCity_Text_SwitchedDifficulty, MSGBOX_DEFAULT
+	setdifficulty DIFFICULTY_NORMAL
+	release
+	end
+
+ViridianCity_EventScript_ShroomishSetMasterMode::
+	playfanfare MUS_REGISTER_MATCH_CALL
+	msgbox ViridianCity_Text_EnabledMasterMode, MSGBOX_DEFAULT
+	waitfanfare
+	msgbox ViridianCity_Text_SwitchedDifficulty, MSGBOX_DEFAULT
+	setdifficulty DIFFICULTY_HARD
+	release
+	end
+
+ViridianCity_EventScript_ShroomishKeepMode::
+	msgbox ViridianCity_Text_KeptCurrentMode, MSGBOX_DEFAULT
+	release
+	end
+
 ViridianCity_Text_CanCarryMonsAnywhere::
 	.string "Those POKé BALLS at your waist!\n"
 	.string "You have POKéMON, don't you?\p"
@@ -351,3 +416,63 @@ ViridianCity_Text_GymSign::
 ViridianCity_Text_GymDoorsAreLocked::
 	.string "VIRIDIAN GYM's doors are locked…$"
 
+ViridianCity_Text_WantToSetStandardMode:
+	.string "NAPPY: Hey, {PLAYER}! It's me,\n"
+	.string "the SHROOMISH of CHALLENGE!\p"
+	.string "You looking to switch\n"
+	.string "to STANDARD MODE?$"
+
+ViridianCity_Text_EnabledStandardMode:
+	.string "STANDARD MODE was enabled.$"
+
+ViridianCity_Text_WantToSetChallengeMode:
+	.string "NAPPY: Hey, {PLAYER}! It's me,\n"
+	.string "the SHROOMISH of CHALLENGE!\p"
+	.string "You looking to switch\n"
+	.string "to CHALLENGE MODE?$"
+
+ViridianCity_Text_EnabledChallengeMode:
+	.string "CHALLENGE MODE was enabled.$"
+
+ViridianCity_Text_WantToSetMasterMode:
+	.string "NAPPY: I see…\p"
+	.string "Could that mean that you\n"
+	.string "want to try MASTER MODE?\p"
+	.string "In MASTER MODE, Bosses bring even\n"
+	.string "more capable teams than before,\l"
+	.string "and feed their teams VITAMINS.\p"
+	.string "How about it, {PLAYER}?\p"
+	.string "Want to take on EmDE's ultimate\n"
+	.string "challenge: MASTER MODE?$"
+
+ViridianCity_Text_EnabledMasterMode:
+	.string "MASTER MODE was enabled.$"
+	.string "Good luck! - Prince Fluff$"
+
+ViridianCity_Text_SwitchedDifficulty:
+	.string "NAPPY: I hope you find the\n"
+	.string "CHALLENGE that you seek.\p"
+	.string "I'll be here if you ever\n"
+	.string "want to change it up!$"
+
+ViridianCity_Text_KeptCurrentMode:
+	.string "NAPPY: Understood! I hope that you\n"
+	.string "found the CHALLENGE that you seek.$"
+
+ViridianCity_Text_WantToEnableChallengeMode:
+	.string "???: Oh hey there {PLAYER}!\p"
+	.string "NAPPY: I'm NAPPY, I work as\n"
+	.string "Prince Fluff's personal aide!\p"
+	.string "I'm here to find out if you want\n"
+	.string "to enable CHALLENGE MODE!\p"
+	.string "The STANDARD MODE that we're on now\n"
+	.string "can be pretty tough, to be sure…\p"
+	.string "…but CHALLENGE MODE is specifically\n"
+	.string "for those who want to put their\l"
+	.string "team-building skills to the test.\p"
+	.string "Starting with the first Gym Leader,\n"
+	.string "BOSS trainers will bring extra\l"
+	.string "party members and new movesets.\p"
+	.string "So what do you think?\p"
+	.string "Does CHALLENGE MODE\n"
+	.string "sound right for you?$"
