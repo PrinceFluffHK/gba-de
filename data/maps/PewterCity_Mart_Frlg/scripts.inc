@@ -31,7 +31,14 @@ PewterCity_Mart_EventScript_Clerk_2::
 
 	.align 2
 PewterCity_Mart_Pokemart_Secondary:
-	.2byte ITEM_DYNAMAX_BAND
+	.2byte ITEM_X_ATTACK
+	.2byte ITEM_X_DEFENSE
+	.2byte ITEM_X_SP_ATK
+	.2byte ITEM_X_SP_DEF
+	.2byte ITEM_X_SPEED
+	.2byte ITEM_X_ACCURACY
+	.2byte ITEM_GUARD_SPEC
+	.2byte ITEM_DIRE_HIT
 	pokemartlistend
 
 PewterCity_Mart_Text_BoughtWeirdFishFromShadyGuy::
