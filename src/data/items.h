@@ -2223,7 +2223,6 @@ const struct ItemInfo gItemsInfo[] =
             "for 100 steps.\n"
             "Never runs out."),
         .pocket = POCKET_ITEMS,
-        // .importance = 1,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Repel,
@@ -2231,7 +2230,6 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_Repel,
         .iconPalette = gItemIconPalette_Repel,
-        .importance = 1,
     },
 
     [ITEM_SUPER_REPEL] =
@@ -2244,7 +2242,6 @@ const struct ItemInfo gItemsInfo[] =
             "for 200 steps.\n"
             "Never runs out."),
         .pocket = POCKET_ITEMS,
-        // .importance = 1,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Repel,
@@ -2252,7 +2249,6 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_Repel,
         .iconPalette = gItemIconPalette_SuperRepel,
-        .importance = 1,
     },
 
     [ITEM_MAX_REPEL] =
@@ -2265,7 +2261,6 @@ const struct ItemInfo gItemsInfo[] =
             "for 250 steps.\n"
             "Never runs out."),
         .pocket = POCKET_ITEMS,
-        // .importance = 1,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Repel,
@@ -2273,7 +2268,6 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_Repel,
         .iconPalette = gItemIconPalette_MaxRepel,
-        .importance = 1,
     },
 
     [ITEM_LURE] =

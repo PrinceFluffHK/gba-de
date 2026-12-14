@@ -38,7 +38,6 @@ Pokemart_StandardItems_0Badges:
     .2byte ITEM_POTION
     .2byte ITEM_ANTIDOTE
     .2byte ITEM_PARALYZE_HEAL
-    .2byte ITEM_AWAKENING
 	.2byte ITEM_NONE
 Pokemart_StandardItems_1Badge:
     .2byte ITEM_POKE_BALL
@@ -50,12 +49,13 @@ Pokemart_StandardItems_1Badge:
 	.2byte ITEM_PARALYZE_HEAL
 	.2byte ITEM_AWAKENING
 	.2byte ITEM_BURN_HEAL
-	.2byte ITEM_ICE_HEAL
 	.2byte ITEM_NONE
 Pokemart_StandardItems_2Badges:
     .2byte ITEM_POKE_BALL
+    .2byte ITEM_GREAT_BALL
 	.2byte ITEM_POTION
 	.2byte ITEM_SUPER_POTION
+	.2byte ITEM_REVIVE
     .2byte ITEM_SERIOUS_MINT
     .2byte ITEM_ABILITY_CAPSULE
     .2byte ITEM_FRESH_START_MOCHI
@@ -70,9 +70,11 @@ Pokemart_StandardItems_3Badges:
     .2byte ITEM_GREAT_BALL
 	.2byte ITEM_POTION
 	.2byte ITEM_SUPER_POTION
+	.2byte ITEM_REVIVE
     .2byte ITEM_SERIOUS_MINT
     .2byte ITEM_ABILITY_CAPSULE
     .2byte ITEM_FRESH_START_MOCHI
+	.2byte ITEM_POKE_DOLL
 	.2byte ITEM_ANTIDOTE
 	.2byte ITEM_PARALYZE_HEAL
 	.2byte ITEM_AWAKENING
@@ -88,6 +90,7 @@ Pokemart_StandardItems_4Badges:
     .2byte ITEM_SERIOUS_MINT
     .2byte ITEM_ABILITY_CAPSULE
     .2byte ITEM_FRESH_START_MOCHI
+	.2byte ITEM_POKE_DOLL
 	.2byte ITEM_FULL_HEAL
 	.2byte ITEM_ANTIDOTE
 	.2byte ITEM_PARALYZE_HEAL
@@ -106,6 +109,7 @@ Pokemart_StandardItems_5Badges:
     .2byte ITEM_SERIOUS_MINT
     .2byte ITEM_ABILITY_CAPSULE
     .2byte ITEM_FRESH_START_MOCHI
+	.2byte ITEM_POKE_DOLL
 	.2byte ITEM_FULL_HEAL
 	.2byte ITEM_ANTIDOTE
 	.2byte ITEM_PARALYZE_HEAL
@@ -126,6 +130,7 @@ Pokemart_StandardItems_6Badges:
     .2byte ITEM_SERIOUS_MINT
     .2byte ITEM_ABILITY_CAPSULE
     .2byte ITEM_FRESH_START_MOCHI
+	.2byte ITEM_POKE_DOLL
 	.2byte ITEM_FULL_HEAL
 	.2byte ITEM_ANTIDOTE
 	.2byte ITEM_PARALYZE_HEAL
@@ -147,6 +152,7 @@ Pokemart_StandardItems_7Badges:
     .2byte ITEM_SERIOUS_MINT
     .2byte ITEM_ABILITY_CAPSULE
     .2byte ITEM_FRESH_START_MOCHI
+	.2byte ITEM_POKE_DOLL
 	.2byte ITEM_FULL_HEAL
 	.2byte ITEM_ANTIDOTE
 	.2byte ITEM_PARALYZE_HEAL
@@ -169,6 +175,7 @@ Pokemart_StandardItems_8Badges:
     .2byte ITEM_ABILITY_CAPSULE
     .2byte ITEM_ABILITY_PATCH
     .2byte ITEM_FRESH_START_MOCHI
+	.2byte ITEM_POKE_DOLL
 	.2byte ITEM_FULL_HEAL
 	.2byte ITEM_ANTIDOTE
 	.2byte ITEM_PARALYZE_HEAL
