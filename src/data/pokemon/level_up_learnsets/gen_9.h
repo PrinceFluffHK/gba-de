@@ -320,7 +320,7 @@ static const struct LevelUpMove sKakunaLevelUpLearnset[] = {
 
 static const struct LevelUpMove sBeedrillLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 0, MOVE_FURY_ATTACK),
-    LEVEL_UP_MOVE( 1, MOVE_FURY_ATTACK),
+    LEVEL_UP_MOVE( 1, MOVE_ABSORB),
     LEVEL_UP_MOVE( 1, MOVE_POISON_STING),
     LEVEL_UP_MOVE( 1, MOVE_STRING_SHOT),
     LEVEL_UP_MOVE( 1, MOVE_HARDEN),
@@ -330,8 +330,8 @@ static const struct LevelUpMove sBeedrillLevelUpLearnset[] = {
     //Brock Lv14
     //Misty Lv21
     LEVEL_UP_MOVE(17, MOVE_TWINEEDLE),
-    LEVEL_UP_MOVE(20, MOVE_FOCUS_ENERGY),
-    LEVEL_UP_MOVE(23, MOVE_VENOSHOCK),
+    LEVEL_UP_MOVE(20, MOVE_VENOSHOCK),
+    LEVEL_UP_MOVE(23, MOVE_LEECH_LIFE),
     //Lt. Surge Lv24
     LEVEL_UP_MOVE(26, MOVE_ASSURANCE),
     LEVEL_UP_MOVE(29, MOVE_TOXIC_SPIKES),
@@ -344,7 +344,7 @@ static const struct LevelUpMove sBeedrillLevelUpLearnset[] = {
     LEVEL_UP_MOVE(44, MOVE_DRILL_RUN),
     //SabrinaKoga Lv45
     //Blaine Lv47
-    LEVEL_UP_MOVE(50, MOVE_LEECH_LIFE),
+    LEVEL_UP_MOVE(50, MOVE_CROSS_POISON),
     //Giovanni Lv50, Lorelei Lv52, Lance Lv60, Blue Lv63
     LEVEL_UP_END
 };
