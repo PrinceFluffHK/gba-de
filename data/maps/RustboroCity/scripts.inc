@@ -1358,25 +1358,25 @@ RustboroCity_Text_WantToEnableChallengeMode:
 	.string "NAPPY: I'm NAPPY, I work as\n"
 	.string "Prince Fluff's personal aide!\p"
 	.string "I'm here to find out if you want\n"
-	.string "to enable CHALLENGE MODE!\p"
-	.string "The STANDARD MODE that we're on now\n"
+	.string "to enable CHALLENGE difficulty!\p"
+	.string "The STANDARD difficulty that we're on now\n"
 	.string "can be pretty tough, to be sure…\p"
-	.string "…but CHALLENGE MODE is specifically\n"
-	.string "for those who want to put their\l"
-	.string "team-building skills to the test.\p"
+	.string "…but CHALLENGE difficulty was made just\n"
+	.string "for those who really want to put their\l"
+	.string "team-building skills to the test!\p"
 	.string "Starting with the first Gym Leader,\n"
-	.string "BOSS trainers will bring extra\l"
-	.string "party members and new movesets.\p"
+	.string "BOSS trainers will bring new party members\l"
+	.string "and more threatening movesets.\p"
 	.string "So what do you think?\p"
-	.string "Does CHALLENGE MODE\n"
+	.string "Does CHALLENGE difficulty\n"
 	.string "sound right for you?$"
 
 RustboroCity_Text_EnabledChallengeMode:
-	.string "CHALLENGE MODE was enabled.$"
+	.string "CHALLENGE difficulty was enabled.$"
 
 RustboroCity_Text_ChallengeModeIsntForEveryone:
 	.string "NAPPY: Got it.\n"
-	.string "We'll stick with STANDARD MODE.$"
+	.string "We'll stick with STANDARD difficulty.$"
 
 RustboroCity_Text_KnowWhereToFindMe:
 	.string "NAPPY: If you want to talk about\n"
