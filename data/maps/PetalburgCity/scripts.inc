@@ -867,39 +867,39 @@ PetalburgCity_Text_WantToSkipTutorial:
 PetalburgCity_Text_WantToSetStandardMode:
 	.string "NAPPY: Hey, {PLAYER}! It's me,\n"
 	.string "the SHROOMISH of CHALLENGE!\p"
-	.string "You looking to switch\n"
-	.string "to STANDARD MODE?$"
+	.string "Are you looking to switch to\n"
+	.string "STANDARD difficulty?$"
 
 PetalburgCity_Text_EnabledStandardMode:
-	.string "STANDARD MODE was enabled.$"
+	.string "STANDARD difficulty was enabled.$"
 
 PetalburgCity_Text_WantToSetChallengeMode:
 	.string "NAPPY: Hey, {PLAYER}! It's me,\n"
 	.string "the SHROOMISH of CHALLENGE!\p"
-	.string "You looking to switch\n"
-	.string "to CHALLENGE MODE?$"
+	.string "Are you looking to switch to\n"
+	.string "CHALLENGE difficulty?$"
 
 PetalburgCity_Text_EnabledChallengeMode:
-	.string "CHALLENGE MODE was enabled.$"
+	.string "CHALLENGE difficulty was enabled.$"
 
 PetalburgCity_Text_WantToSetMasterMode:
 	.string "NAPPY: I see…\p"
-	.string "Could that mean that you\n"
-	.string "want to try MASTER MODE?\p"
-	.string "In MASTER MODE, Bosses bring even\n"
+	.string "Could that mean that you want to try\n"
+	.string "MASTER difficulty?\p"
+	.string "On MASTER difficulty, Bosses bring even\n"
 	.string "more capable teams than before,\l"
 	.string "and feed their teams VITAMINS.\p"
 	.string "How about it, {PLAYER}?\p"
-	.string "Want to take on EmDE's ultimate\n"
-	.string "challenge: MASTER MODE?$"
+	.string "Want to take on Emerald DE's ultimate\n"
+	.string "challenge: MASTER difficulty?$"
 
 PetalburgCity_Text_EnabledMasterMode:
-	.string "MASTER MODE was enabled.$"
+	.string "MASTER difficulty was enabled.$"
 	.string "Good luck! - Prince Fluff$"
 
 PetalburgCity_Text_SwitchedDifficulty:
-	.string "NAPPY: I hope you find the\n"
-	.string "CHALLENGE that you seek.\p"
+	.string "NAPPY: I hope you find the CHALLENGE\n"
+	.string "that you seek.\p"
 	.string "I'll be here if you ever\n"
 	.string "want to change it up!$"
 

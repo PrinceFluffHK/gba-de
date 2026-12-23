@@ -842,6 +842,71 @@ PewterCity_Movement_WalkInPlaceLeft::
 	walk_in_place_left
 	step_end
 
+PewterCity_EventScript_Shroomish::
+	lock
+	faceplayer
+	playmoncry SPECIES_SHROOMISH, CRY_MODE_NORMAL
+	goto_if_unset FLAG_MET_PEWTER_CITY_SHROOMISH, PewterCity_EventScript_Shroomish_Introduction
+	goto_if_ne B_VAR_DIFFICULTY, DIFFICULTY_NORMAL, PewterCity_EventScript_ShroomishWantToSetChallengeMode
+	msgbox PewterCity_Text_WantToSetStandardMode, MSGBOX_DEFAULT
+	yesnobox 20, 8
+	goto_if_eq VAR_RESULT, YES, PewterCity_EventScript_ShroomishSetStandardMode
+	msgbox PewterCity_Text_WantToSetMasterMode, MSGBOX_DEFAULT
+	yesnobox 20, 8
+	goto_if_eq VAR_RESULT, YES, PewterCity_EventScript_ShroomishSetMasterMode
+	goto_if_eq VAR_RESULT, NO, PewterCity_EventScript_ShroomishKeepMode
+	end
+
+PewterCity_EventScript_Shroomish_Introduction::
+	msgbox PewterCity_Text_WantToEnableChallengeMode, MSGBOX_DEFAULT
+	setflag FLAG_MET_PEWTER_CITY_SHROOMISH
+	yesnobox 20, 8
+	goto_if_eq VAR_RESULT, YES, PewterCity_EventScript_ShroomishSetChallengeMode
+	goto_if_eq VAR_RESULT, NO, PewterCity_EventScript_ShroomishKeepMode
+	end
+
+PewterCity_EventScript_ShroomishSetStandardMode::
+	msgbox PewterCity_Text_WantToSetStandardMode, MSGBOX_DEFAULT
+	yesnobox 20, 8
+	goto_if_eq VAR_RESULT, NO, PewterCity_EventScript_ShroomishKeepMode
+	playfanfare MUS_REGISTER_MATCH_CALL
+	msgbox PewterCity_Text_EnabledStandardMode, MSGBOX_DEFAULT
+	waitfanfare
+	msgbox PewterCity_Text_SwitchedDifficulty, MSGBOX_DEFAULT
+	setdifficulty DIFFICULTY_EASY
+	release
+	end
+
+PewterCity_EventScript_ShroomishWantToSetChallengeMode::
+	msgbox PewterCity_Text_WantToSetChallengeMode, MSGBOX_DEFAULT
+	yesnobox 20, 8
+	goto_if_eq VAR_RESULT, NO, PewterCity_EventScript_ShroomishKeepMode
+	goto PewterCity_EventScript_ShroomishSetChallengeMode
+	end
+
+PewterCity_EventScript_ShroomishSetChallengeMode::
+	playfanfare MUS_REGISTER_MATCH_CALL
+	msgbox PewterCity_Text_EnabledChallengeMode, MSGBOX_DEFAULT
+	waitfanfare
+	msgbox PewterCity_Text_SwitchedDifficulty, MSGBOX_DEFAULT
+	setdifficulty DIFFICULTY_NORMAL
+	release
+	end
+
+PewterCity_EventScript_ShroomishSetMasterMode::
+	playfanfare MUS_REGISTER_MATCH_CALL
+	msgbox PewterCity_Text_EnabledMasterMode, MSGBOX_DEFAULT
+	waitfanfare
+	msgbox PewterCity_Text_SwitchedDifficulty, MSGBOX_DEFAULT
+	setdifficulty DIFFICULTY_HARD
+	release
+	end
+
+PewterCity_EventScript_ShroomishKeepMode::
+	msgbox PewterCity_Text_KeptCurrentMode, MSGBOX_DEFAULT
+	release
+	end
+
 Text_DreamEaterTeach::
 	.string "Yawn!\n"
 	.string "I must have dozed off in the sun.\p"
@@ -968,9 +1033,67 @@ PewterCity_Text_MustBeGoingBackToLab::
 PewterCity_Text_RunningShoesLetterFromMom::
 	.string "There's a letter attached…\p"
 	.string "Dear {PLAYER},\p"
-	.string "Here is a pair of RUNNING SHOES\n"
-	.string "for my beloved challenger.\p"
-	.string "Remember, I'll always cheer for\n"
-	.string "you! Don't ever give up!\p"
-	.string "From Mom$"
+	.string "Thanks for playing Emerald DE!\n"
+	.string "- Prince Fluff$"
+
+RustboroCity_Text_WantToEnableChallengeMode:
+	.string "???: Oh hey there {PLAYER}!\p"
+	.string "NAPPY: I'm NAPPY, I work as\n"
+	.string "Prince Fluff's personal aide!\p"
+	.string "I'm here to find out if you want\n"
+	.string "to enable CHALLENGE difficulty!\p"
+	.string "The STANDARD difficulty that we're on now\n"
+	.string "can be pretty tough, to be sure…\p"
+	.string "…but CHALLENGE difficulty was made just\n"
+	.string "for those who really want to put their\l"
+	.string "team-building skills to the test!\p"
+	.string "Starting with the first Gym Leader,\n"
+	.string "BOSS trainers will bring new party members\l"
+	.string "and more threatening movesets.\p"
+	.string "So what do you think?\p"
+	.string "Does CHALLENGE difficulty\n"
+	.string "sound right for you?$"
+
+PewterCity_Text_WantToSetStandardMode:
+	.string "NAPPY: Hey, {PLAYER}! It's me,\n"
+	.string "the SHROOMISH of CHALLENGE!\p"
+	.string "Are you looking to switch to\n"
+	.string "STANDARD difficulty?$"
+
+PewterCity_Text_EnabledStandardMode:
+	.string "STANDARD difficulty was enabled.$"
+
+PewterCity_Text_WantToSetChallengeMode:
+	.string "NAPPY: Hey, {PLAYER}! It's me,\n"
+	.string "the SHROOMISH of CHALLENGE!\p"
+	.string "Are you looking to switch to\n"
+	.string "CHALLENGE difficulty?$"
+
+PewterCity_Text_EnabledChallengeMode:
+	.string "CHALLENGE difficulty was enabled.$"
+
+PewterCity_Text_WantToSetMasterMode:
+	.string "NAPPY: I see…\p"
+	.string "Could that mean that you want to try\n"
+	.string "MASTER difficulty?\p"
+	.string "On MASTER difficulty, Bosses bring even\n"
+	.string "more capable teams than before,\l"
+	.string "and feed their teams VITAMINS.\p"
+	.string "How about it, {PLAYER}?\p"
+	.string "Want to take on FireRed DE's ultimate\n"
+	.string "challenge: MASTER difficulty?$"
+
+PewterCity_Text_EnabledMasterMode:
+	.string "MASTER difficulty was enabled.$"
+	.string "Good luck! - Prince Fluff$"
+
+PewterCity_Text_SwitchedDifficulty:
+	.string "NAPPY: I hope you find the CHALLENGE\n"
+	.string "that you seek.\p"
+	.string "I'll be here if you ever\n"
+	.string "want to change it up!$"
+
+PewterCity_Text_KeptCurrentMode:
+	.string "NAPPY: Understood! I hope that you\n"
+	.string "found the CHALLENGE that you seek.$"
 
