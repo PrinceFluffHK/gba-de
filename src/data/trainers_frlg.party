@@ -6149,7 +6149,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Squirtle
 Ability: Torrent
@@ -6172,7 +6171,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Bulbasaur
 Ability: Overgrow
@@ -6195,7 +6193,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Charmander
 Ability: Blaze
@@ -6218,7 +6215,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -6256,7 +6252,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -6295,7 +6290,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -9104,7 +9098,6 @@ Gender: Male
 Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
-Mugshot: Yellow
 Difficulty: Easy
 
 Geodude
@@ -9506,7 +9499,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -9547,7 +9539,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -9589,7 +9580,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -9631,7 +9621,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -9678,7 +9667,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -9726,7 +9714,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -9773,7 +9760,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Pidgeot
 Ability: No Guard
@@ -9820,7 +9806,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Pidgeot
 Ability: No Guard
@@ -9868,7 +9853,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Pidgeot
 Ability: No Guard
@@ -9916,7 +9900,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Pidgeot
 Ability: No Guard
@@ -9971,7 +9954,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Pidgeot
 Ability: No Guard
@@ -10026,7 +10008,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Easy
-Mugshot: Yellow
 
 Pidgeot
 Ability: No Guard
@@ -10079,8 +10060,8 @@ Pic: Champion Rival Frlg
 Gender: Male
 Music: Serious
 Double Battle: Yes
-Difficulty: Easy
 AI: Smart Trainer
+Difficulty: Easy
 Mugshot: Yellow
 
 Pidgeot
@@ -10134,8 +10115,8 @@ Pic: Champion Rival Frlg
 Gender: Male
 Music: Serious
 Double Battle: Yes
-Difficulty: Easy
 AI: Smart Trainer
+Difficulty: Easy
 Mugshot: Yellow
 
 Pidgeot
@@ -10189,8 +10170,8 @@ Pic: Champion Rival Frlg
 Gender: Male
 Music: Serious
 Double Battle: Yes
-Difficulty: Easy
 AI: Smart Trainer
+Difficulty: Easy
 Mugshot: Yellow
 
 Pidgeot
@@ -15707,9 +15688,8 @@ Pic: Champion Rival Frlg
 Gender: Male
 Music: Serious
 Double Battle: Yes
-Difficulty: Easy
 AI: Smart Trainer
-Mugshot: Yellow
+Difficulty: Easy
 
 Heracross
 Level: 72
@@ -15760,9 +15740,8 @@ Pic: Champion Rival Frlg
 Gender: Male
 Music: Serious
 Double Battle: Yes
-Difficulty: Easy
 AI: Smart Trainer
-Mugshot: Yellow
+Difficulty: Easy
 
 Heracross
 Level: 72
@@ -15813,9 +15792,8 @@ Pic: Champion Rival Frlg
 Gender: Male
 Music: Serious
 Double Battle: Yes
-Difficulty: Easy
 AI: Smart Trainer
-Mugshot: Yellow
+Difficulty: Easy
 
 Heracross
 Level: 72
@@ -15884,7 +15862,6 @@ Gender: Male
 Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
-Mugshot: Yellow
 Difficulty: Normal
 
 Geodude
@@ -15932,7 +15909,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -15969,7 +15945,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -16007,7 +15982,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -16044,7 +16018,6 @@ Music: Female
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Blue
 
 Staryu
 Ability: Natural Cure
@@ -16091,7 +16064,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -16139,7 +16111,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -16188,7 +16159,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -16237,7 +16207,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Yellow
 
 Voltorb @ Assault Vest
 Ability: Aftermath
@@ -16295,7 +16264,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -16343,7 +16311,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -16392,7 +16359,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Yellow
 
 Pidgeotto
 Ability: Keen Eye
@@ -16441,7 +16407,6 @@ Music: Female
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Green
 
 Vileplume @ Oran Berry
 Ability: Chlorophyll
@@ -16500,7 +16465,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Yellow
 
 Pidgeot
 Ability: No Guard
@@ -16558,7 +16522,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Yellow
 
 Pidgeot
 Ability: No Guard
@@ -16616,7 +16579,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Yellow
 
 Pidgeot
 Ability: No Guard
@@ -16719,7 +16681,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Purple
 
 Crobat
 Ability: Inner Focus
@@ -16777,7 +16738,6 @@ Music: Female
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Pink
 
 Espeon
 Ability: Magic Bounce
@@ -16836,7 +16796,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Yellow
 
 Magmortar
 Ability: Flame Body
@@ -17003,7 +16962,6 @@ Gender: Male
 Music: Aqua
 Double Battle: Yes
 AI: Smart Trainer
-Mugshot: 
 Difficulty: Normal
 
 Silver (Steelix) (M)
@@ -17063,7 +17021,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Yellow
 
 Pidgeot
 Ability: No Guard
@@ -17122,7 +17079,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Yellow
 
 Pidgeot
 Ability: No Guard
@@ -17181,7 +17137,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Normal
-Mugshot: Yellow
 
 Pidgeot
 Ability: No Guard
@@ -17646,7 +17601,6 @@ Gender: Male
 Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
-Mugshot: Yellow
 Difficulty: Hard
 
 Geodude
@@ -17712,7 +17666,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Yellow
 
 Pidgeotto @ Soft Sand
 Shiny: Yes
@@ -17768,7 +17721,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Yellow
 
 Pidgeotto @ Soft Sand
 Shiny: Yes
@@ -17824,7 +17776,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Yellow
 
 Pidgeotto @ Soft Sand
 Shiny: Yes
@@ -17880,7 +17831,6 @@ Music: Female
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Blue
 
 Staryu @ Oran Berry
 Ability: Analytic
@@ -17943,7 +17893,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Yellow
 
 Pidgeotto @ Soft Sand
 Shiny: Yes
@@ -18000,7 +17949,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Yellow
 
 Pidgeotto @ Soft Sand
 Shiny: Yes
@@ -18057,7 +18005,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Yellow
 
 Pidgeotto @ Soft Sand
 Shiny: Yes
@@ -18114,7 +18061,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Yellow
 
 Voltorb @ Eviolite
 Ability: Aftermath
@@ -18178,7 +18124,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Yellow
 
 Pidgeotto @ Soft Sand
 Shiny: Yes
@@ -18243,7 +18188,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Yellow
 
 Pidgeotto @ Soft Sand
 Shiny: Yes
@@ -18308,7 +18252,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Yellow
 
 Pidgeotto @ Soft Sand
 Shiny: Yes
@@ -18436,7 +18379,6 @@ Music: Female
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Green
 
 Vileplume @ Sitrus Berry
 Ability: Chlorophyll
@@ -18501,7 +18443,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Yellow
 
 Pidgeot @ Muscle Band
 Shiny: Yes
@@ -18567,7 +18508,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Yellow
 
 Pidgeot @ Muscle Band
 Shiny: Yes
@@ -18633,7 +18573,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Yellow
 
 Pidgeot @ Muscle Band
 Shiny: Yes
@@ -18758,7 +18697,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Purple
 
 Crobat @ Lum Berry
 Ability: Inner Focus
@@ -18823,7 +18761,6 @@ Music: Female
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Pink
 
 Espeon @ Colbur Berry
 Ability: Magic Bounce
@@ -18888,7 +18825,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Yellow
 
 Magmortar @ Wide Lens
 Ability: Mega Launcher
@@ -19016,7 +18952,6 @@ Gender: Male
 Music: Aqua
 Double Battle: Yes
 AI: Smart Trainer
-Mugshot: 
 Difficulty: Hard
 
 Silver (Steelix) (M) @ Steelixite
@@ -19082,7 +19017,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Yellow
 
 Pidgeot @ Muscle Band
 Shiny: Yes
@@ -19148,7 +19082,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Yellow
 
 Pidgeot @ Muscle Band
 Shiny: Yes
@@ -19214,7 +19147,6 @@ Music: Serious
 Double Battle: Yes
 AI: Smart Trainer
 Difficulty: Hard
-Mugshot: Yellow
 
 Pidgeot @ Muscle Band
 Shiny: Yes
