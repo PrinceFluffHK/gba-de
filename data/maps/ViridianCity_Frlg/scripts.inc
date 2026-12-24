@@ -226,6 +226,7 @@ ViridianCity_EventScript_DoTutorialBattle::
 	giveitem ITEM_EXP_SHARE
 	msgbox ViridianCity_Text_WatchThatToLearnBasics
 	setvar VAR_MAP_SCENE_VIRIDIAN_CITY_OLD_MAN, 2
+	setflag FLAG_HIDE_BATTLE_TUTORIAL
 	return
 
 ViridianCity_Text_CanCarryMonsAnywhere::
