@@ -31,7 +31,9 @@ SaffronCity_Mart_EventScript_Clerk_2::
 
 	.align 2
 SaffronCity_Mart_Pokemart_Secondary:
-	.2byte ITEM_DYNAMAX_BAND
+	.2byte ITEM_LOADED_DICE
+	.2byte ITEM_CLEAR_AMULET
+	.2byte ITEM_COVERT_CLOAK
 	pokemartlistend
 
 SaffronCity_Mart_Text_MaxRepelMoreEffectiveThanSuper::

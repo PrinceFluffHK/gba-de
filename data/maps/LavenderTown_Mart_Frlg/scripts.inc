@@ -35,7 +35,9 @@ LavenderTown_Mart_EventScript_Clerk_2::
 
 	.align 2
 LavenderTown_Mart_Pokemart_Secondary:
-	.2byte ITEM_DYNAMAX_BAND
+	.2byte ITEM_EJECT_BUTTON
+	.2byte ITEM_EJECT_PACK
+	.2byte ITEM_RED_CARD
 	pokemartlistend
 
 LavenderTown_Mart_Text_SearchingForStatRaiseItems::

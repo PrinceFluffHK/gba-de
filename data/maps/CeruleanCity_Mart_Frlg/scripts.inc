@@ -31,7 +31,10 @@ CeruleanCity_Mart_EventScript_Clerk_2::
 
 	.align 2
 CeruleanCity_Mart_Pokemart_Secondary:
-	.2byte ITEM_DYNAMAX_BAND
+	.2byte ITEM_MUSCLE_BAND
+	.2byte ITEM_WISE_GLASSES
+	.2byte ITEM_SCOPE_LENS
+	.2byte ITEM_WIDE_LENS
 	pokemartlistend
 
 CeruleanCity_Mart_Text_RepelWorksOnWeakMons::
