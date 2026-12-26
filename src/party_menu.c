@@ -5397,6 +5397,7 @@ static void Task_StatusOrbUse(u8 taskId)
             struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][data[1]];
             u32 status = data[2];
 
+            PartyMenuRemoveWindow(&sPartyMenuInternal->windowId[1]);
             PlayFanfareByFanfareNum(FANFARE_TOO_BAD);
             SetMonData(mon, MON_DATA_STATUS, &status);
             SetPartyMonAilmentGfx(mon, &sPartyMenuBoxes[data[1]]);
@@ -5405,6 +5406,7 @@ static void Task_StatusOrbUse(u8 taskId)
         }
         case 1:
         case MENU_B_PRESSED:
+            PartyMenuRemoveWindow(&sPartyMenuInternal->windowId[1]);
             Task_ClosePartyMenu(taskId);
             break;
         }
