@@ -12760,7 +12760,7 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("TM28"),
         .price = 5000,
         .description = COMPOUND_STRING(
-            "Digs underground the\n"
+            "Digs down on the\n"
             "first turn and\n"
             "strikes next turn."),
         .importance = I_REUSABLE_TMS,
