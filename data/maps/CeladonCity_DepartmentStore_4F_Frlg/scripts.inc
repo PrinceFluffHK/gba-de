@@ -16,6 +16,7 @@ CeladonCity_DepartmentStore_4F_EventScript_FloorSign::
 CeladonCity_DepartmentStore_4F_EventScript_Clerk::
 	lock
 	faceplayer
+	goto_if_set FLAG_UNLOCK_STONE_SHOP, CeladonCity_DepartmentStore_4F_EventScript_Clerk_Expanded
 	message gText_HowMayIServeYou
 	waitmessage
 	pokemart CeladonCity_DepartmentStore_4F_Items
@@ -23,14 +24,50 @@ CeladonCity_DepartmentStore_4F_EventScript_Clerk::
 	release
 	end
 
+CeladonCity_DepartmentStore_4F_EventScript_Clerk_Expanded::
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart CeladonCity_DepartmentStore_4F_Items_Expanded
+	msgbox gText_PleaseComeAgain
+	release
+	end
+
 	.align 2
 CeladonCity_DepartmentStore_4F_Items::
-	.2byte ITEM_POKE_DOLL
-	.2byte ITEM_RETRO_MAIL
+	.2byte ITEM_EVERSTONE
 	.2byte ITEM_FIRE_STONE
 	.2byte ITEM_THUNDER_STONE
 	.2byte ITEM_WATER_STONE
 	.2byte ITEM_LEAF_STONE
+	.2byte ITEM_ICE_STONE
+	pokemartlistend
+
+	.align 2
+CeladonCity_DepartmentStore_4F_Items_Expanded::
+	.2byte ITEM_EVERSTONE
+	.2byte ITEM_FIRE_STONE
+	.2byte ITEM_THUNDER_STONE
+	.2byte ITEM_WATER_STONE
+	.2byte ITEM_LEAF_STONE
+	.2byte ITEM_ICE_STONE
+	.2byte ITEM_SUN_STONE
+	.2byte ITEM_MOON_STONE
+	.2byte ITEM_DUSK_STONE
+	.2byte ITEM_DAWN_STONE
+	.2byte ITEM_SHINY_STONE
+	.2byte ITEM_KINGS_ROCK
+	.2byte ITEM_METAL_COAT
+	.2byte ITEM_BLACK_AUGURITE
+	.2byte ITEM_GALARICA_WREATH
+	.2byte ITEM_GALARICA_CUFF
+	.2byte ITEM_DRAGON_SCALE
+	.2byte ITEM_PROTECTOR
+	.2byte ITEM_LINKING_CORD
+	.2byte ITEM_MAGMARIZER
+	.2byte ITEM_ELECTIRIZER
+	.2byte ITEM_UPGRADE
+	.2byte ITEM_DUBIOUS_DISC
+	.2byte ITEM_OVAL_STONE
 	pokemartlistend
 
 CeladonCity_DepartmentStore_4F_Text_GettingPokeDollAsPresent::
