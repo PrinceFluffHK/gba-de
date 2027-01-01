@@ -5398,7 +5398,7 @@ static void Task_StatusOrbUse(u8 taskId)
             u32 status = data[2];
 
             PartyMenuRemoveWindow(&sPartyMenuInternal->windowId[1]);
-            PlayFanfareByFanfareNum(FANFARE_TOO_BAD);
+            PlayFanfare(MUS_TOO_BAD);
             SetMonData(mon, MON_DATA_STATUS, &status);
             SetPartyMonAilmentGfx(mon, &sPartyMenuBoxes[data[1]]);
             data[0]++;
